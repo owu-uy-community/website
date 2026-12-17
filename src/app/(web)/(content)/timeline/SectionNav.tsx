@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-import { GalleryHorizontalEnd, Images, MapPin, Play, Users } from "lucide-react";
+import { GalleryHorizontalEnd, Images, MapPin, Play } from "lucide-react";
 import { m } from "motion/react";
 import Link from "next/link";
 
@@ -20,7 +20,6 @@ const SECTIONS = [
 /** The history's other pages */
 const PAGES = [
   { href: "/timeline/fotos", label: "Fotos", Icon: Images },
-  { href: "/timeline/personas", label: "Personas", Icon: Users },
   { href: "/timeline/lugares", label: "Lugares", Icon: MapPin },
   { href: "/timeline/charlas", label: "Charlas", Icon: Play },
   { href: "/timeline/descubrir", label: "Deslizá", Icon: GalleryHorizontalEnd },

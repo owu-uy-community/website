@@ -12,7 +12,7 @@ import Talks from "../Talks";
 export const metadata = pageMetadata({
   title: "Charlas grabadas de la comunidad tech uruguaya",
   description:
-    "Los videos y las slides de las charlas de conferencias y meetups de la comunidad tech de Uruguay, desde 2010: quién las dio y en qué evento.",
+    "Los videos y las slides de las charlas de conferencias y meetups de la comunidad tech de Uruguay, desde 2010, cada una con el evento donde fue.",
   path: "/timeline/charlas",
 });
 
@@ -43,7 +43,7 @@ export default async function TalksPage() {
           description={
             <>
               {number.format(videos)} charlas con video y {number.format(talks.length - videos)} más con sus slides, de
-              las conferencias y meetups de la historia. Cada una, con quién la dio y el evento donde fue.
+              las conferencias y meetups de la historia. Cada una, con el evento donde fue.
             </>
           }
           eyebrow="Historia · Charlas"

@@ -20,7 +20,7 @@ const hash = (value: string) => {
   return sum;
 };
 
-/** An organizer's face: their Meetup photo, as published, or their initials. Decorative: their name goes next to it */
+/** A profile's face: their Meetup photo, as published, or their initials. Decorative: their name goes next to it */
 export default function Avatar({
   name,
   photo,

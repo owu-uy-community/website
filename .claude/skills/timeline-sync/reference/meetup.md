@@ -26,12 +26,13 @@ Both take `{ "query": "…", "variables": {…} }`. Introspection works on gql-e
   `memberships(first: 50, filter: { status: [LEADER] }) { edges { node { … } metadata { role } } }`,
   `events(status: PAST, sort: ASC, first: 50, after, filter: { afterDateTime })` (paged) and
   `events(status: ACTIVE)` (upcoming).
-- **Event fields**: `id title dateTime endTime eventUrl status eventType description rsvps { totalCount }
+- **Event fields**: `id title dateTime endTime eventUrl status eventType rsvps { totalCount }
   featuredEventPhoto { highResUrl } displayPhoto { highResUrl } photoAlbum { photoCount }
-  venues { name city country lat lon } eventHosts { name member { id } }`.
+  venues { name city country lat lon } eventHosts { name member { id } }`. Hosts and team members
+  are kept only when people.keep lists their Meetup profile URL; the rest are dropped on arrival.
 - **Album photos** (gql2): `event(id) { photoAlbum { photoSample(number: N) { highResUrl } } }`, eight
   events per request; asking for more than the album holds returns all of it.
-- **Hosts' current profile**: there's no `member(id)` query. Each member is asked through the latest
+- **Kept hosts' current profile**: there's no `member(id)` query. Each member is asked through the latest
   event they hosted: `eN: event(id: "…") { eventHosts { member { id name memberUrl memberPhoto {
   highResUrl } } } }`, forty aliases per request.
 - **Search** (`--discover`): `groupSearch(filter: { query, lat, lon, radius, country }, first: 50)`,
@@ -66,6 +67,8 @@ Both take `{ "query": "…", "variables": {…} }`. Introspection works on gql-e
 
 ## What not to use
 
-These answer without login but stay out of the timeline: members' `bio`, `city`, `birthday`,
-`startDate`; RSVP lists (`rsvps { edges { node { member } } }`, who went); event comments. Only
-what's about the events and their organizers' public profile (name, Meetup page, photo).
+These answer without login but stay out of the timeline: event `description` (the
+announcements name speakers and organizers), hosts and team members other than people.keep's,
+members' `bio`, `city`, `birthday`, `startDate`; RSVP lists (`rsvps { edges { node { member } } }`,
+who went); event comments. Only what's about the events, and the kept profiles' public profile
+(name, Meetup page, photo).
