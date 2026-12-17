@@ -19,6 +19,7 @@ import path from "node:path";
 import { createReader } from "@keystatic/core/reader";
 
 import keystaticConfig from "../../keystatic.config";
+import { type Redaction, redactor } from "../../src/lib/timeline/redact";
 import type {
   TimelineCommunity,
   TimelineEvent,
@@ -143,8 +144,11 @@ type Overrides = {
   fix?: Record<string, Partial<Pick<TimelineEvent, "start" | "end" | "title">>>;
   /** The conference catalog's notes in English (attendance, venues, organizers) → how the page says them */
   spanish?: Record<string, string>;
-  /** Profile slugs taken down on request: off every event (hide), or without their photo (noPhoto) */
-  people?: { hide?: string[]; noPhoto?: string[] };
+  /**
+   * Profile slugs taken down on request: off every event (hide), or without their photo (noPhoto).
+   * `redact`: how the text names someone hidden, so announcements and summaries leave them too.
+   */
+  people?: { hide?: string[]; noPhoto?: string[]; redact?: Redaction[] };
   /** Photo URLs taken down on request (someone in it asked): off every event */
   hidePhotos?: string[];
 };
@@ -344,6 +348,8 @@ for (const { slug, entry } of directory) {
 const overrides: Overrides = existsSync(path.join(OUT, "overrides.json"))
   ? (JSON.parse(readFileSync(path.join(OUT, "overrides.json"), "utf8")) as Overrides)
   : {};
+// People taken down, out of the text that names them (see src/lib/timeline/redact.ts)
+const { names: namesTakenDown, redact } = redactor(overrides.people?.redact ?? []);
 
 const communities = new Map<string, TimelineCommunity>();
 const addCommunity = (community: TimelineCommunity) => {
@@ -1296,16 +1302,19 @@ for (const candidate of events) {
   const { origin: _origin, hosts: _hosts, organizers: _names, ...rest } = candidate;
   const event: TimelineEvent = {
     ...rest,
+    description: redact(rest.description),
+    summary: redact(rest.summary),
+    highlights: rest.highlights?.map((line) => redact(line)).filter((line): line is string => !!line),
     // Replaced where they were, so each file keeps its order
-    talks: rest.talks?.map((talk) => ({
-      ...talk,
-      speakers: speakersOf(talk).length
-        ? speakersOf(talk).map((name, i) => {
-            const slug = slugOfPerson.get(speakerKeys.get(talk)?.[i] ?? "");
-            return slug && profiles.has(slug) ? { name, person: slug } : { name };
-          })
-        : undefined,
-    })),
+    talks: rest.talks?.map((talk) => {
+      // A speaker taken down (a person without a profile) leaves the talk; the talk stays
+      const speakers = speakersOf(talk).flatMap((name, i) => {
+        const slug = slugOfPerson.get(speakerKeys.get(talk)?.[i] ?? "");
+        if ((slug && !profiles.has(slug)) || namesTakenDown(name)) return [];
+        return slug ? [{ name, person: slug }] : [{ name }];
+      });
+      return { ...talk, title: redact(talk.title) ?? talk.title, speakers: speakers.length ? speakers : undefined };
+    }),
     organizers: organizersOf.get(candidate),
   };
   const year = event.start.slice(0, 4);
