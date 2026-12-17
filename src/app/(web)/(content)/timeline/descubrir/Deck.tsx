@@ -9,7 +9,7 @@ import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "reac
 import { cn } from "app/lib/utils";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "components/shared/ui/sheet";
 import type { ArchiveRow } from "lib/timeline/data";
-import { formatDate, KIND_LABEL, plainText } from "lib/timeline/format";
+import { formatDate, KIND_LABEL } from "lib/timeline/format";
 import { photoSources } from "lib/timeline/image";
 
 import { type ArchiveCommunity, useArchiveData } from "../archive-data";
@@ -92,7 +92,7 @@ function Card({
   const [detail, setDetail] = useState<EventDetail | null>(null);
   const [photo, setPhoto] = useState(0);
 
-  // The top card and the next one bring their photos and summary
+  // The top card and the next one bring their photos
   useEffect(() => {
     if (depth > 1) return;
     let live = true;
@@ -107,7 +107,6 @@ function Card({
   // The one the card opened with stays first, so the picture doesn't change as the rest arrive
   const photos = [row.f!, ...real.filter((src) => src !== row.f)];
   const current = photoSources(photos[Math.min(photo, photos.length - 1)], CARD_SIZES);
-  const summary = detail ? plainText(detail.event.summary ?? detail.event.description ?? "") : "";
   const top = depth === 0;
 
   const onDragEnd = (_: unknown, info: PanInfo) => {
@@ -200,7 +199,6 @@ function Card({
           {community?.name ?? row.c}
           {row.v ? <span className="text-zinc-400"> · {row.v}</span> : null}
         </p>
-        {summary ? <p className="mt-2 line-clamp-3 text-[14px] leading-snug text-zinc-200">{summary}</p> : null}
       </div>
     </m.article>
   );
@@ -219,12 +217,10 @@ function DeckView() {
     return years.length ? [Math.min(...years), Math.max(...years)] : [2007, 2026];
   }, [data]);
 
-  // Events with something to look at and something to read; the search box isn't part of the deck
+  // Events with photos taken there; the search box isn't part of the deck
   const cards = useMemo(
     () =>
-      data
-        ? filterRows(data.rows, { ...state, q: "" }, byCommunity).filter((row) => row.k !== "hito" && row.f && row.l)
-        : [],
+      data ? filterRows(data.rows, { ...state, q: "" }, byCommunity).filter((row) => row.k !== "hito" && row.f) : [],
     // oxlint-disable-next-line react/exhaustive-deps -- the selected event and the order aren't the deck's
     [
       data,

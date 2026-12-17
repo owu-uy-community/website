@@ -12,23 +12,21 @@ import { getPersonPage } from "lib/timeline/people";
 
 import Avatar from "../../Avatar";
 import { CommunityList, EventsByYear, eventsLabel, PhotoStrip } from "../../EventLists";
-import { personHref } from "../../Organizers";
 import Provenance from "../../Provenance";
 import Talks from "../../Talks";
 
 type Props = { params: Promise<{ slug: string }> };
 
-/** Organizers and repeat speakers at build; someone who gave one talk renders on its first visit */
+/** The only profiles are the ones overrides.json people.keep lists, all at build */
 export function generateStaticParams() {
-  return getTimeline()
-    .people.filter((person) => person.events || person.roles || (person.talks ?? 0) > 1)
-    .map(({ slug }) => ({ slug }));
+  return getTimeline().people.map(({ slug }) => ({ slug }));
 }
 
 // Fully static; a slug that isn't prerendered waits for its complete render, so an unknown one is a real 404
 export const ensureStatic = "navigation";
 
 const number = new Intl.NumberFormat("es-UY");
+const personHref = (slug: string) => `/timeline/personas/${slug}`;
 const LINK = "underline decoration-white/20 underline-offset-4 transition-colors hover:decoration-yellow-400";
 
 /** "A, B y C" */
@@ -51,7 +49,7 @@ export async function generateMetadata({ params }: Props) {
   return pageMetadata({
     title: `${person.name} en la comunidad tech uruguaya`,
     description: did.length
-      ? `${person.name} ${listOf(did as string[])} en ${names}${span ? ` (${span})` : ""}: cada uno, con quién y sus fotos.`
+      ? `${person.name} ${listOf(did as string[])} en ${names}${span ? ` (${span})` : ""}: cada uno y sus fotos.`
       : `${person.name} es parte del equipo de ${names}.`,
     path: personHref(slug),
   });
@@ -69,7 +67,7 @@ async function ProfileView({ slug }: { slug: string }) {
   // The dataset ships with the deploy (content/timeline): it only changes with one
   cacheLife({ stale: 300, revalidate: 31_536_000, expire: 31_536_000 });
 
-  const { person, events, talks, communities, partners } = getPersonPage(slug)!;
+  const { person, events, talks, communities } = getPersonPage(slug)!;
   const { community: byCommunity } = getTimeline();
   const span = yearSpan(person.first, person.last);
   const involved = [...new Set([...events, ...talks.map(({ event }) => event)])].toSorted((a, b) =>
@@ -95,10 +93,6 @@ async function ProfileView({ slug }: { slug: string }) {
           <nav aria-label="Ruta" className="flex flex-wrap items-center gap-2 text-sm text-zinc-400">
             <Link className="hover:text-zinc-200" href="/timeline">
               Historia
-            </Link>
-            <span aria-hidden>/</span>
-            <Link className="hover:text-zinc-200" href="/timeline/personas">
-              Personas
             </Link>
             <span aria-hidden>/</span>
             <span className="text-zinc-300">{person.name}</span>
@@ -160,7 +154,7 @@ async function ProfileView({ slug }: { slug: string }) {
                 <h2 className={headingClassName.h3} id="charlas">
                   Sus charlas
                 </h2>
-                <Talks className="mt-6" current={slug} talks={talks.toReversed()} />
+                <Talks className="mt-6" talks={talks.toReversed()} />
               </section>
             ) : null}
             {events.length || !talks.length ? (
@@ -195,30 +189,6 @@ async function ProfileView({ slug }: { slug: string }) {
                 title="Del ecosistema"
               />
             ) : null}
-
-            {partners.length ? (
-              <section aria-labelledby="junto-a">
-                <h2 className="text-sm font-medium text-zinc-400" id="junto-a">
-                  Organizó junto a
-                </h2>
-                <ul className="mt-3 flex flex-col gap-1">
-                  {partners.map(({ person: partner, events: count }) => (
-                    <li key={partner.slug}>
-                      <Link
-                        className="group flex items-center gap-3 rounded-lg p-1.5 transition-colors hover:bg-white/[0.04]"
-                        href={personHref(partner.slug)}
-                      >
-                        <Avatar name={partner.name} photo={partner.photo} size={32} />
-                        <span className="min-w-0 flex-1 truncate text-[14px] text-zinc-200 group-hover:text-white">
-                          {partner.name}
-                        </span>
-                        <span className="text-[12px] text-zinc-400 tabular-nums">{count}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ) : null}
           </aside>
         </Container>
 
@@ -228,10 +198,10 @@ async function ProfileView({ slug }: { slug: string }) {
             sources={person.meetup ? [{ label: "Su perfil en Meetup", url: person.meetup }] : undefined}
             subject={`Mi página en la historia: ${person.name}`}
           >
-            Esta página junta quién figura como anfitrión de cada evento en Meetup (con su foto de perfil, que se ve
-            desde Meetup), el equipo de cada grupo hoy y lo que dicen los sitios y programas de cada conferencia sobre
-            quién la organizó y quién dio cada charla; cada evento dice de dónde salió. Si sos vos, también podés pedir
-            que corrijamos algo o que saquemos solo la foto.
+            Esta página junta los eventos de Meetup donde figura como anfitrión (con su foto de perfil, que se ve desde
+            Meetup), su lugar en el equipo de un grupo hoy y las charlas que dio, según los sitios y programas de cada
+            evento; cada evento dice de dónde salió. Si sos vos, podés pedir que corrijamos algo, que saquemos la foto o
+            la página entera.
           </Provenance>
         </Container>
       </main>

@@ -7,6 +7,7 @@
 - Milestones
 - The story rail
 - Enrichment
+- People
 - Takedown requests
 - Corrections
 - Writing for the site
@@ -49,7 +50,6 @@ Anything not on Meetup (conferences, hackathons, game jams, workshops, FLISoL, D
   "end_date": "2014-03-15",
   "city": "Montevideo",
   "venue": "Torre de las Telecomunicaciones",
-  "organizers": ["Ana Pérez", "Pablo Gómez"],
   "attendees": 200,
   "talks": 24,
   "official_url": "https://2014.jsconf.uy/",
@@ -80,6 +80,7 @@ Anything not on Meetup (conferences, hackathons, game jams, workshops, FLISoL, D
   becomes a "Fotos" link. `videos` become "Videos" links (talk-level videos go in enrichment).
 - `confidence`: `high` (official site or several sources agree), `medium`, `low`. `date_source`:
   where the date came from.
+- No people: no `organizers`, no `notes` naming anyone (see "People").
 - **Never change an existing entry's `start_date` or `series_slug`**: they make the event's id, and
   the published URL hangs on it. Correct a date with `overrides.json` `fix` keyed by the event id
   (`conf:<series_slug>:<start_date>`).
@@ -97,7 +98,6 @@ YouTube. Two sources for a date; say when there's only one (`confidence: "medium
   "type": "first",
   "community": "jsconfuy",
   "title": "Primera JSConf Uruguay",
-  "description": "…",
   "layer": "community",
   "source": "https://…"
 }
@@ -108,7 +108,7 @@ YouTube. Two sources for a date; say when there's only one (`confidence: "medium
   becomes that event's highlight instead of its own entry.
 - `date`: `YYYY-MM-DD`, `YYYY-MM` or `YYYY`. Its id is the date plus the title: once published,
   don't edit either (add a `fix` instead).
-- Always a `source`.
+- Always a `source`. No `description`: a milestone is its title, and titles name no one.
 
 ## The story rail
 
@@ -124,7 +124,8 @@ YouTube. Two sources for a date; say when there's only one (`confidence: "medium
 ```
 
 - `lines`: two to four, each text and `[label, event slug]` links. The year's biggest firsts,
-  returns and endings; not a list of events.
+  returns and endings; not a list of events. No people's names ("referentes internacionales de
+  JavaScript", not who).
 - `photos`: up to two, `{event slug, photo index}`; pick real photos of people (not flyers).
 - `badges`: community slugs whose logo shows on the year.
 - A new year: draft it from the year's milestones and biggest events, and show the user before
@@ -133,35 +134,53 @@ YouTube. Two sources for a date; say when there's only one (`confidence: "medium
 ## Enrichment
 
 `content/timeline/enrichment/<batch>.json`, keyed by event id, for events their source barely
-describes. Research it, then write:
+covers. Research it, then write:
 
 ```json
 {
   "conf:rubyconf-uy:2010-10-29": {
-    "description": "La primera **RubyConf Uruguay** fue…",
-    "talks": [
-      { "title": "…", "speakers": ["Ana Pérez"], "slides": "https://…", "video": "https://www.youtube.com/watch?v=…" }
-    ],
+    "talks": [{ "title": "…", "slides": "https://…", "video": "https://www.youtube.com/watch?v=…" }],
     "venue": "…",
     "city": "Montevideo",
     "attendance": "unas 300 personas",
-    "organizers": ["…"],
-    "photos": [
-      { "src": "https://…", "page": "https://…", "by": "…", "source": "Flickr", "license": "CC BY 2.0", "alt": "…" }
-    ],
+    "photos": [{ "src": "https://…", "page": "https://…", "by": "…", "source": "Flickr", "license": "CC BY 2.0" }],
     "links": [{ "label": "…", "url": "https://…" }],
     "sources": [{ "label": "…", "url": "https://…" }]
   }
 }
 ```
 
-- `description` becomes the event's summary ("Qué fue"): Markdown, Spanish, written from the
-  sources, 60–150 words, no superlatives.
-- Researched `venue`, `city`, `attendance` and `organizers` replace the source's; the rest fills gaps.
-- A photo whose `alt` says flyer, banner, logo, captura… becomes a banner automatically.
+- No people (see "People"): no summary (`description`), no `organizers`, no talk `speakers`, no
+  `alt`, and talk titles without the speaker's name. The build ignores summaries and alt text, and
+  names no one outside `people.keep`.
+- Researched `venue`, `city` and `attendance` replace the source's; the rest fills gaps.
+- A photo that's a flyer, banner, logo or screen capture: `"banner": true`.
+- `by` is the photo's credit (who took it or published it): it stays, the license asks for it.
 - `sources` is required: every fact traceable.
 - Event ids: `meetup:<id>`, `conf:<series_slug>:<start_date>`, `github:<repo>:<date>:<slug>` (look
   them up in `content/timeline/events/`).
+
+## People
+
+The history names no one: no profiles, organizers, speakers, hosts, team members, announcements,
+summaries or alt text, and no names in titles. Photos stay, with their credit.
+
+**A title that names someone** (a Meetup event "Containers al día de hoy by Ana Pérez", a talk
+"Q&A con Ana Pérez"): an event's goes in `overrides.json` `fix` with the title without the name
+(`"meetup:123": { "title": "Containers al día de hoy" }`); a talk's is edited where it comes from
+(the GitHub source or the enrichment entry). Keep the rest of the title as it was.
+
+**A profile** exists only for someone listed in `overrides.json`
+`people.keep` by slug **and** Meetup profile URL (`https://www.meetup.com/members/<id>/`): the URL
+keeps matching if a renamed account moves the slug, and it's what the sync keeps their hosted
+events and team role by. Their page shows what they organized (Meetup events they hosted) and the
+talks they gave; events don't show anyone, them included. To add someone (only with their OK):
+
+1. Add both entries to `people.keep`.
+2. `pnpm timeline:sync --group <urlname> --full` for each group they hosted in, so their past
+   hosted events come back (the sources keep only kept people's hosts).
+3. Their talks: put their name back as a speaker in the source of each talk (`speakers: ["…"]`).
+4. Build and check: the check fails if a `people.keep` entry matches no profile.
 
 ## Takedown requests
 
@@ -173,10 +192,9 @@ names the page, and from a photo's viewer `Foto: <url>` names the photo. That UR
 `src` as published (an `overrides.json` `hidePhotos` entry as is), except from the story rail,
 where it's a resized copy: match it to the event's photo by its Meetup or Flickr id.
 
-**1. Find what to name.** A profile is named by its slug (the end of `/timeline/personas/<slug>`)
-**and** its Meetup profile URL (its `meetup` field), both: the URL keeps matching if a renamed
-account moves the slug. Find them with `grep -i '<name>' content/timeline/people.json`. A photo is
-named by its URL exactly as in `content/timeline/events/<year>.json` (`photos[].src`).
+**1. Find what to name.** Someone with a profile: their `people.keep` entries (take them out).
+Someone named in a title: the event id (`fix` it, see "People"). A photo is named by its URL
+exactly as in `content/timeline/events/<year>.json` (`photos[].src`).
 
 **2. Add it to `content/timeline/overrides.json`** (create the keys if they aren't there):
 
@@ -190,29 +208,25 @@ named by its URL exactly as in `content/timeline/events/<year>.json` (`photos[].
 "hide": ["meetup:301234567"]
 ```
 
-| They ask to remove  | Key               | What's left                                                           |
-| :------------------ | :---------------- | :-------------------------------------------------------------------- |
-| Their profile       | `people.hide`     | Nothing: the page goes and their name leaves every event and talk     |
-| Their profile photo | `people.noPhoto`  | The page, with their initials; it still links to their Meetup profile |
-| A photo they're in  | `hidePhotos`      | The event, without that photo                                         |
-| An event            | `hide` (event id) | Nothing                                                               |
+| They ask to remove  | Key                                      | What's left                                                           |
+| :------------------ | :--------------------------------------- | :-------------------------------------------------------------------- |
+| Their profile       | out of `people.keep`, into `people.hide` | Nothing: the page goes, and the sync stops keeping their hosts        |
+| Their profile photo | `people.noPhoto`                         | The page, with their initials; it still links to their Meetup profile |
+| A photo they're in  | `hidePhotos`                             | The event, without that photo                                         |
+| An event            | `hide` (event id)                        | Nothing                                                               |
 
-A hidden profile takes them off every organizer list and every talk (the talk stays, without
-them). The announcements copied from Meetup still name them in their own words, so for a profile
-also add `people.redact`: every way the text writes their name (accents and case don't matter; a
-handle like `juanperez` also catches their links), and their first name for bios ("Juan trabaja
-en…", only in a text that names them in full). The build takes them out line by line
-(`src/lib/timeline/redact.ts`): a talk credited to them keeps its title, their item leaves a list
-of names, and any other line that names them goes. Grep the dataset for their name, handle and
-links before and after, and read what's left of each announcement.
+`people.redact` keeps a name out of titles (talk titles and highlights) at every build: every way
+a title writes it (accents and case don't matter; a handle like `juanperez` also catches links),
+and the first name. The build takes it out (`src/lib/timeline/redact.ts`): a talk credited to them
+keeps its title. Grep the dataset for their name, handle and links before and after.
 
-Add the entry even when the photo already doesn't show (listed in `broken-photos.json`): a broken
-photo comes back when it loads again, and the sync refreshes everyone's Meetup photo.
+Add a photo entry even when the photo already doesn't show (listed in `broken-photos.json`): a
+broken photo comes back when it loads again.
 
-**3. Build and check.** The build warns about any entry that matches no one; the check fails on a
-takedown that isn't in effect (including any text that still names someone in `people.redact`)
-and prints "Takedowns in effect: …". A hidden profile or event that
-was published shows as a warning ("hidden in overrides.json"): expected.
+**3. Build and check.** The build warns about a `people.keep` or `noPhoto` entry that matches no
+one; the check fails on a takedown that isn't in effect (including any text that still names
+someone in `people.redact`) and prints "Takedowns in effect: …". A hidden event that was published
+shows as a warning ("hidden in overrides.json"): expected.
 
 **4. Ship it alone**: a branch from `main` with only `overrides.json` and the dataset the build
 rewrote, not mixed with a sync. Tell the user what was removed and what's left (the table's last
@@ -231,5 +245,5 @@ profile-photo request may also want the event photos they're in hidden, or the w
 ## Writing for the site
 
 Spanish from Uruguay: voseo, "setiembre", short sentences, plain words, no exclamations. Dates and
-numbers as the site formats them (the build and the pages do it; don't pre-format). Names as people
-write them, with their accents.
+numbers as the site formats them (the build and the pages do it; don't pre-format). No people's
+names (see "People"); a kept profile's name as they write it, with its accents.

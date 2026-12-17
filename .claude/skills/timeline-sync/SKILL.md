@@ -1,6 +1,6 @@
 ---
 name: timeline-sync
-description: Updates OWU's /timeline history (the dataset in content/timeline) from its sources and keeps it healthy. Pulls new and recent Meetup events, album photos, hosts, teams and community sizes; finds new Uruguay tech groups; checks every picture still loads and drops the broken ones; rebuilds; verifies no page or published URL broke. Use when asked to update, sync or refresh the timeline, historia or archivo; to add a community, a conference edition or a milestone to it; to fix broken timeline photos; to handle a takedown request for a person or photo; or before shipping changes to content/timeline or scripts/timeline.
+description: Updates OWU's /timeline history (the dataset in content/timeline) from its sources and keeps it healthy. Pulls new and recent Meetup events, album photos and community sizes; finds new Uruguay tech groups; checks every picture still loads and drops the broken ones; rebuilds; verifies no page or published URL broke. Use when asked to update, sync or refresh the timeline, historia or archivo; to add a community, a conference edition or a milestone to it; to fix broken timeline photos; to handle a takedown request for a person or photo; or before shipping changes to content/timeline or scripts/timeline.
 argument-hint: "[what to do; empty = full update]"
 allowed-tools: Read Grep Glob Bash(pnpm timeline*) Bash(git status *) Bash(git log *) Bash(git diff *)
 ---
@@ -11,6 +11,12 @@ The history at /timeline is built from **sources** (`scripts/timeline/sources/`,
 plus **curated files** (`content/timeline/*.json`, what people decided) into the **dataset**
 (`content/timeline/events/*.json`, `communities.json`, `people.json`), which the site reads.
 Never edit the dataset by hand: change a source or a curated file, then build.
+
+**The history names no one.** No announcements or summaries (they name people), no alt text, no
+organizers, speakers, hosts or team members, and no names in titles, anywhere: sources, curated
+files or the dataset. The one exception is the profiles `content/timeline/overrides.json`
+`people.keep` lists ([reference/curation.md](reference/curation.md#people)). The sync, the build and
+`src/lib/timeline/people.test.ts` enforce it; never add a name by hand.
 
 Task: $ARGUMENTS
 
@@ -24,16 +30,16 @@ Task: $ARGUMENTS
 
 Run these, don't read them. Each prints what it did and what to run next.
 
-| Command                                                   | What it does                                                                                                                                     |
-| :-------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm timeline:sync`                                      | Meetup → sources: each live group's new and recent events, albums, hosts, team, size and rating; every host's current name and photo. ~1 minute. |
-| `pnpm timeline:sync --discover`                           | Same, plus Uruguay groups on Meetup that aren't in the sources yet (~2 more minutes).                                                            |
-| `pnpm timeline:sync --add <urlname>=tech\|borderline\|no` | Lists a new group and harvests all its events. Repeatable.                                                                                       |
-| `pnpm timeline:sync --group <urlname> [--full]`           | One group; `--full` refetches its whole history.                                                                                                 |
-| `pnpm timeline:build`                                     | Sources + curated files → dataset. Offline, seconds. Keeps every published event URL.                                                            |
-| `pnpm timeline:photos [--sample 400]`                     | Checks every picture still loads; updates `content/timeline/broken-photos.json`. A few minutes in full.                                          |
-| `pnpm timeline:check`                                     | Integrity and published-URL check against `HEAD`; lists what's new. Exit 1 on errors.                                                            |
-| `pnpm timeline:map <geojson>`                             | Redraws the map outlines. Only if the map itself must change.                                                                                    |
+| Command                                                   | What it does                                                                                                                           |
+| :-------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm timeline:sync`                                      | Meetup → sources: each live group's new and recent events, albums, size and rating (hosts and team only for `people.keep`). ~1 minute. |
+| `pnpm timeline:sync --discover`                           | Same, plus Uruguay groups on Meetup that aren't in the sources yet (~2 more minutes).                                                  |
+| `pnpm timeline:sync --add <urlname>=tech\|borderline\|no` | Lists a new group and harvests all its events. Repeatable.                                                                             |
+| `pnpm timeline:sync --group <urlname> [--full]`           | One group; `--full` refetches its whole history.                                                                                       |
+| `pnpm timeline:build`                                     | Sources + curated files → dataset. Offline, seconds. Keeps every published event URL.                                                  |
+| `pnpm timeline:photos [--sample 400]`                     | Checks every picture still loads; updates `content/timeline/broken-photos.json`. A few minutes in full.                                |
+| `pnpm timeline:check`                                     | Integrity and published-URL check against `HEAD`; lists what's new. Exit 1 on errors.                                                  |
+| `pnpm timeline:map <geojson>`                             | Redraws the map outlines. Only if the map itself must change.                                                                          |
 
 ## Full update
 
@@ -64,7 +70,8 @@ group that is an existing community under another name needs a mapping, not just
 - A conference edition, a hackathon, anything not on Meetup → [reference/curation.md](reference/curation.md#conference-editions)
 - A first, a founding, a closure, a rename → milestone in `hitos.json` (same file, "Milestones")
 - A new year, or a year whose story changed → `story.json` (same file, "The story rail")
-- An event with no description or photos worth researching → enrichment (same file, "Enrichment")
+- An event with no photos or talks worth researching → enrichment (same file, "Enrichment")
+- A new event whose title names someone ("Containers by Ana Pérez") → a `fix` title without the name (same file, "People")
 - A takedown request → [reference/curation.md](reference/curation.md#takedown-requests). Do these first, before anything else.
 
 **4. Build.** It prints one line with the counts. A warning about an enrichment id with no event
@@ -79,15 +86,14 @@ errors) is never listed: if one host has many, it's down, not gone; check again 
 - _An event URL was published and is gone_: the event left the sources (a Meetup event that was
   cancelled after the fact) or got hidden. If it was hidden on purpose, add its id to
   `overrides.json` `hide` (it becomes a warning). Otherwise find out why before going on.
-- _A profile URL was published and is gone_: a person's name changed or merged with another. When
-  the check names where it moved, it's a warning and fine. Otherwise investigate the names in
-  `scripts/timeline/sources/meetup/events.json` hosts and the identity rules in
-  [reference/sources.md](reference/sources.md#people).
+- _people.keep matches no profile_: a kept person's Meetup account was renamed or deleted. When
+  the check names where it moved, it's a warning and fine. Otherwise ask them for their current
+  Meetup profile URL and put it in `people.keep`.
 - _story.json links to something that doesn't exist_: an event's slug changed or it left. Point the
   link at the right slug (`grep` the title in `content/timeline/events/`).
 - _Code names a slug that doesn't exist_ (`page.tsx` mosaic, `data.ts` own photos): same fix there.
 
-**7. Report.** Summarize for the user: new events (by community), new people, photos added and
+**7. Report.** Summarize for the user: new events (by community), photos added and
 dropped, groups added, renamed or gone, anything left undone and why. Show `git diff --stat`.
 Commit only when asked; then use a branch and a message like
 `chore(timeline): sync Meetup through <last event date>`, and spot-check two or three changed
@@ -104,17 +110,18 @@ pages on the pull request's preview.
 
 - Hotlink, never host: photos are shown from where they're published (Meetup, Flickr, GitHub, the
   Wayback Machine). Don't download or upload pictures.
-- Only what's public and about the events. Meetup also returns members' bios, cities and who
-  signed up to each event: never store or show those.
+- Only what's public and about the events, and no people (above). Meetup also returns
+  announcements, hosts, teams, members' bios, cities and who signed up to each event: never store
+  or show those.
 - Copy shown on the site is Spanish from Uruguay (voseo, "setiembre"), short and plain.
-- Published URLs are permanent. If an event or a profile must go, hide it in `overrides.json`;
-  don't let a rebuild drop it silently.
+- Published URLs are permanent. If an event must go, hide it in `overrides.json`; don't let a
+  rebuild drop it silently. A profile goes by leaving `people.keep`.
 
 ## Reference
 
 - [reference/sources.md](reference/sources.md): every source and curated file, their shapes, and how
-  the build joins them (dedupe, people identity, venues, photos). Read before editing a source.
+  the build joins them (dedupe, kept profiles, venues, photos). Read before editing a source.
 - [reference/curation.md](reference/curation.md): judgment calls: new groups, conference editions,
-  milestones, the story rail, enrichment, takedowns.
+  milestones, the story rail, enrichment, people, takedowns.
 - [reference/meetup.md](reference/meetup.md): Meetup's public GraphQL as the sync uses it, its
   quirks and limits. Read when a sync fails or needs a field it doesn't fetch.
