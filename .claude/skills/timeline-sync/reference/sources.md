@@ -133,7 +133,7 @@ place, add a `VENUE_ALIASES` entry.
 ## What the numbers count
 
 One scope everywhere: **communities' events** (layer `community`, not milestones). The hero,
-"En números", the archive's default view, places, the network and photo totals all count those;
+"En números", the archive's default view, places and photo totals all count those;
 "presenciales" where a chart is about meeting in person. The ecosystem layer (companies, academia,
 the State) is listed apart wherever it shows (a place's page, a profile, /timeline/fotos) and only
 counted when the archive's "Sumar el ecosistema" is on. Milestones are listed, never counted as
