@@ -8,7 +8,9 @@
  * - a link in story.json, or a slug the code names (the home's photo mosaic, OWU's own photos),
  *   to an event that doesn't exist; a story photo index past the event's photos;
  * - an event or profile URL that was published (in the base commit) and is gone, unless
- *   overrides.json hides it on purpose.
+ *   overrides.json hides it on purpose;
+ * - a takedown not in effect: a hidden profile, photo or event that still shows, or text that still
+ *   names someone taken down (people.redact).
  * Warnings are worth a look but don't break anything.
  *
  * Usage:
@@ -18,6 +20,7 @@ import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
+import { type Redaction, redactor } from "../../src/lib/timeline/redact";
 import type { TimelineCommunity, TimelineEvent, TimelinePerson } from "../../src/lib/timeline/types";
 
 const OUT = path.resolve("content/timeline");
@@ -35,7 +38,7 @@ const bySlug = new Map(events.map((event) => [event.slug, event]));
 const overrides = readJson<{
   hide?: string[];
   hidePhotos?: string[];
-  people?: { hide?: string[]; noPhoto?: string[] };
+  people?: { hide?: string[]; noPhoto?: string[]; redact?: Redaction[] };
 }>("overrides.json");
 
 const errors: string[] = [];
@@ -122,6 +125,20 @@ for (const src of overrides.hidePhotos ?? []) if (shown.has(src)) errors.push(`A
 for (const id of overrides.hide ?? [])
   if (events.some((event) => event.id === id || event.mergedIds?.includes(id)))
     errors.push(`Hidden event ${id} still shows`);
+// Every string the site shows, from events, profiles and communities
+const { names: namesTakenDown } = redactor(overrides.people?.redact ?? []);
+const strings = (value: unknown): string[] =>
+  typeof value === "string"
+    ? [value]
+    : value && typeof value === "object"
+      ? Object.values(value as Record<string, unknown>).flatMap(strings)
+      : [];
+for (const [at, value] of [
+  ...events.map((event) => [`/timeline/${event.slug}`, event] as const),
+  ...people.map((p) => [`/timeline/personas/${p.slug}`, p] as const),
+  ...[...communities.values()].map((c) => [`community ${c.slug}`, c] as const),
+])
+  if (strings(value).some(namesTakenDown)) errors.push(`${at} still names someone taken down (people.redact)`);
 
 // ---------------------------------------------------------------- what changed since the base
 

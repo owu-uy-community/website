@@ -135,5 +135,9 @@
     "Virtual jam Jul 31–Aug 2; in-person jam Aug 7–9 at Ingenio (LATU)": "Jam virtual del 31 de julio al 2 de agosto; jam presencial del 7 al 9 de agosto en Ingenio (LATU)",
     "Sala Idea Vilariño, ANTEL (in-person day 6 Aug); rest virtual": "Sala Idea Vilariño, Antel (jornada presencial el 6 de agosto); el resto, virtual",
     "Montevideo, Punta del Este, Rivera, Salto, Ciudad de la Costa (online participation allowed)": "Montevideo, Punta del Este, Rivera, Salto y Ciudad de la Costa (también se podía participar en línea)"
+  },
+  "people": {
+    "hide": ["damian-sire", "https://www.meetup.com/members/232064304/"],
+    "redact": [{ "names": ["Damián Siré", "damiansire"], "firstName": "Damián" }]
   }
 }

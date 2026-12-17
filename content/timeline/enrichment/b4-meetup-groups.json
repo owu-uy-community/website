@@ -653,7 +653,7 @@
   ]
  },
  "conf:io-extended-montevideo:2023-06-14": {
-  "description": "El **Google I/O Extended 2023 Montevideo** fue el encuentro de GDG Montevideo para repasar lo que Google había presentado en Google I/O y Google I/O Connect ese año. Se hizo el miércoles 14 de junio de 2023 en el auditorio de la Universidad ORT Uruguay, Campus Pocitos, con puertas abiertas a las 18:45.\n\nAbrió con un panel de repaso de las novedades, con Nicolás Bianchi (Mercado Libre), Martín Peruchena, Paula Martinez (Marvik) y la moderación de Joaquín Oribe (CreateThrive). Siguieron dos charlas técnicas: Damián Siré contó lo nuevo de Angular 16 y David DeRemer, fundador y CEO de Very Good Ventures, vino desde Estados Unidos para hablar de Flutter. Después hubo networking en el MBC Ombú.\n\nApoyaron el Centro de Innovación y Emprendimientos de la ORT, CreateThrive, Mercado Libre y Marvik. La plataforma de GDG registra 85 asistentes.",
+  "description": "El **Google I/O Extended 2023 Montevideo** fue el encuentro de GDG Montevideo para repasar lo que Google había presentado en Google I/O y Google I/O Connect ese año. Se hizo el miércoles 14 de junio de 2023 en el auditorio de la Universidad ORT Uruguay, Campus Pocitos, con puertas abiertas a las 18:45.\n\nAbrió con un panel de repaso de las novedades, con Nicolás Bianchi (Mercado Libre), Martín Peruchena, Paula Martinez (Marvik) y la moderación de Joaquín Oribe (CreateThrive). Siguieron dos charlas técnicas: una sobre lo nuevo de Angular 16 y otra de David DeRemer, fundador y CEO de Very Good Ventures, que vino desde Estados Unidos para hablar de Flutter. Después hubo networking en el MBC Ombú.\n\nApoyaron el Centro de Innovación y Emprendimientos de la ORT, CreateThrive, Mercado Libre y Marvik. La plataforma de GDG registra 85 asistentes.",
   "talks": [
    {
     "title": "Panel de repaso de Google I/O y Google I/O Connect",
@@ -665,10 +665,7 @@
     ]
    },
    {
-    "title": "Angular: What's new in Angular v16",
-    "speakers": [
-     "Damián Siré"
-    ]
+    "title": "Angular: What's new in Angular v16"
    },
    {
     "title": "Flutter: A Framework for Transformation",

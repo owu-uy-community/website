@@ -455,12 +455,6 @@ export const LA_MEETUP = {
         linkedin: "https://www.linkedin.com/in/cherta",
       },
       {
-        name: "Damian Sire",
-        role: "Community Dev",
-        image: "/images/team/damian_sire.webp",
-        linkedin: "https://www.linkedin.com/in/damiansire",
-      },
-      {
         name: "el cuervo",
         role: "",
         image: "/images/team/elcuervo.webp",
