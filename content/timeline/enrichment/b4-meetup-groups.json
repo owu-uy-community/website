@@ -1,0 +1,1134 @@
+{
+  "conf:devfest-montevideo:2012-11-05": {
+    "talks": [
+      {
+        "title": "Introducción a Google Developers Groups y Developer Relations"
+      },
+      {
+        "title": "Desafíos de la evolución arquitectónica para los servicios en la nube"
+      },
+      {
+        "title": "Mastering the New YouTube API (por Hangout)"
+      },
+      {
+        "title": "Introduction to Go"
+      },
+      {
+        "title": "The Web of Tomorrow"
+      },
+      {
+        "title": "Android Binding"
+      },
+      {
+        "title": "Google Analytics for Startups"
+      },
+      {
+        "title": "Google Cloud Endpoints"
+      }
+    ],
+    "venue": "Universidad Católica del Uruguay (Av. 8 de Octubre)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Agenda en Eventioz (copia en Wayback Machine)",
+        "url": "https://web.archive.org/web/20140207121550/https://eventioz.com.ar/e/devfest-uruguay/agenda"
+      },
+      {
+        "label": "Google Developers Blog: «DevFest season in the final stretch»",
+        "url": "https://developers.googleblog.com/2012/11/devfest-season-in-final-stretch.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agenda de DevFest Uruguay en Eventioz (Wayback Machine)",
+        "url": "https://web.archive.org/web/20140207121550/https://eventioz.com.ar/e/devfest-uruguay/agenda"
+      },
+      {
+        "label": "Google Developers Blog, noviembre de 2012",
+        "url": "https://developers.googleblog.com/2012/11/devfest-season-in-final-stretch.html"
+      },
+      {
+        "label": "Google Developers Blog, septiembre de 2012: la primera temporada de GDG DevFest",
+        "url": "https://developers.googleblog.com/gdg-devfest-season-community-organized-developer-events/"
+      }
+    ]
+  },
+  "conf:devfest-montevideo:2020-10-17": {
+    "city": "Online",
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-devfest-latam-2020-1/"
+      },
+      {
+        "label": "Evento en Meetup (GDG Montevideo)",
+        "url": "https://www.meetup.com/GDGMontevideo/events/273839037/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento en gdg.community.dev",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-devfest-latam-2020-1/"
+      },
+      {
+        "label": "Evento «DevFest Latam 2020» en Meetup (organizadores)",
+        "url": "https://www.meetup.com/GDGMontevideo/events/273839037/"
+      }
+    ]
+  },
+  "conf:devfest-montevideo:2022-12-03": {
+    "city": "Online",
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG (GDG Montevideo)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-devfest-latam-2022/"
+      },
+      {
+        "label": "Evento en la plataforma de GDG (GDG Open, con oradores)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-latam-2022/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento de GDG Montevideo en gdg.community.dev",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-devfest-latam-2022/"
+      },
+      {
+        "label": "Página del evento de GDG Open en gdg.community.dev (oradores, presentadores y registrados)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-latam-2022/"
+      }
+    ]
+  },
+  "conf:devfest-montevideo:2024-11-16": {
+    "talks": [
+      {
+        "title": "¡Bienvenidos a CodeMatic 3000: La Revolución Angular-Firebase!"
+      },
+      {
+        "title": "Panel: Sabre & Google: Building the Future of Travel"
+      },
+      {
+        "title": "Taller: Automatización Inteligente: Diseño de Asistentes y Flujos con LLMs"
+      },
+      {
+        "title": "Google Firebase aplicado al desarrollo de aplicaciones de computación espacial"
+      },
+      {
+        "title": "Creando webs multitenant con Next.js"
+      },
+      {
+        "title": "Enterprise AI: Claves para apalancar la innovación con AI"
+      },
+      {
+        "title": "Taller: Creating a space shooter game with Flutter and Flame"
+      },
+      {
+        "title": "Taller: Responsible AI Session"
+      },
+      {
+        "title": "Patrones para mejorar el performance y la mantenibilidad de las aplicaciones"
+      },
+      {
+        "title": "Taller: El Valor del Design Sprint Remoto: De la Teoría a la Práctica"
+      },
+      {
+        "title": "The Blockchain Revolution"
+      },
+      {
+        "title": "Taller: Creando tu primera app en Flutter: De la idea al código"
+      },
+      {
+        "title": "TensorFlow Data Validation para monitoreo de modelos"
+      },
+      {
+        "title": "Inteligencia Artificial: qué es relevante para mi proyecto o mi emprendimiento, y para mi carrera"
+      },
+      {
+        "title": "Taller: De cero a trazabilidad total con OpenTelemetry"
+      },
+      {
+        "title": "Experiencias de Inteligencia Artificial en proyectos reales"
+      },
+      {
+        "title": "Taller: Optimising AI cost: mindful use of AI"
+      },
+      {
+        "title": "World simulators - Un experimento"
+      }
+    ],
+    "attendance": "700 asistentes registrados en la plataforma de GDG",
+    "venue": "Auditorio del LATU (Av. Italia 6201)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-devfest-montevideo-2024/"
+      },
+      {
+        "label": "Video resumen del DevFest Montevideo 2024 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=rUU81k8H56M"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento en gdg.community.dev (descripción, agenda y oradores)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-devfest-montevideo-2024/"
+      },
+      {
+        "label": "Video «DevFest Montevideo 2024» en el canal de GDG Uruguay",
+        "url": "https://www.youtube.com/watch?v=rUU81k8H56M"
+      }
+    ]
+  },
+  "meetup:120887702": {
+    "talks": [
+      {
+        "title": "Docker"
+      }
+    ],
+    "venue": "CASE UY, oficina 11 (San José 1337, esquina Ejido)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/DevOps-MVD/events/120887702/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/120887702/"
+      },
+      {
+        "label": "Evento «Mysql integration!!!» de DevOps MVD en Wayback Machine (datos del grupo: fundación, organizadores, sponsors)",
+        "url": "https://web.archive.org/web/20140822121020/http://www.meetup.com/DevOps-MVD/events/125606362/"
+      }
+    ]
+  },
+  "meetup:125606362": {
+    "venue": "Salón comunal del edificio Puerta del Sol (Bvar. España 2666)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup (DevOps MVD)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/125606362/"
+      },
+      {
+        "label": "Evento en Meetup (grupo de MySQL)",
+        "url": "https://www.meetup.com/the-montevideo-mysql-meetup-group/events/125664702/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/125606362/"
+      },
+      {
+        "label": "Evento «Reunión de Julio» del Montevideo MySQL Meetup Group",
+        "url": "https://www.meetup.com/the-montevideo-mysql-meetup-group/events/125664702/"
+      }
+    ]
+  },
+  "meetup:131495332": {
+    "talks": [
+      {
+        "title": "The bright side of the moon (Lua con nginx y Redis)",
+        "slides": "https://slides.com/kernelp4nic/the-bright-side-of-the-moon-rb"
+      }
+    ],
+    "venue": "CASE UY, oficina 11 (San José 1337, esquina Ejido)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/DevOps-MVD/events/131495332/"
+      },
+      {
+        "label": "Diapositivas de «The bright side of the moon»",
+        "url": "https://slides.com/kernelp4nic/the-bright-side-of-the-moon-rb"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/131495332/"
+      }
+    ]
+  },
+  "meetup:170284512": {
+    "talks": [
+      {
+        "title": "Vagrant + Docker",
+        "slides": "https://www.slideshare.net/3dgiordano/vagrant-docker"
+      },
+      {
+        "title": "Introducción a Docker"
+      }
+    ],
+    "venue": "CASE UY (Martí 3214, esquina Ellauri)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/DevOps-MVD/events/170284512/"
+      },
+      {
+        "label": "Diapositivas de «Vagrant + Docker» (SlideShare)",
+        "url": "https://www.slideshare.net/3dgiordano/vagrant-docker"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/170284512/"
+      }
+    ]
+  },
+  "meetup:171955532": {
+    "venue": "CASE UY (Martí 3214, esquina Ellauri)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/DevOps-MVD/events/171955532/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/171955532/"
+      }
+    ]
+  },
+  "meetup:186270642": {
+    "talks": [
+      {
+        "title": "Elasticsearch y el stack ELK para visualizar y monitorear logs"
+      },
+      {
+        "title": "Experiencias con grandes despliegues de OpenStack"
+      }
+    ],
+    "venue": "CASE UY (Martí 3214, esquina Ellauri)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/DevOps-MVD/events/186270642/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/DevOps-MVD/events/186270642/"
+      }
+    ]
+  },
+  "conf:gdg-montevideo-hackathons:2025-07-26": {
+    "attendance": "45 asistentes registrados en la plataforma de GDG (cupo de 50)",
+    "venue": "Xmartlabs (Bvar. España 2529)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-ai-hackathon-build-your-mcp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento en gdg.community.dev (consigna, agenda, anfitriones y jurado)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-ai-hackathon-build-your-mcp/"
+      }
+    ]
+  },
+  "conf:gdg-montevideo-hackathons:2025-10-24": {
+    "venue": "Centro de Eventos del Parque de Innovación del LATU",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-hackathon-de-videojuegos-en-campus-party/"
+      },
+      {
+        "label": "Nota previa en El Observador",
+        "url": "https://www.elobservador.com.uy/ciencia-y-tecnologia/se-viene-la-campus-party-2025-innovacion-ia-y-cultura-maker-n6020240"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento en gdg.community.dev (consigna y fechas)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-hackathon-de-videojuegos-en-campus-party/"
+      },
+      {
+        "label": "El Observador: «Se viene la Campus Party 2025: innovación, IA y cultura maker»",
+        "url": "https://www.elobservador.com.uy/ciencia-y-tecnologia/se-viene-la-campus-party-2025-innovacion-ia-y-cultura-maker-n6020240"
+      }
+    ]
+  },
+  "meetup:173913102": {
+    "venue": "Bitácora Bar (Sarmiento y Luis de la Torre)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/173913102/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/173913102/"
+      },
+      {
+        "label": "Evento en Meetup, copia de agosto de 2014 en Wayback Machine (descripción del grupo y comentarios)",
+        "url": "https://web.archive.org/web/20140817192659/http://www.meetup.com/Hackers-Founders-MVD/events/173913102/"
+      }
+    ]
+  },
+  "meetup:181498302": {
+    "venue": "Bitácora Bar (Sarmiento y Luis de la Torre)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/181498302/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/181498302/"
+      },
+      {
+        "label": "Evento en Meetup, copia de julio de 2014 en Wayback Machine (anfitriones y comentarios)",
+        "url": "https://web.archive.org/web/20140703035533/http://www.meetup.com/Hackers-Founders-MVD/events/181498302/"
+      }
+    ]
+  },
+  "meetup:184809592": {
+    "venue": "Bitácora Bar (Sarmiento y Luis de la Torre)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/184809592/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/184809592/"
+      },
+      {
+        "label": "Evento en Meetup, copia de agosto de 2014 en Wayback Machine (anfitriones y comentarios)",
+        "url": "https://web.archive.org/web/20140817201338/http://www.meetup.com/Hackers-Founders-MVD/events/184809592/"
+      }
+    ]
+  },
+  "meetup:220195965": {
+    "venue": "Mess Bar (Gabriel Pereira 3064, esquina Ellauri)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/220195965/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup, copia de marzo de 2015 en Wayback Machine (aviso del cambio de bar)",
+        "url": "https://web.archive.org/web/20150329234315/http://www.meetup.com/Hackers-Founders-MVD/events/220195965/"
+      },
+      {
+        "label": "Evento de abril de 2015 en Meetup (comentario sobre el ruido en Mess Bar)",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/221460179/"
+      }
+    ]
+  },
+  "meetup:221460179": {
+    "venue": "Brickell (Juan Manuel Blanes 1175)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/221460179/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/Hackers-Founders-MVD/events/221460179/"
+      }
+    ]
+  },
+  "conf:io-extended-montevideo:2023-06-14": {
+    "talks": [
+      {
+        "title": "Panel de repaso de Google I/O y Google I/O Connect"
+      },
+      {
+        "title": "Angular: What's new in Angular v16"
+      },
+      {
+        "title": "Flutter: A Framework for Transformation"
+      }
+    ],
+    "attendance": "85 asistentes registrados en la plataforma de GDG",
+    "venue": "Auditorio de la Universidad ORT Uruguay, Campus Pocitos (Bvar. España 2633)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2023-montevideo/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento en gdg.community.dev (descripción, agenda y oradores)",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2023-montevideo/"
+      }
+    ]
+  },
+  "conf:io-extended-montevideo:2024-06-13": {
+    "talks": [
+      {
+        "title": "Gemini: la magIA de Google"
+      },
+      {
+        "title": "A todo Firebase, IO Race"
+      },
+      {
+        "title": "El futuro de cross-platform: Kotlin Multiplatform"
+      }
+    ],
+    "attendance": "104 asistentes registrados en la plataforma de GDG",
+    "venue": "Auditorio de la Universidad ORT Uruguay, Campus Pocitos (Bvar. España 2633)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/IMG_20240613_195149.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/IMG_20240613_200645.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/",
+        "banner": true
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/IMG_20240613_204731.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/IMG_20240613_204635.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/IMG_20240613_210928-EDIT.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/",
+        "banner": true
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/IMG_20240613_210920.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/",
+        "banner": true
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_221710430.MP.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_222906096.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_225713860.MP.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_225717518.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_233210732.MP.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_233212972.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_233217000.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "src": "https://res.cloudinary.com/startup-grind/image/upload/c_limit,f_auto,h_1080,q_auto:good,w_1440/v1/gcs/platform-data-goog/event_wrapup/PXL_20240613_221441664.jpg",
+        "by": "GDG Montevideo",
+        "source": "Sitio de GDG Montevideo (gdg.community.dev)",
+        "page": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Evento en la plataforma de GDG",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "label": "Video del evento (YouTube, GDG Uruguay)",
+        "url": "https://www.youtube.com/watch?v=ktHMgUa2Smw"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del evento en gdg.community.dev",
+        "url": "https://gdg.community.dev/events/details/google-gdg-montevideo-presents-google-io-extended-2024-montevideo/"
+      },
+      {
+        "label": "Video «Google I/O Extended 2024 Montevideo» en YouTube",
+        "url": "https://www.youtube.com/watch?v=ktHMgUa2Smw"
+      }
+    ]
+  },
+  "meetup:239483269": {
+    "talks": [
+      {
+        "title": "¿Por qué elegimos Node y React para nuestras interfaces web?"
+      },
+      {
+        "title": "¿Cómo desarrollar una app mobile entre +70 personas y no morir en el intento?"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/239483269/"
+      },
+      {
+        "label": "Transmisión del evento (YouTube)",
+        "url": "https://www.youtube.com/watch?v=W9oxsBjlCkw"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Transmisión «Meetup» del 31 de mayo de 2017, enlazada desde el evento",
+        "url": "https://www.youtube.com/watch?v=W9oxsBjlCkw"
+      }
+    ]
+  },
+  "meetup:242359948": {
+    "talks": [
+      {
+        "title": "Mercado Libre Open Source"
+      },
+      {
+        "title": "Infraestructura y backend: Fury, la plataforma de Mercado Libre basada en Docker y AWS"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/242359948/"
+      },
+      {
+        "label": "Transmisión del evento (YouTube)",
+        "url": "https://www.youtube.com/watch?v=I6vzQmZ6ZEs"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Transmisión «Mercado Libre Tech Talk» del 23 de agosto de 2017 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=I6vzQmZ6ZEs"
+      }
+    ]
+  },
+  "meetup:244684904": {
+    "talks": [
+      {
+        "title": "Iterar, hasta el infinito y más allá"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://secure.meetupstatic.com/photos/event/5/6/a/8/highres_465802184.jpeg",
+        "by": "Mercado Libre Tech Talks",
+        "source": "Meetup",
+        "page": "https://www.meetup.com/Mercado-Libre-Tech-Talks/photos/27798891/465802184/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/244684904/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      }
+    ]
+  },
+  "meetup:249637181": {
+    "talks": [
+      {
+        "title": "Big Data – Melidata"
+      },
+      {
+        "title": "Machine Learning – Recomendaciones: word embeddings y meta-prod2vec"
+      }
+    ],
+    "venue": "Auditorio WTC Torre 4 (Luis Bonavita esquina Lecueder)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/249637181/"
+      },
+      {
+        "label": "Transmisión del evento (YouTube)",
+        "url": "https://www.youtube.com/watch?v=ZPdRjh9B8mY"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Transmisión «Mercadolibre Tech Talk» del 25 de abril de 2018 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=ZPdRjh9B8mY"
+      }
+    ]
+  },
+  "meetup:256355047": {
+    "talks": [
+      {
+        "title": "Machine Learning – Computer Vision"
+      },
+      {
+        "title": "Site Reliability Engineering: monitoreando más de 4000 aplicaciones"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://secure.meetupstatic.com/photos/event/1/c/f/5/600_476647413.jpeg",
+        "by": "Mercado Libre Tech Talks",
+        "source": "Meetup",
+        "page": "https://www.meetup.com/Mercado-Libre-Tech-Talks/photos/29475238/476647413/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/256355047/"
+      },
+      {
+        "label": "Transmisión del evento (YouTube)",
+        "url": "https://www.youtube.com/watch?v=8Xf-KjMb8Ik"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Transmisión «Mercado Libre tech talk - Machine Learning - Computer vision / Site Reliability Engineering» (YouTube)",
+        "url": "https://www.youtube.com/watch?v=8Xf-KjMb8Ik"
+      }
+    ]
+  },
+  "meetup:260505105": {
+    "talks": [
+      {
+        "title": "La escala MELI",
+        "video": "https://www.youtube.com/watch?v=5Aj_5uGsMg4"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/260505105/"
+      },
+      {
+        "label": "Transmisión de la charla (YouTube)",
+        "url": "https://www.youtube.com/watch?v=5Aj_5uGsMg4"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Página del grupo en Meetup, copia de enero de 2022 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20220126085253/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Transmisión «Mercado Libre Tech Talk - La escala MELI» (YouTube)",
+        "url": "https://www.youtube.com/watch?v=5Aj_5uGsMg4"
+      }
+    ]
+  },
+  "meetup:264502782": {
+    "talks": [
+      {
+        "title": "Workshop: Categorización de productos con deep learning"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://secure.meetupstatic.com/photos/event/a/3/2/5/highres_484541765.jpeg",
+        "by": "Mercado Libre Tech Talks",
+        "source": "Meetup",
+        "page": "https://www.meetup.com/Mercado-Libre-Tech-Talks/photos/27798891/484541765/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/264502782/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de octubre de 2019 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20191006134900/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      },
+      {
+        "label": "Página del grupo en Meetup, copia de enero de 2022 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20220126085253/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      }
+    ]
+  },
+  "meetup:266053471": {
+    "talks": [
+      {
+        "title": "Workshop: Introducción a SwiftUI"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39 (Dr. Luis Bonavita 1248)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/266053471/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de enero de 2022 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20220126085253/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      }
+    ]
+  },
+  "meetup:266949319": {
+    "talks": [
+      {
+        "title": "Mercado Puntos: un programa de beneficios para todo el ecosistema"
+      },
+      {
+        "title": "Crear el catálogo de Mercado Libre: ¡La Odisea!"
+      }
+    ],
+    "venue": "Mercado Libre, World Trade Center Torre 4, piso 39",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://secure.meetupstatic.com/photos/event/8/2/b/9/highres_487353465.jpeg",
+        "by": "Mercado Libre Tech Talks",
+        "source": "Meetup",
+        "page": "https://www.meetup.com/Mercado-Libre-Tech-Talks/photos/30576257/487353465/"
+      },
+      {
+        "src": "https://secure.meetupstatic.com/photos/event/6/8/a/highres_487141674.jpeg",
+        "by": "Mercado Libre Tech Talks",
+        "source": "Meetup",
+        "page": "https://www.meetup.com/Mercado-Libre-Tech-Talks/photos/30576257/487141674/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/Mercado-Libre-Tech-Talks/events/266949319/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página del grupo en Meetup, copia de enero de 2022 en Wayback Machine (descripción del evento)",
+        "url": "https://web.archive.org/web/20220126085253/https://www.meetup.com/Mercado-Libre-Tech-Talks/"
+      }
+    ]
+  },
+  "meetup:135095232": {
+    "venue": "CASE UY, oficina 11 (San José 1337, esquina Ejido)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/PHPmvd/events/135095232/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/PHPmvd/events/135095232/"
+      },
+      {
+        "label": "Evento en Meetup, copia de marzo de 2014 en Wayback Machine",
+        "url": "https://web.archive.org/web/20140315204538/http://www.meetup.com/PHPmvd/events/135095232/"
+      },
+      {
+        "label": "Página de eventos pasados de PHP MVD, copia de mayo de 2014 en Wayback Machine (datos del grupo y sponsors)",
+        "url": "https://web.archive.org/web/20140529182414/http://www.meetup.com/PHPmvd/events/past/?scroll=true"
+      }
+    ]
+  },
+  "meetup:153903482": {
+    "venue": "CASE UY, oficina 11 (San José 1337, esquina Ejido)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/PHPmvd/events/153903482/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/PHPmvd/events/153903482/"
+      }
+    ]
+  },
+  "meetup:169552302": {
+    "talks": [
+      {
+        "title": "Profiling de una aplicación de terceros con Xdebug profiler"
+      }
+    ],
+    "venue": "CASE UY (Martí 3214, esquina Ellauri)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/PHPmvd/events/169552302/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Evento en Meetup (comentarios de los asistentes)",
+        "url": "https://www.meetup.com/PHPmvd/events/169552302/"
+      }
+    ]
+  },
+  "github:PHPmvd/phpday-website:2015-07-25:phpday-uruguay-2015-1-edicion": {
+    "talks": [
+      {
+        "title": "Deployando con Rocketeer"
+      },
+      {
+        "title": "Cómo diseñar APIs RESTful sin morir en el intento",
+        "slides": "https://speakerdeck.com/av4tar/restful-para-todos"
+      },
+      {
+        "title": "Intro a D3 para los más chambones"
+      },
+      {
+        "title": "Desarrollo ágil de software: Scrum y XP",
+        "slides": "https://www.slideshare.net/pablolis/introduccin-al-desarrollo-gil-de-software-en-php-day-2015"
+      },
+      {
+        "title": "Testing como herramienta de inclusión social y laboral para nuestros jóvenes (Proyecto Nahual)",
+        "slides": "https://docs.google.com/presentation/d/1E6rexbnrm8cb_mkrLwz0IlgkrGOncNTCMfTio0r4x-I/edit?usp=sharing"
+      },
+      {
+        "title": "HTML5 + jQuery + PHP"
+      },
+      {
+        "title": "PHP endemoniado, una plataforma de mensajería sobre PHP y MySQL"
+      },
+      {
+        "title": "Docker from the basics to orchestration",
+        "slides": "https://speakerdeck.com/wsilva/talk-on-php-day-uruguay-about-docker"
+      },
+      {
+        "title": "¿Qué pasa con git?"
+      },
+      {
+        "title": "Procesando Salesforce Outbound Messages con PHP en Heroku",
+        "slides": "https://speakerdeck.com/aldoforce/procesando-salesforce-outbound-messages-con-php-en-heroku"
+      },
+      {
+        "title": "Dentro de un backend: ¿está mi aplicación funcionando?",
+        "slides": "https://www.slideshare.net/sandinosaso/dentro-de-un-backend"
+      },
+      {
+        "title": "Intro a BDD",
+        "slides": "https://speakerdeck.com/iambrosi/introduccion-a-bdd-phpdayuy-2015"
+      },
+      {
+        "title": "Introducción a Symfony 2",
+        "slides": "https://github.com/vallejos/phpday-2015-symfony-presentation"
+      },
+      {
+        "title": "Introduction to MongoDB"
+      },
+      {
+        "title": "reload? no seas malo!"
+      },
+      {
+        "title": "WordPress, mucho más que un CMS para blogs",
+        "slides": "https://www.slideshare.net/dbertinat1/wordpress-mucho-ms-que-un-cms-para-blogsphpday-uy"
+      },
+      {
+        "title": "Yii inicios",
+        "slides": "https://www.slideshare.net/slideshow/embed_code/key/q3OfQVstdxGD6R"
+      },
+      {
+        "title": "Blog de noticias tecnológicas",
+        "slides": "https://es.slideshare.net/FabiLarrosa/blog-tecnologico"
+      },
+      {
+        "title": "Composer y el país del nunca jamás"
+      },
+      {
+        "title": "Drupal: ¿qué es? Y qué hay de nuevo en la versión 8"
+      },
+      {
+        "title": "Laravel en Plan Ceibal",
+        "slides": "https://speakerdeck.com/martinm/laravel-en-plan-ceibal"
+      },
+      {
+        "title": "Ansible, Vagrant y otras yerbas"
+      },
+      {
+        "title": "Unicornios y navegadores, del mobile a la web"
+      },
+      {
+        "title": "Aplicaciones modernas en PHP"
+      }
+    ],
+    "venue": "Escuela Superior de Informática del Buceo (Av. Rivera 3729 bis)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://raw.githubusercontent.com/PHPmvd/phpday-website/master/web/assets/flyer-phpday-2015.png",
+        "by": "PHP Montevideo (PHPmvd)",
+        "source": "GitHub · PHPmvd/phpday-website",
+        "page": "https://github.com/PHPmvd/phpday-website/blob/master/web/assets/flyer-phpday-2015.png",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Código del sitio phpday.uy en GitHub (grilla y oradores)",
+        "url": "https://github.com/PHPmvd/phpday-website"
+      },
+      {
+        "label": "Nota de la Universidad ORT",
+        "url": "https://www.ort.edu.uy/en/news/phpday-web-technology-day-31185"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub · PHPmvd/phpday-website: SOBREPHPDAY.md",
+        "url": "https://github.com/PHPmvd/phpday-website/blob/master/SOBREPHPDAY.md"
+      },
+      {
+        "label": "GitHub · PHPmvd/phpday-website: grilla (config/schedule.yml)",
+        "url": "https://github.com/PHPmvd/phpday-website/blob/master/config/schedule.yml"
+      },
+      {
+        "label": "GitHub · PHPmvd/phpday-website: oradores (config/speakers.yml)",
+        "url": "https://github.com/PHPmvd/phpday-website/blob/master/config/speakers.yml"
+      },
+      {
+        "label": "Afiche del PHPDay 2015 en el repositorio del sitio",
+        "url": "https://github.com/PHPmvd/phpday-website/blob/master/web/assets/flyer-phpday-2015.png"
+      },
+      {
+        "label": "Universidad ORT: «PHPday, el día de la tecnología web» (30/07/2015)",
+        "url": "https://www.ort.edu.uy/en/news/phpday-web-technology-day-31185"
+      }
+    ]
+  },
+  "meetup:239386263": {
+    "sources": [
+      {
+        "label": "Tacuarembó Desarrolla en Meetup (Wayback Machine, agosto de 2017)",
+        "url": "https://web.archive.org/web/20170825012755/https://www.meetup.com/tacuarembo-desarrolla/"
+      }
+    ]
+  },
+  "meetup:239829708": {
+    "sources": [
+      {
+        "label": "Tacuarembó Desarrolla en Meetup (Wayback Machine, agosto de 2017)",
+        "url": "https://web.archive.org/web/20170825012755/https://www.meetup.com/tacuarembo-desarrolla/"
+      }
+    ]
+  },
+  "meetup:241001996": {
+    "sources": [
+      {
+        "label": "Tacuarembó Desarrolla en Meetup (Wayback Machine, agosto de 2017)",
+        "url": "https://web.archive.org/web/20170825012755/https://www.meetup.com/tacuarembo-desarrolla/"
+      }
+    ]
+  },
+  "meetup:244315150": {
+    "sources": [
+      {
+        "label": "Tacuarembó Desarrolla en Meetup (Wayback Machine, agosto de 2017)",
+        "url": "https://web.archive.org/web/20170825012755/https://www.meetup.com/tacuarembo-desarrolla/"
+      }
+    ]
+  }
+}

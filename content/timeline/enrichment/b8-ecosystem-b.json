@@ -1,0 +1,1259 @@
+{
+  "conf:ingenieria-demuestra:2009": {
+    "attendance": "más de 400 personas",
+    "venue": "Edificio Polifuncional de la Facultad de Ingeniería (UdelaR), Senda Nelson Landoni esq. Julio Herrera y Reissig",
+    "photos": [
+      {
+        "src": "https://idm.uy/2009/images/gente.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto1.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto2.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto3.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto4.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto5.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto6.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto7.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "src": "https://idm.uy/2009/images/foto8.jpg",
+        "by": "Fundación Julio Ricaldoni",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2009/multimedia.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2009",
+        "url": "https://idm.uy/2009/"
+      },
+      {
+        "label": "Programa de la jornada",
+        "url": "https://idm.uy/2009/programa.html"
+      },
+      {
+        "label": "Repercusiones en prensa",
+        "url": "https://idm.uy/2009/repercusiones.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ingeniería deMuestra 2009 (sitio oficial)",
+        "url": "https://idm.uy/2009/"
+      },
+      {
+        "label": "Ingeniería deMuestra 2009: videos y fotos",
+        "url": "https://idm.uy/2009/multimedia.html"
+      },
+      {
+        "label": "Facultad de Ingeniería: informe «Ingeniería deMuestra 10 años» (2018)",
+        "url": "https://www.fing.edu.uy/sites/default/files/noticias/2018/11/34413/IdM2018_informe.pdf"
+      }
+    ]
+  },
+  "conf:sharing-the-point-montevideo:2012-01-23": {
+    "venue": "Oficinas de Microsoft Uruguay, Mercosur Business Center (Cebollatí 1474, piso 5)",
+    "talks": [
+      {
+        "title": "Building the Perfect SharePoint Farm"
+      },
+      {
+        "title": "Architecting SharePoint for Scalability and Enforceable Governance"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica: Uruguay SharePoint Community Launch",
+        "url": "https://collabshow.com/2012/01/23/uruguay-sharepoint-community-launch"
+      },
+      {
+        "label": "Anuncio de las sedes de la gira",
+        "url": "https://collabshow.com/2012/01/10/sharing-the-point-venues-in-argentina-uruguay-and-chile-announced/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Collabshow: Uruguay SharePoint Community Launch, 23/01/2012",
+        "url": "https://collabshow.com/2012/01/23/uruguay-sharepoint-community-launch"
+      },
+      {
+        "label": "Collabshow: Sharing The Point venues in Argentina, Uruguay, and Chile announced, 10/01/2012",
+        "url": "https://collabshow.com/2012/01/10/sharing-the-point-venues-in-argentina-uruguay-and-chile-announced/"
+      },
+      {
+        "label": "Bamboo Solutions: Sharing the Point South America Tour to begin 1/21 in Buenos Aires",
+        "url": "https://bamboosolutions.com/?p=1660"
+      }
+    ]
+  },
+  "conf:condatos:2013-06-26": {
+    "attendance": "501 participantes locales y 149 de 23 países; 1917 personas la siguieron en línea",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/2852/9225210731_8bd4ccb02e_b.jpg",
+        "by": "Josema Alonso",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/josema_a/9225210731/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3787/9225212053_b35cf072a5_b.jpg",
+        "by": "Josema Alonso",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/josema_a/9225212053/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3719/9149376159_1d37a9fc68_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9149376159/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos de AbreLatam 2013 en Flickr",
+        "url": "https://www.flickr.com/photos/abrelatam/"
+      },
+      {
+        "label": "Invitación a AbreLatam 2013 (lista de Open Knowledge)",
+        "url": "https://lists-archive.okfn.org/pipermail/okfn-br/2013-May/025986.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agesic: Implementación de la estrategia de Datos Abiertos de Gobierno de Uruguay",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/implementacion-estrategia-datos-abiertos-gobierno-uruguay-1"
+      },
+      {
+        "label": "Agesic: II Conferencia Regional de Datos Abiertos en América Latina y el Caribe",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/ii-conferencia-regional-de-datos-abiertos-en-america-latina-y-el-caribe"
+      },
+      {
+        "label": "Lista okfn-br: «Estás invitado a ABRE LATAM» (mayo de 2013)",
+        "url": "https://lists-archive.okfn.org/pipermail/okfn-br/2013-May/025986.html"
+      },
+      {
+        "label": "Flickr: Conferencia Datos Abiertos Uruguay 2013",
+        "url": "https://www.flickr.com/photos/josema_a/9225210731/"
+      },
+      {
+        "label": "Agesic: AbreLatam y ConDatos, Uruguay recibió a la comunidad de datos (06/11/2023)",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/abrelatam-condatos-uruguay-recibio-comunidad-datos-america-latina-caribe"
+      }
+    ]
+  },
+  "conf:dateidea:2014-09-12": {
+    "attendance": "unos 70 participantes en 12 equipos",
+    "sources": [
+      {
+        "label": "BID Gobernarte: «La Hackatón de Montevideo (Uruguay)» (archivado)",
+        "url": "https://web.archive.org/web/20230722180828/https://blogs.iadb.org/administracion-publica/es/la-hackaton-de-montevideo-uruguay/"
+      },
+      {
+        "label": "BID Gobernarte: «Lecciones de una hackatón charrúa» (archivado)",
+        "url": "https://web.archive.org/web/20190723222602/https://blogs.iadb.org/administracion-publica/es/lecciones-de-una-hackaton-charrua/"
+      }
+    ]
+  },
+  "conf:clei:2014-09-15": {
+    "talks": [
+      {
+        "title": "Bioinformatics: Algorithms applied to molecular sequences with practical applications"
+      },
+      {
+        "title": "Privacy Concerns: The Clash between Technological Capabilities and Societal Expectations"
+      },
+      {
+        "title": "Models Engineering. Application to organizational alignment in software-intensive systems"
+      },
+      {
+        "title": "Spatial Cognition in Biologically Inspired Robots"
+      },
+      {
+        "title": "Recent Advances in Non-Local Image Restoration and Video Inpainting"
+      },
+      {
+        "title": "Mobile Cloud Networking"
+      },
+      {
+        "title": "The Phone as Wellness Guardian"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de CLEI 2014",
+        "url": "https://clei.org/clei2014/home/index.html"
+      },
+      {
+        "label": "Conferencias centrales (keynotes)",
+        "url": "https://clei.org/clei2014/keynotes-2/index.html"
+      },
+      {
+        "label": "Acta de la asamblea general del CLEI 2014 (PDF)",
+        "url": "https://clei.org/site/wp-content/uploads/2022/12/ActaAsamblea2014.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CLEI 2014: sitio oficial",
+        "url": "https://clei.org/clei2014/home/index.html"
+      },
+      {
+        "label": "CLEI 2014: keynotes",
+        "url": "https://clei.org/clei2014/keynotes-2/index.html"
+      },
+      {
+        "label": "Universidad ORT Uruguay: participación en la organización de la XL CLEI (29/09/2014)",
+        "url": "https://www.ort.edu.uy/en/57640/32/la-universidad-ort-uruguay-participo-en-la-organizacion-de-la-“xl-conferencia-latinoamericana-en-informatica”.html"
+      },
+      {
+        "label": "CLEI: acta de la asamblea general 2014",
+        "url": "https://clei.org/site/wp-content/uploads/2022/12/ActaAsamblea2014.pdf"
+      }
+    ]
+  },
+  "meetup:219613406": {
+    "sources": [
+      {
+        "label": "Meetup: Montevideo Entrepreneurs Meetup (archivado, 2016)",
+        "url": "https://web.archive.org/web/20161114140136/http://www.meetup.com/Montevideo-Entrepreneurship-Meetup/events/219613406/"
+      }
+    ]
+  },
+  "meetup:230755466": {
+    "attendance": "18 anotados",
+    "venue": "HeyChopp, Juan Paullier 1436 esq. Rivera",
+    "city": "Montevideo",
+    "sources": [
+      {
+        "label": "Meetup: Cervezas y FinTech (archivado, 10/05/2016)",
+        "url": "https://web.archive.org/web/20160510135130/http://www.meetup.com/FinTech-Montevideo/events/230755466/"
+      }
+    ]
+  },
+  "meetup:232142791": {
+    "attendance": "8 asistentes",
+    "venue": "HeyChopp, Juan Paullier 1436 esq. Rivera",
+    "city": "Montevideo",
+    "sources": [
+      {
+        "label": "Meetup: Cervezas y FinTech 2 (archivado, 16/07/2016)",
+        "url": "https://web.archive.org/web/20160716035724/http://www.meetup.com/FinTech-Montevideo/events/232142791/"
+      }
+    ]
+  },
+  "conf:hackathon-agro:2016-09": {
+    "photos": [
+      {
+        "src": "https://assets.publishing.service.gov.uk/media/5a60ceb940f0b65266e7879f/s960_20160917_115037.jpg",
+        "by": "Embajada Británica en Montevideo",
+        "source": "GOV.UK",
+        "page": "https://www.gov.uk/government/news/the-embassy-organised-the-first-agro-hackathon-in-uruguay"
+      },
+      {
+        "src": "https://assets.publishing.service.gov.uk/media/5a612b6eed915d7dfb583437/s300_IMG_3996.JPG",
+        "by": "Embajada Británica en Montevideo",
+        "source": "GOV.UK",
+        "page": "https://www.gov.uk/government/news/the-embassy-organised-the-first-agro-hackathon-in-uruguay"
+      }
+    ],
+    "links": [
+      {
+        "label": "Video resumen de la HackathonAGRO 2016 (CUTI)",
+        "url": "https://www.youtube.com/watch?v=tLWuWnr3WCg"
+      },
+      {
+        "label": "Repercusión en prensa de la edición 2016 (PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/5a82068840f0b6230269a6f9/HACKATHON_comms_report_-_Expo_Prado_2016.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GOV.UK: The Embassy organised the First Agro Hackathon in Uruguay (29/09/2016)",
+        "url": "https://www.gov.uk/government/news/the-embassy-organised-the-first-agro-hackathon-in-uruguay"
+      },
+      {
+        "label": "CUTI: Primera Hackathon Agro fue todo un éxito (22/09/2016)",
+        "url": "https://cuti.org.uy/en/institucionales/primera-hackathon-agro-fue-todo-un-exito/"
+      },
+      {
+        "label": "GOV.UK: The British pavilion at Expo Prado 2016 was a great success",
+        "url": "https://www.gov.uk/government/news/the-british-pavilion-at-expo-prado-2016-was-a-great-success"
+      }
+    ]
+  },
+  "meetup:233373692": {
+    "attendance": "9 asistentes",
+    "city": "Montevideo",
+    "talks": [
+      {
+        "title": "Desde Rusia, la plataforma Cbonds de información financiera"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: Desde Rusia, la plataforma Cbonds de información financiera (archivado, 23/09/2016)",
+        "url": "https://web.archive.org/web/20160923153209/http://www.meetup.com/FinTech-Montevideo/events/233373692/"
+      },
+      {
+        "label": "Meetup: FinTech Montevideo, página del grupo (archivada, 14/05/2019)",
+        "url": "https://web.archive.org/web/20190514134000/https://www.meetup.com/FinTech-Montevideo/"
+      }
+    ]
+  },
+  "meetup:235744548": {
+    "attendance": "22 asistentes",
+    "city": "Montevideo",
+    "sources": [
+      {
+        "label": "Meetup: FinTech Montevideo, página del grupo (archivada, 14/05/2019)",
+        "url": "https://web.archive.org/web/20190514134000/https://www.meetup.com/FinTech-Montevideo/"
+      }
+    ]
+  },
+  "meetup:238601253": {
+    "attendance": "16 asistentes",
+    "city": "Montevideo",
+    "sources": [
+      {
+        "label": "Meetup: FinTech Montevideo, página del grupo (archivada, 14/05/2019)",
+        "url": "https://web.archive.org/web/20190514134000/https://www.meetup.com/FinTech-Montevideo/"
+      }
+    ]
+  },
+  "conf:24h-innovacion-uruguay:2017-05-23": {
+    "attendance": "más de 100 jóvenes en 12 equipos",
+    "sources": [
+      {
+        "label": "Presidencia: «100 jóvenes compitieron en desafío internacional para crear soluciones innovadoras» (26/05/2017)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/100-jovenes-compitieron-desafio-internacional-para-crear-soluciones"
+      }
+    ]
+  },
+  "conf:hackathon-agro:2017-09-09": {
+    "photos": [
+      {
+        "src": "https://assets.publishing.service.gov.uk/media/5a6115f340f0b65266e7cd29/s960_20170909_102501.jpg",
+        "by": "Embajada Británica en Montevideo",
+        "source": "GOV.UK",
+        "page": "https://www.gov.uk/government/news/successful-second-hackathon-agro-in-montevideo"
+      },
+      {
+        "src": "https://assets.publishing.service.gov.uk/media/5a61921e40f0b60ab9a80210/s300_20170910_191232.jpg",
+        "by": "Embajada Británica en Montevideo",
+        "source": "GOV.UK",
+        "page": "https://www.gov.uk/government/news/successful-second-hackathon-agro-in-montevideo"
+      },
+      {
+        "src": "https://assets.publishing.service.gov.uk/media/5a61bf5a40f0b60ab9a82b73/s960_20170910_192614.jpg",
+        "by": "Embajada Británica en Montevideo",
+        "source": "GOV.UK",
+        "page": "https://www.gov.uk/government/news/successful-second-hackathon-agro-in-montevideo"
+      },
+      {
+        "src": "https://assets.publishing.service.gov.uk/media/5a615709e5274a443e00c389/s300_DNe9N6hXcAAVPhb.jpg",
+        "by": "Embajada Británica en Montevideo",
+        "source": "GOV.UK",
+        "page": "https://www.gov.uk/government/news/hackathon-agro-winners-visited-england"
+      }
+    ],
+    "links": [
+      {
+        "label": "Convocatoria de la Hackathon Agro 2017",
+        "url": "https://www.gov.uk/government/news/hackathon-agro-2017"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GOV.UK: Successful second Hackathon Agro in Montevideo (12/09/2017)",
+        "url": "https://www.gov.uk/government/news/successful-second-hackathon-agro-in-montevideo"
+      },
+      {
+        "label": "GOV.UK: Hackathon Agro 2017 (convocatoria, 24/07/2017)",
+        "url": "https://www.gov.uk/government/news/hackathon-agro-2017"
+      },
+      {
+        "label": "CUTI: HackathonAGRO propuso enfrentar los desafíos del sector mediante el uso de las TIC",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/hackathonagro-propuso-enfrentar-los-desafios-del-sector-mediante-el-uso-de-las-tic/"
+      },
+      {
+        "label": "CUTI: Jóvenes desarrollaron una idea para reducir las pérdidas por manchas foliares en la cebada",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/jovenes-desarrollaron-una-idea-para-reducir-en-un-10-las-perdidas-de-los-productores-por-manchas-foliares-en-las-redes-de-cebada/"
+      },
+      {
+        "label": "GOV.UK: Hackathon Agro winners visited England (06/11/2017)",
+        "url": "https://www.gov.uk/government/news/hackathon-agro-winners-visited-england"
+      }
+    ]
+  },
+  "conf:ibm-code-montevideo:2018": {
+    "attendance": "más de 300 desarrolladores",
+    "sources": [
+      {
+        "label": "CUTI: Segunda edición del encuentro de desarrolladores más grande de Uruguay (26/07/2019)",
+        "url": "https://cuti.org.uy/en/noticias/de-socios/segunda-edicion-del-encuentro-de-desarrolladores-mas-grande-de-uruguay/"
+      }
+    ]
+  },
+  "conf:jovenes-a-programar:2018-04-27": {
+    "attendance": "700 graduados de la primera generación",
+    "photos": [
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_01.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_02.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_03.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_04.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_05.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_06.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_07.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_136/fgr_08.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Presidencia: «Plan Ceibal entregó sus títulos a 700 jóvenes programadores» (27/04/2018)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/plan-ceibal-entrego-sus-titulos-700-jovenes-programadores"
+      }
+    ]
+  },
+  "conf:ingenieria-demuestra:2018-10-04": {
+    "attendance": "más de 100 proyectos; la feria recibe más de 5000 visitantes por edición desde 2015",
+    "talks": [
+      {
+        "title": "Mesa redonda: Uruguay Tecnológico ¿Cómo construirlo?"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://idm.uy/2018/img/apertura2018.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2018/"
+      },
+      {
+        "src": "https://idm.uy/2018/img/IdM2108_2.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2018/"
+      },
+      {
+        "src": "https://idm.uy/2018/img/IdM2018_1.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2018/"
+      },
+      {
+        "src": "https://idm.uy/2018/img/showfinal2018_615.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2018/"
+      },
+      {
+        "src": "https://www.fing.edu.uy/sites/default/files/wysiwyg_imageupload/42/_DSC3094.jpg",
+        "by": "Facultad de Ingeniería",
+        "source": "Sitio de la Facultad de Ingeniería",
+        "page": "https://www.fing.edu.uy/noticias/area-de-comunicacion/premios-de-idm-2018-montevideo"
+      },
+      {
+        "src": "https://www.fing.edu.uy/sites/default/files/wysiwyg_imageupload/42/_DSC3106.jpg",
+        "by": "Facultad de Ingeniería",
+        "source": "Sitio de la Facultad de Ingeniería",
+        "page": "https://www.fing.edu.uy/noticias/area-de-comunicacion/premios-de-idm-2018-montevideo"
+      },
+      {
+        "src": "https://www.fing.edu.uy/sites/default/files/wysiwyg_imageupload/42/_DSC3135.jpg",
+        "by": "Facultad de Ingeniería",
+        "source": "Sitio de la Facultad de Ingeniería",
+        "page": "https://www.fing.edu.uy/noticias/area-de-comunicacion/premios-de-idm-2018-montevideo"
+      },
+      {
+        "src": "https://www.fing.edu.uy/sites/default/files/wysiwyg_imageupload/42/_DSC3151.jpg",
+        "by": "Facultad de Ingeniería",
+        "source": "Sitio de la Facultad de Ingeniería",
+        "page": "https://www.fing.edu.uy/noticias/area-de-comunicacion/premios-de-idm-2018-montevideo"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_818/fgr_01.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/facultad-ingenieria-abre-sus-puertas-publico-se-cambian-vocaciones-se"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2018/noticias/AB_818/fgr_03.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/facultad-ingenieria-abre-sus-puertas-publico-se-cambian-vocaciones-se"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2018",
+        "url": "https://idm.uy/2018/"
+      },
+      {
+        "label": "Proyectos premiados",
+        "url": "https://idm.uy/2018/premiados.html"
+      },
+      {
+        "label": "Álbum de fotos",
+        "url": "https://photos.app.goo.gl/fFd573QGuT1rfhhz8"
+      },
+      {
+        "label": "Informe «Ingeniería deMuestra 10 años» (PDF)",
+        "url": "https://www.fing.edu.uy/sites/default/files/noticias/2018/11/34413/IdM2018_informe.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Facultad de Ingeniería: informe «Ingeniería deMuestra 10 años» (noviembre de 2018)",
+        "url": "https://www.fing.edu.uy/sites/default/files/noticias/2018/11/34413/IdM2018_informe.pdf"
+      },
+      {
+        "label": "Facultad de Ingeniería: Premios de IdM 2018 Montevideo",
+        "url": "https://www.fing.edu.uy/noticias/area-de-comunicacion/premios-de-idm-2018-montevideo"
+      },
+      {
+        "label": "Ingeniería deMuestra 2018 (sitio oficial)",
+        "url": "https://idm.uy/2018/"
+      },
+      {
+        "label": "Presidencia: «Cuando la Facultad de Ingeniería abre sus puertas al público se cambian vocaciones»",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/facultad-ingenieria-abre-sus-puertas-publico-se-cambian-vocaciones-se"
+      }
+    ]
+  },
+  "conf:techy-por-el-dia:2019-04-25": {
+    "sources": [
+      {
+        "label": "CUTI: Techy por el día celebró su quinta edición (26/04/2019)",
+        "url": "https://cuti.org.uy/en/noticias/de-cuti/techy-por-el-dia-celebro-su-quinta-edicion/"
+      }
+    ]
+  },
+  "conf:ibm-code-montevideo:2019-08-14": {
+    "talks": [
+      {
+        "title": "Avances de IBM Quantum Computing"
+      }
+    ],
+    "links": [
+      {
+        "label": "Convocatoria a oradores (CUTI)",
+        "url": "https://cuti.org.uy/en/noticias/de-socios/ibm-code-day-montevideo/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI: Segunda edición del encuentro de desarrolladores más grande de Uruguay (26/07/2019)",
+        "url": "https://cuti.org.uy/en/noticias/de-socios/segunda-edicion-del-encuentro-de-desarrolladores-mas-grande-de-uruguay/"
+      },
+      {
+        "label": "CUTI: IBM Code Day Montevideo, llamado a oradores (08/07/2019)",
+        "url": "https://cuti.org.uy/en/noticias/de-socios/ibm-code-day-montevideo/"
+      }
+    ]
+  },
+  "conf:ingenieria-demuestra:2019-10-10": {
+    "attendance": "más de 140 proyectos en más de 2000 m²",
+    "photos": [
+      {
+        "src": "https://idm.uy/2019/img/premiados_001.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/premiados.html"
+      },
+      {
+        "src": "https://idm.uy/2019/img/premiados_002.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/premiados.html"
+      },
+      {
+        "src": "https://idm.uy/2019/img/premiados_003.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/premiados.html"
+      },
+      {
+        "src": "https://idm.uy/2019/img/premiados_004.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/premiados.html"
+      },
+      {
+        "src": "https://idm.uy/2019/img/premiados_005.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/premiados.html"
+      },
+      {
+        "src": "https://idm.uy/2019/img/galeria/galeria_04.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/galeria.html"
+      },
+      {
+        "src": "https://idm.uy/2019/img/galeria/galeria_05.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "Sitio de Ingeniería deMuestra",
+        "page": "https://idm.uy/2019/galeria.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2019",
+        "url": "https://idm.uy/2019/"
+      },
+      {
+        "label": "Programa",
+        "url": "https://idm.uy/2019/programa.html"
+      },
+      {
+        "label": "Proyectos premiados",
+        "url": "https://idm.uy/2019/premiados.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ingeniería deMuestra 2019 (sitio oficial)",
+        "url": "https://idm.uy/2019/"
+      },
+      {
+        "label": "Ingeniería deMuestra 2019: programa",
+        "url": "https://idm.uy/2019/programa.html"
+      },
+      {
+        "label": "Ingeniería deMuestra 2019: premiados",
+        "url": "https://idm.uy/2019/premiados.html"
+      },
+      {
+        "label": "Presidencia: «Ingeniería de Muestra realizará su 11.ª edición en Montevideo y Paysandú»",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/ingenieria-muestra-realizara-su-11a-edicion-montevideo-paysandu"
+      }
+    ]
+  },
+  "conf:jovenes-a-programar:2019-12": {
+    "attendance": "340 egresadas",
+    "sources": [
+      {
+        "label": "Presidencia: «Jóvenes a Programar del Plan Ceibal graduó a 340 uruguayas» (19/12/2019)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/jovenes-programar-del-plan-ceibal-graduo-340-uruguayas"
+      }
+    ]
+  },
+  "meetup:268739224": {
+    "attendance": "7 asistentes (según Meetup)",
+    "city": "Montevideo",
+    "sources": [
+      {
+        "label": "Meetup: TecMec meetup, página del grupo (archivada, 21/09/2021)",
+        "url": "https://web.archive.org/web/20210921152534/https://www.meetup.com/TecMec-meetup/"
+      }
+    ]
+  },
+  "meetup:270260103": {
+    "attendance": "9 asistentes (según Meetup)",
+    "city": "Montevideo",
+    "sources": [
+      {
+        "label": "Meetup: TecMec meetup, página del grupo (archivada, 21/09/2021)",
+        "url": "https://web.archive.org/web/20210921152534/https://www.meetup.com/TecMec-meetup/"
+      }
+    ]
+  },
+  "conf:ingenieria-demuestra:2020-10": {
+    "talks": [
+      {
+        "title": "Mesa de debate: el rol de la ciencia y la tecnología en la soberanía nacional"
+      },
+      {
+        "title": "LUISA: proyecto de sistematización de información de archivos militares",
+        "video": "https://www.youtube.com/watch?v=rD5kp3be8-4"
+      },
+      {
+        "title": "Futuro de los videojuegos y realidad virtual"
+      },
+      {
+        "title": "Los desafíos de la industria de tecnologías de la información al 2030"
+      },
+      {
+        "title": "Calidad del software desde el desarrollo"
+      },
+      {
+        "title": "Sesgo en la Web"
+      },
+      {
+        "title": "Coloquio de Física: aportes en la comprensión de la dinámica de Covid-19 en Uruguay"
+      },
+      {
+        "title": "Plan Maggiolo",
+        "video": "https://www.youtube.com/watch?v=aBtLuJgBrJA"
+      },
+      {
+        "title": "Megaestructuras: un ingeniero uruguayo diseñando estadios para el mundial de Qatar 2022"
+      }
+    ],
+    "links": [
+      {
+        "label": "Programa de IdM 2020",
+        "url": "https://idm.uy/2020/programa.html"
+      },
+      {
+        "label": "Premiación 2020",
+        "url": "https://idm.uy/2020/premiacion.html"
+      },
+      {
+        "label": "Video resumen de #IdM20",
+        "url": "https://www.youtube.com/watch?v=5jzj6zU1B_c"
+      },
+      {
+        "label": "Canal de YouTube de Ingeniería deMuestra",
+        "url": "https://www.youtube.com/channel/UC1xGhEsCusMderBm01a8sqQ"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: ejemplos de Ingeniería deMuestra 2020 (19/10/2020)",
+        "url": "https://www.elobservador.com.uy/nota/identificacion-digital-del-odio-y-app-para-enfermedades-ejemplos-de-ingenieria-demuestra--202010195049"
+      },
+      {
+        "label": "Ingeniería deMuestra 2020: programa",
+        "url": "https://idm.uy/2020/programa.html"
+      },
+      {
+        "label": "Ingeniería deMuestra 2020: premiación",
+        "url": "https://idm.uy/2020/premiacion.html"
+      },
+      {
+        "label": "Ingeniería deMuestra: sitio de la edición 2020",
+        "url": "https://idm.uy/2020/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/5jzj6zU1B_c/maxresdefault.jpg",
+        "by": "Ingeniería deMuestra",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=5jzj6zU1B_c"
+      }
+    ]
+  },
+  "meetup:274059478": {
+    "attendance": "7 asistentes (según Meetup)",
+    "venue": "Online",
+    "sources": [
+      {
+        "label": "Meetup: TecMec meetup, página del grupo (archivada, 21/09/2021)",
+        "url": "https://web.archive.org/web/20210921152534/https://www.meetup.com/TecMec-meetup/"
+      }
+    ]
+  },
+  "meetup:276985658": {
+    "attendance": "9 asistentes (según Meetup)",
+    "venue": "Online",
+    "sources": [
+      {
+        "label": "Meetup: TecMec meetup, página del grupo (archivada, 21/09/2021)",
+        "url": "https://web.archive.org/web/20210921152534/https://www.meetup.com/TecMec-meetup/"
+      }
+    ]
+  },
+  "conf:campus-party-uruguay:2024-08-09": {
+    "photos": [
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202408/_W933_80/891059.jpeg",
+        "by": "Montevideo Portal",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Arranco-este-viernes-9-el-Campus-Party-de-Antel-networking-gaming-y-tecnologia-de-punta-uc896676"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2024/noticias/AM_570/fgr_02.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-sera-sede-evento-internacional-sobre-tecnologia-innovacion"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2024/noticias/AM_570/fgr_04.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-sera-sede-evento-internacional-sobre-tecnologia-innovacion"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2024/noticias/AM_570/fgr_06.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-sera-sede-evento-internacional-sobre-tecnologia-innovacion"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2024/noticias/AM_570/fgr_08.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-sera-sede-evento-internacional-sobre-tecnologia-innovacion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Presidencia: «Uruguay será sede de evento internacional sobre tecnología e innovación» (05/08/2024)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-sera-sede-evento-internacional-sobre-tecnologia-innovacion"
+      },
+      {
+        "label": "DPL News: Lanzamiento de Campus Party Antel",
+        "url": "https://dplnews.com/uruguay-lanzamiento-de-campus-party-antel/"
+      },
+      {
+        "label": "Montevideo Portal: «Arrancó este viernes 9 el Campus Party de Antel»",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Arranco-este-viernes-9-el-Campus-Party-de-Antel-networking-gaming-y-tecnologia-de-punta-uc896676"
+      }
+    ]
+  },
+  "conf:punta-tech-week:2025-01": {
+    "attendance": "más de 2000 participantes (según la organización)",
+    "venue": "Museo de Arte Contemporáneo Atchugarry (MACA), Manantiales",
+    "photos": [
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_04.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_02.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_05.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_06.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_07.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_08.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_09.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_10.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_11.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "src": "https://medios.presidencia.gub.uy/tav_portal/2025/noticias/AN_177/fgr_12.jpg",
+        "by": "Presidencia de la República",
+        "source": "Sitio de Presidencia",
+        "page": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de Punta Tech",
+        "url": "https://puntatech.org/"
+      },
+      {
+        "label": "Galería de fotos de Presidencia",
+        "url": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Presidencia: espacio de debate sobre tecnología (13/01/2025)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/facio-asistio-espacio-debate-sobre-tecnologia"
+      },
+      {
+        "label": "Presidencia: fotos del Punta Tech Meetup (14/01/2025)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/fotos/lanzamiento-del-evento-punta-tech-meetup"
+      },
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2025",
+        "url": "https://uruguayxxi.gub.uy/en/events/article/punta-tech-meetup-2025"
+      },
+      {
+        "label": "Montevideo Portal: Punta Tech Meetup 2026 (cifra de asistentes de 2025)",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Punta-Tech-Meetup-2026-vuelve-el-evento-de-networking-mas-importante-de-America-Latina-uc942419"
+      },
+      {
+        "label": "Punta Tech: sitio oficial (Punta Tech Week 2027 como tercera edición)",
+        "url": "https://puntatech.org/"
+      }
+    ]
+  },
+  "conf:campus-party-uruguay:2025-10": {
+    "venue": "Centro de Eventos del Parque Tecnológico del LATU",
+    "links": [
+      {
+        "label": "Ficha del evento en Uruguay XXI",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/campus-party-2025"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Se viene la Campus Party 2025: innovación, IA y cultura maker» (09/10/2025)",
+        "url": "https://www.elobservador.com.uy/ciencia-y-tecnologia/se-viene-la-campus-party-2025-innovacion-ia-y-cultura-maker-n6020240"
+      },
+      {
+        "label": "DPL News: Campus Party Antel en una nueva era digital (27/10/2025)",
+        "url": "https://dplnews.com/uruguay-campus-party-antel-en-una-nueva-era-digital/"
+      },
+      {
+        "label": "Uruguay XXI: Campus Party 2025",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/campus-party-2025"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://dplnews.com/wp-content/uploads/2025/10/01-3.jpg",
+        "by": "Prensa Antel",
+        "source": "DPL News",
+        "page": "https://dplnews.com/uruguay-campus-party-antel-en-una-nueva-era-digital/"
+      }
+    ]
+  },
+  "conf:punta-tech-week:2026-01": {
+    "attendance": "más de 2000 asistentes de más de 30 países",
+    "venue": "Museo de Arte Contemporáneo Atchugarry (MACA), Manantiales",
+    "talks": [
+      {
+        "title": "Charla de Amazon Web Services"
+      },
+      {
+        "title": "Entrevista al ministro de Economía y Finanzas"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943448.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943464.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943450.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943461.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943459.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943452.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943460.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943458.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943454.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943449.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943453.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943447.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943446.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943457.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943467.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943472.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943473.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943474.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de Punta Tech",
+        "url": "https://puntatech.org/"
+      },
+      {
+        "label": "Fotos en Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo Portal: así se vivió en imágenes el Punta Tech Meetup 2026",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "label": "Forbes Argentina: la edición n.º 18 reunió más de 2000 emprendedores (15/01/2026)",
+        "url": "https://www.forbesargentina.com/innovacion/punta-tech-meetup-edicion-n-18-reunio-mas-2000-emprendedores-una-experiencia-comunidad-global-n84785"
+      },
+      {
+        "label": "Forbes Argentina: Punta del Este se prepara para el evento tech más icónico de la región",
+        "url": "https://www.forbesargentina.com/innovacion/entre-fiestas-eventos-lujo-punta-prepara-evento-tech-mas-iconico-region-n84384"
+      },
+      {
+        "label": "Montevideo Portal: Punta Tech Meetup 2026, vuelve el evento de networking",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Punta-Tech-Meetup-2026-vuelve-el-evento-de-networking-mas-importante-de-America-Latina-uc942419"
+      }
+    ]
+  },
+  "github:percona/community:2026-09-23:percona-university-uruguay-2026": {
+    "venue": "Regency Way Montevideo Hotel (Av. Gral. Rivera 3377)",
+    "talks": [
+      {
+        "title": "Opening Session, State of Open Source Database Ecosystem"
+      },
+      {
+        "title": "Beyond “Postgres is up”: detecting failures and performance tuning with Coroot"
+      },
+      {
+        "title": "MySQL Replication Demystified"
+      },
+      {
+        "title": "MyRocks: What is it and why to use it"
+      },
+      {
+        "title": "MySQL 8.4 Upgrade: Best Practices For Zero-Surprise Prod Migration"
+      },
+      {
+        "title": "TiDB 101"
+      },
+      {
+        "title": "Poor man's lakehouse: historical analytics & MySQL recovery w. DuckDB+Parquet"
+      },
+      {
+        "title": "bpftrace 301: tracing variables life cycle for advanced bug investigations"
+      },
+      {
+        "title": "From Reactive to Ready: How AI Changed My Work as a Service Delivery Manager"
+      },
+      {
+        "title": "SQL for AI: Replacing text files with a versioned relational brain"
+      }
+    ],
+    "links": [
+      {
+        "label": "Inscripción y agenda en Eventbrite",
+        "url": "https://www.eventbrite.com/e/percona-university-montevideo-uruguay-tickets-1997688670590"
+      },
+      {
+        "label": "Anuncio en el blog de Percona",
+        "url": "https://www.percona.com/blog/percona-university-comes-to-uruguay/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Percona blog: Percona University Comes to Uruguay (17/08/2026)",
+        "url": "https://www.percona.com/blog/percona-university-comes-to-uruguay/"
+      },
+      {
+        "label": "Eventbrite: Percona University Montevideo, Uruguay (agenda)",
+        "url": "https://www.eventbrite.com/e/percona-university-montevideo-uruguay-tickets-1997688670590"
+      },
+      {
+        "label": "GitHub · percona/community: Percona University Uruguay 2026",
+        "url": "https://github.com/percona/community/blob/HEAD/content/events/2026-percona-university-uruguay/index.md"
+      }
+    ]
+  },
+  "conf:campus-party-uruguay:2026-10-30": {
+    "links": [
+      {
+        "label": "Agenda de Campus Party Montevideo",
+        "url": "https://www.campusparty.app/agenda/montevideo"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DPL News: Antel Campus Party por primera vez en el Antel Arena (20/10/2026)",
+        "url": "https://dplnews.com/uruguay-antel-campus-party-por-primera-vez-en-el-antel-arena/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://dplnews.com/wp-content/uploads/2026/10/lanzamiento-campus-party-01.jpg",
+        "by": "Prensa Antel",
+        "source": "DPL News",
+        "page": "https://dplnews.com/uruguay-antel-campus-party-por-primera-vez-en-el-antel-arena/"
+      }
+    ]
+  },
+  "conf:punta-tech-week:2027-01-06": {
+    "venue": "MACA (Museo de Arte Contemporáneo Atchugarry)",
+    "links": [
+      {
+        "label": "Sitio oficial de Punta Tech Meetup '27",
+        "url": "https://puntatech.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Punta Tech Meetup '27: sitio oficial",
+        "url": "https://puntatech.org/"
+      }
+    ]
+  }
+}

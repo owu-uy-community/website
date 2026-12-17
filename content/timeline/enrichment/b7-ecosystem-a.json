@@ -1,0 +1,2359 @@
+{
+  "conf:genexus-meeting:1990": {
+    "attendance": "entre 30 y 40 personas",
+    "links": [
+      {
+        "label": "La historia del I Encuentro contada por sus protagonistas (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/i-encuentro-genexus-la-historia-del-i-encuentro-genexus-a-traves-de-sus-protagonistas/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: 1st GeneXus Meeting, the story as told by its main figures",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/1st-genexus-meeting-the-story-of-the-first-genexus-meeting-as-told-by-its-main-figures/auto/351/0"
+      }
+    ]
+  },
+  "conf:icann-montevideo:2001-09-07": {
+    "venue": "Radisson Montevideo Victoria Plaza",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20030130092953im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0218.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011119012424im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0245.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20030507225148im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0216.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011109235519im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0215.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20030511000448im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0247.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011109233941im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0193.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011110015742im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0204.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20030126163610im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0203.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011110020930im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0162.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011110023249im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0207.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20030109021437im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0170.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20021229092928im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0160.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20011110004533im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0177.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "src": "https://web.archive.org/web/20030130091823im_/http://www.icannuruguay.org.uy:80/fotos/DSCF0220.JPG",
+        "by": "Comité anfitrión de ICANN Montevideo",
+        "source": "Sitio del comité anfitrión (archivado)",
+        "page": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la reunión (archivo de ICANN)",
+        "url": "https://archive.icann.org/en/meetings/montevideo/index.html"
+      },
+      {
+        "label": "Videos y notas de las sesiones (Berkman Center, Harvard)",
+        "url": "http://cyber.law.harvard.edu/icann/montevideo/archive/"
+      },
+      {
+        "label": "Galería de fotos del comité anfitrión (archivada)",
+        "url": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      },
+      {
+        "label": "Resoluciones del Board del 10 de setiembre de 2001",
+        "url": "https://www.icann.org/resources/board-material/prelim-report-2001-09-10-en"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ICANN: ICANN Meetings in Montevideo, 7-10 September 2001",
+        "url": "https://archive.icann.org/en/meetings/montevideo/index.html"
+      },
+      {
+        "label": "ICANN: anuncio de las reuniones en Montevideo",
+        "url": "https://www.icann.org/en/announcements/details/icann-meetings-in-montevideo-uruguay--7-10-september-2001-12-6-2001-en"
+      },
+      {
+        "label": "ICANN: Preliminary Report, Board meeting 10 September 2001",
+        "url": "https://www.icann.org/resources/board-material/prelim-report-2001-09-10-en"
+      },
+      {
+        "label": "Berkman Center: ICANN-Montevideo Public Meeting Archive",
+        "url": "http://cyber.law.harvard.edu/icann/montevideo/archive/"
+      },
+      {
+        "label": "Comité anfitrión: sponsors de la reunión (archivado)",
+        "url": "https://web.archive.org/web/20010815003806/http://www.icannuruguay.org.uy:80/english/docs/sponsors.htm"
+      },
+      {
+        "label": "Comité anfitrión: galería de fotos (archivada)",
+        "url": "https://web.archive.org/web/20010917032234/http://www.icannuruguay.org.uy:80/fotos/"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2001-09-17": {
+    "attendance": "casi 2.000 asistentes presenciales",
+    "talks": [
+      {
+        "title": "Apertura del XII Encuentro"
+      },
+      {
+        "title": "Presentación de la plataforma .NET"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica del XII Encuentro (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/leer-noticia/xii-encuentro-internacional-genexus-1277090"
+      },
+      {
+        "label": "Historia de los Encuentros IX a XII (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/ix-a-xii-encuentros-genexus-historia-de-los-encuentros-anos-1998-1999-2000-y-2001/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XII GeneXus International Meeting",
+        "url": "https://www.genexus.com/en/news/read-news/xii-genexus-international-meeting"
+      },
+      {
+        "label": "GeneXus: IX to XII GeneXus Meetings, the Meetings through time",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/ix-to-xii-genexus-meetings-the-meetings-through-time-years-1998-1999-2000-and-2001/auto/351/0"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2002-09-30": {
+    "links": [
+      {
+        "label": "Sitio de GeneXus, setiembre de 2002 (archivado)",
+        "url": "https://web.archive.org/web/20020927052252/http://www.genexus.com/main/hmain.aspx"
+      },
+      {
+        "label": "Historia de los Encuentros XIII a XVI (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xiii-a-xvi-encuentros-genexus-historia-de-los-encuentros-anos-2003-2004-2005-y-2006/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XIII GeneXus International Meeting (anuncio de marzo de 2002)",
+        "url": "https://www.genexus.com/en/news/read-news/xiii-genexus-international-meeting"
+      },
+      {
+        "label": "Sitio de GeneXus, setiembre de 2002: XIII Encuentro del 31 de marzo al 2 de abril de 2003 (archivado)",
+        "url": "https://web.archive.org/web/20020927052252/http://www.genexus.com/main/hmain.aspx"
+      },
+      {
+        "label": "Sitio de GeneXus, marzo de 2003: programa del XIII Encuentro (archivado)",
+        "url": "https://web.archive.org/web/20030320150009/http://www.genexus.com/main/hmain.aspx"
+      },
+      {
+        "label": "GeneXus: XIII-XVI GeneXus Meetings, the Meetings through time",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/xiii-xvi-genexus-meetings-the-meetings-through-time-years-2003-2004-and-2005/auto/351/0"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2004-06-14": {
+    "attendance": "3.000 personas de 21 países, más 1.500 por Internet",
+    "links": [
+      {
+        "label": "Historia de los Encuentros XIII a XVI (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xiii-a-xvi-encuentros-genexus-historia-de-los-encuentros-anos-2003-2004-2005-y-2006/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: Register for XIV GeneXus International Meeting",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/register-for-xiv-genexus-international-meeting/auto/351/0"
+      },
+      {
+        "label": "GeneXus: XIII-XVI GeneXus Meetings, the Meetings through time",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/xiii-xvi-genexus-meetings-the-meetings-through-time-years-2003-2004-and-2005/auto/351/0"
+      }
+    ]
+  },
+  "conf:jiap:2004-08-18": {
+    "venue": "Centro de Conferencias de la Intendencia Municipal de Montevideo",
+    "talks": [
+      {
+        "title": "Planificación presupuestal en entornos de crisis"
+      },
+      {
+        "title": "ISO 9000:2000 para software: nueva guía ISO/IEC 90003:2004"
+      },
+      {
+        "title": "Incorporando tecnología sin generar brechas de seguridad"
+      },
+      {
+        "title": "Aplicación de COBIT"
+      },
+      {
+        "title": "OPM3 - PMI Capítulo Montevideo"
+      },
+      {
+        "title": "Modelos de madurez de gestión de proyectos"
+      },
+      {
+        "title": "Optimización de servicios"
+      },
+      {
+        "title": "Gerenciando servicios, deleitando clientes"
+      },
+      {
+        "title": "Proyecto Yukon"
+      },
+      {
+        "title": "Balance de carga y alta disponibilidad para servicios de IP"
+      },
+      {
+        "title": "Tecnología Itanium"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de las JIAP 2004 (archivado)",
+        "url": "https://web.archive.org/web/20040814021448/http://www.jiap.org.uy/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de las JIAP 2004 (archivado, agosto de 2004)",
+        "url": "https://web.archive.org/web/20040814021448/http://www.jiap.org.uy/"
+      },
+      {
+        "label": "Universidad ORT: Docentes de ORT participan en las Jornadas de Informática de la Administración Pública",
+        "url": "https://www.ort.edu.uy/en/news/docentes-de-ort-participan-en-las-jornadas-de-informatica-de-la-administracion-publica"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2005-09-12": {
+    "attendance": "3.300 personas de 30 países",
+    "links": [
+      {
+        "label": "Historia de los Encuentros XIII a XVI (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xiii-a-xvi-encuentros-genexus-historia-de-los-encuentros-anos-2003-2004-2005-y-2006/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XV GeneXus International Meeting, September 2005",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/xv-genexus-international-meeting-september-2005/auto/351/0"
+      },
+      {
+        "label": "GeneXus: XIII-XVI GeneXus Meetings, the Meetings through time",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/xiii-xvi-genexus-meetings-the-meetings-through-time-years-2003-2004-and-2005/auto/351/0"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2006-09-18": {
+    "attendance": "más de 3.000 participantes",
+    "links": [
+      {
+        "label": "Historia de los Encuentros XIII a XVI (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xiii-a-xvi-encuentros-genexus-historia-de-los-encuentros-anos-2003-2004-2005-y-2006/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XVI GeneXus International Meeting - News",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/xvi-genexus-international-meeting-news/auto/351/0"
+      },
+      {
+        "label": "GeneXus: XIII a XVI Encuentros GeneXus, Historia de los Encuentros",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xiii-a-xvi-encuentros-genexus-historia-de-los-encuentros-anos-2003-2004-2005-y-2006/auto/351/0"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2007-09-24": {
+    "attendance": "más de 3.000 participantes",
+    "links": [
+      {
+        "label": "Historia de los Encuentros XVII a XIX (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xvii-a-xix-encuentros-genexus-historia-de-los-encuentros-anos-2007-2008-y-2009/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XVII GeneXus International Meeting",
+        "url": "https://www.genexus.com/en/news/read-news/xvii-genexus-international-meeting"
+      },
+      {
+        "label": "GeneXus: XVII a XIX Encuentros GeneXus, Historia de los Encuentros",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xvii-a-xix-encuentros-genexus-historia-de-los-encuentros-anos-2007-2008-y-2009/auto/351/0"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2008": {
+    "attendance": "más de 3.000 participantes",
+    "links": [
+      {
+        "label": "Historia de los Encuentros XVII a XIX (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xvii-a-xix-encuentros-genexus-historia-de-los-encuentros-anos-2007-2008-y-2009/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XVII a XIX Encuentros GeneXus, Historia de los Encuentros",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xvii-a-xix-encuentros-genexus-historia-de-los-encuentros-anos-2007-2008-y-2009/auto/351/0"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2009-09-14": {
+    "attendance": "más de 3.600 inscriptos",
+    "links": [
+      {
+        "label": "Historia de los Encuentros XVII a XIX (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xvii-a-xix-encuentros-genexus-historia-de-los-encuentros-anos-2007-2008-y-2009/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: XVII a XIX Encuentros GeneXus, Historia de los Encuentros",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/xvii-a-xix-encuentros-genexus-historia-de-los-encuentros-anos-2007-2008-y-2009/auto/351/0"
+      },
+      {
+        "label": "Microsoft Azure Blog: cloud computing talk at XIX GeneXus International Meeting",
+        "url": "https://azure.microsoft.com/de-de/blog/steve-marx-to-talk-about-cloud-computing-at-xix-genexus-international-meeting-in-montevideo-uruguay-monday-91409/"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2010": {
+    "links": [
+      {
+        "label": "Anuncio en el sitio de UYOUG (archivado)",
+        "url": "https://web.archive.org/web/20100927095549/http://www.uyoug.org.uy/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: «OTN Day - 16 de octubre - Montevideo» (archivado, setiembre de 2010)",
+        "url": "https://web.archive.org/web/20100927095549/http://www.uyoug.org.uy/"
+      },
+      {
+        "label": "UYOUG: OTN Tour 2011, presentado como segunda edición (archivado)",
+        "url": "https://web.archive.org/web/20110822123452/http://www.uyoug.org.uy/index.php"
+      }
+    ]
+  },
+  "conf:segurinfo-uruguay:2010": {
+    "venue": "Radisson Montevideo Victoria Plaza",
+    "attendance": "más de 500 acreditados",
+    "talks": [
+      {
+        "title": "Plan Ceibal: lecciones aprendidas sobre seguridad de la información"
+      },
+      {
+        "title": "Botnets: ¿tiene zombis en su empresa?"
+      },
+      {
+        "title": "Autenticación en la nube: un nuevo desafío"
+      },
+      {
+        "title": "Soluciones eficientes para la gestión y auditoría de los riesgos de TI"
+      },
+      {
+        "title": "Cómo la piratería hace menos segura a su organización"
+      },
+      {
+        "title": "Experiencias en la gestión de respuesta a incidentes"
+      },
+      {
+        "title": "PCI y medidas de seguridad para medios electrónicos de pagos"
+      },
+      {
+        "title": "Seguridad sin fronteras: fortaleciendo la colaboración virtual"
+      },
+      {
+        "title": "Eficiencia en la operación de seguridad: implementando una solución de Identity Management"
+      },
+      {
+        "title": "Implementando un programa de administración de vulnerabilidades a través de herramientas eficientes"
+      },
+      {
+        "title": "Chief Security Officer: nuevos estándares de administración de riesgos, dirección de seguridad y protección patrimonial"
+      },
+      {
+        "title": "Panel de gerentes de auditoría interna (Instituto Uruguayo de Auditores Internos)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Reseña de Segurinfo Uruguay 2010 (archivada)",
+        "url": "https://web.archive.org/web/20101228201347/http://www.segurinfo.org/detalle.php?a=resena-segurinfo-uruguay-2010&t=20&d=71"
+      },
+      {
+        "label": "Programa (archivado)",
+        "url": "https://web.archive.org/web/20100427055002/http://www.segurinfo.org/detalle.php?a=programa&t=20&d=58"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Usuaria: Reseña SEGURINFO Uruguay 2010 (archivada)",
+        "url": "https://web.archive.org/web/20101228201347/http://www.segurinfo.org/detalle.php?a=resena-segurinfo-uruguay-2010&t=20&d=71"
+      },
+      {
+        "label": "Usuaria: Programa de Segurinfo Uruguay 2010 (archivado)",
+        "url": "https://web.archive.org/web/20100427055002/http://www.segurinfo.org/detalle.php?a=programa&t=20&d=58"
+      },
+      {
+        "label": "WeLiveSecurity (ESET): Segurinfo llegó a Uruguay por primera vez en 2010",
+        "url": "https://www.welivesecurity.com/la-es/2010/10/29/sorteo-de-entradas-para-segurinfo-peru/"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2010-09-13": {
+    "links": [
+      {
+        "label": "Sitio del XX Encuentro (archivado)",
+        "url": "https://web.archive.org/web/20100723152747/http://www.genexus.com/encuentro2010/"
+      },
+      {
+        "label": "Serie «Historia de los Encuentros» (GeneXus)",
+        "url": "https://www.genexus.com/es/noticias/noticias-capacitacion/i-encuentro-genexus-la-historia-del-i-encuentro-genexus-a-traves-de-sus-protagonistas/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baguete: Artech promove encontro GeneXus no Uruguai",
+        "url": "https://www.baguete.com.br/noticias/artech-promove-encontro-genexus-no-uruguai"
+      },
+      {
+        "label": "GeneXus: 1st GeneXus Meeting (serie por los 20 años)",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/1st-genexus-meeting-the-story-of-the-first-genexus-meeting-as-told-by-its-main-figures/auto/351/0"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2011": {
+    "venue": "Auditorio de ANTEL, Complejo Torre de las Telecomunicaciones",
+    "talks": [
+      {
+        "title": "OTN América Latina"
+      },
+      {
+        "title": "How Fusion Middleware Built the Fusion User Experience"
+      },
+      {
+        "title": "11g New Functionalities for DBAs"
+      },
+      {
+        "title": "Some security considerations for Oracle BI 11g"
+      },
+      {
+        "title": "Scaling"
+      },
+      {
+        "title": "Explaining the MySQL EXPLAIN"
+      },
+      {
+        "title": "BI Publisher 11g: buenas noticias"
+      },
+      {
+        "title": "42 Real Life Examples of Fusion Middleware with Apps"
+      },
+      {
+        "title": "RAC sin sorpresas: introducción"
+      },
+      {
+        "title": "Oracle 11g R2 Clusterware and RAC: Architecture, Configuration, Troubleshooting"
+      },
+      {
+        "title": "Introduction to Project E2EO (End to End Oracle)"
+      },
+      {
+        "title": "Hidden features"
+      },
+      {
+        "title": "Virtualized Oracle 11g/R2 RAC Database on Oracle VM: Methods/Tips"
+      },
+      {
+        "title": "Overview of Fusion Applications"
+      },
+      {
+        "title": "Exadata for DBAs"
+      },
+      {
+        "title": "10 reasons to upgrade to Oracle Fusion Middleware 11g"
+      },
+      {
+        "title": "Improving Performance with Better Indexes"
+      },
+      {
+        "title": "Oracle Exadata live"
+      },
+      {
+        "title": "Database Vault y Audit Vault en la medida justa"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de UYOUG con la agenda (archivado)",
+        "url": "https://web.archive.org/web/20110822123452/http://www.uyoug.org.uy/index.php"
+      },
+      {
+        "label": "OTN América Latina Tour 2011 (Oracle)",
+        "url": "https://www.oracle.com/technetwork/pt/community/developer-day/otn-america-latina-tour-406482-ptb.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: Speakers y agenda OTN Tour 2011 (archivado)",
+        "url": "https://web.archive.org/web/20110822123452/http://www.uyoug.org.uy/index.php"
+      },
+      {
+        "label": "Oracle: OTN América Latina Tour 2011, escala Montevideo y balance",
+        "url": "https://www.oracle.com/technetwork/pt/community/developer-day/otn-america-latina-tour-406482-ptb.html"
+      }
+    ]
+  },
+  "conf:cigras:2011-07-28": {
+    "venue": "Torre de los Profesionales, Centro de Convenciones (sala Anacahuita)",
+    "talks": [
+      {
+        "title": "Auditoría proactiva en el marco de gobierno de TI"
+      },
+      {
+        "title": "Seguridad en el ciclo de vida del software"
+      },
+      {
+        "title": "ISO/IEC 20000 ed. 2011 y su aporte a la Economía de Servicios"
+      },
+      {
+        "title": "ISO 31000:2009. Herramienta para evaluar la gestión de riesgos"
+      },
+      {
+        "title": "PCI-DSS 2.0: experiencias prácticas"
+      },
+      {
+        "title": "Factor clave de éxito para proyectos de desarrollo (cierre)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de CIGRAS 2011 (archivada)",
+        "url": "https://web.archive.org/web/20140811100624/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page3.aspx"
+      },
+      {
+        "label": "Folleto con el programa (archivado)",
+        "url": "https://web.archive.org/web/20170519190529/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/brochure_cigras_2011.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2011 (archivado)",
+        "url": "https://web.archive.org/web/20140811100624/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page3.aspx"
+      },
+      {
+        "label": "Folleto y programa de CIGRAS 2011 (archivado)",
+        "url": "https://web.archive.org/web/20170519190529/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/brochure_cigras_2011.pdf"
+      },
+      {
+        "label": "AGESIC: Resolución N° 21/011",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-21011-13042011"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2012": {
+    "venue": "Auditorio de ANTEL, Complejo Torre de las Telecomunicaciones",
+    "talks": [
+      {
+        "title": "Keynote de apertura del OTN Tour 2012"
+      },
+      {
+        "title": "Real World Performance Tour"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de UYOUG con el anuncio (archivado)",
+        "url": "https://web.archive.org/web/20120808225943/http://www.uyoug.org.uy/"
+      },
+      {
+        "label": "OTN Latinoamérica Tour 2012 (Oracle)",
+        "url": "https://www.oracle.com/technetwork/es/community/user-groups/otn-latinoamerica-tour-2012-1634120-esa.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: «Comienza el OTN Tour & Real World Performance Tour 2012!» (archivado)",
+        "url": "https://web.archive.org/web/20120808225943/http://www.uyoug.org.uy/"
+      },
+      {
+        "label": "Oracle: OTN Latinoamérica Tour 2012, escala Montevideo y balance",
+        "url": "https://www.oracle.com/technetwork/es/community/user-groups/otn-latinoamerica-tour-2012-1634120-esa.html"
+      }
+    ]
+  },
+  "conf:cigras:2012-08-02": {
+    "venue": "Torre de los Profesionales",
+    "talks": [
+      {
+        "title": "El papel de la alta dirección en el gobierno de TI"
+      },
+      {
+        "title": "Nueva normativa asociada a la gobernabilidad y seguridad de la información"
+      },
+      {
+        "title": "Incidentes de seguridad en las empresas"
+      },
+      {
+        "title": "Virtualizando en forma segura"
+      },
+      {
+        "title": "Seguridad integrada como respuesta al negocio"
+      },
+      {
+        "title": "Seguridad en el ciclo de vida de desarrollo"
+      },
+      {
+        "title": "La importancia de la educación y la formación continua en el entorno actual"
+      },
+      {
+        "title": "Seguridad de la información digital y el problema de los datos personales en la nube"
+      },
+      {
+        "title": "Seguridad en los dispositivos móviles y tendencia en BYOD/CYOD"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de CIGRAS 2012 con presentaciones (archivada)",
+        "url": "https://web.archive.org/web/20140811100618/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page2.aspx"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2012 (archivado)",
+        "url": "https://web.archive.org/web/20140811100618/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page2.aspx"
+      },
+      {
+        "label": "AGESIC: Resolución N° 26/012",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-26012-04072012-cdh"
+      }
+    ]
+  },
+  "conf:lacnic-montevideo:2012-10-28": {
+    "attendance": "434 participantes de 35 países",
+    "links": [
+      {
+        "label": "Sitio del evento con el informe final",
+        "url": "https://www2.lacnic.net/en/eventos/lacnicxviii/index.html"
+      },
+      {
+        "label": "Videos de las charlas (YouTube de LACNIC)",
+        "url": "http://www.youtube.com/playlist?list=PLU6Q4ZhHN2Q5fr9CBkOUkqC0HjRvYrN8n"
+      },
+      {
+        "label": "Homenajes por los 10 años",
+        "url": "http://www.lacnic.net/en/web/anuncios/2012-homenajes"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LACNIC: LACNIC 18 – LACNOG 2012, informe final",
+        "url": "https://www2.lacnic.net/en/eventos/lacnicxviii/index.html"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2013-08-05": {
+    "venue": "Universidad ORT Uruguay, Campus Centro",
+    "talks": [
+      {
+        "title": "Taller: upgrade a la base de datos Oracle 12c"
+      },
+      {
+        "title": "Taller: construyendo una aplicación Java EE 7"
+      },
+      {
+        "title": "Taller: desarrollo de aplicaciones móviles en ADF"
+      },
+      {
+        "title": "Histograms in 12c"
+      },
+      {
+        "title": "Still on EBS 11i? Why You Should Upgrade Now Instead of Wait and See"
+      },
+      {
+        "title": "Under the Hood of Pluggable Databases"
+      },
+      {
+        "title": "New Features Database 12c. RMAN: Cross-Platform Transporting Databases using RMAN Backup Sets"
+      },
+      {
+        "title": "Analytic Functions: The Oracle Developer's Best Friend"
+      },
+      {
+        "title": "What's New in Oracle VM Server for x86"
+      },
+      {
+        "title": "Reading AWR Reports"
+      },
+      {
+        "title": "How E-Business Suite R12.2 Gives a New Ground for ADF Developments"
+      },
+      {
+        "title": "Migrate and Consolidate our Databases to 12c using Data Pump"
+      },
+      {
+        "title": "Building Better Apps User Experiences with Fusion Apps Design Patterns"
+      },
+      {
+        "title": "PL/SQL: Stop Making the Same Performance Mistakes"
+      },
+      {
+        "title": "Hadoop for Oracle Database Professionals"
+      },
+      {
+        "title": "Designing Optimal SQL"
+      },
+      {
+        "title": "12c Databases: nuevas características para DBAs"
+      },
+      {
+        "title": "Benchmarking Oracle I/O Performance with ORION"
+      },
+      {
+        "title": "Upgrade a Oracle BI 11.1.1.7"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2013-otn-tour"
+      },
+      {
+        "label": "OTN América Latina Tour 2013 (Oracle)",
+        "url": "https://www.oracle.com/technetwork/pt/community/user-groups/otn-america-latina-tour-2013-1952285-ptb.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2013 OTN Tour, agenda y oradores",
+        "url": "http://www.uyoug.org.uy/eventos/2013-otn-tour"
+      },
+      {
+        "label": "Oracle: OTN América Latina Tour 2013",
+        "url": "https://www.oracle.com/technetwork/pt/community/user-groups/otn-america-latina-tour-2013-1952285-ptb.html"
+      },
+      {
+        "label": "oracle-base.com: LAOTN Tour (Southern Leg): UYOUG",
+        "url": "https://oracle-base.com/blog/2013/08/07/laotn-tour-southern-leg-uyoug/"
+      }
+    ]
+  },
+  "conf:cigras:2013-08-29": {
+    "venue": "Torre de los Profesionales, Centro de Convenciones (sala Anacahuita)",
+    "attendance": "más de 200 profesionales",
+    "talks": [
+      {
+        "title": "Principales desafíos de seguridad en el Estado"
+      },
+      {
+        "title": "Prácticas efectivas para la gestión de riesgo empresarial"
+      },
+      {
+        "title": "Manejo de incidentes de seguridad en la organización"
+      },
+      {
+        "title": "Tendencias regionales del gobierno corporativo y TI"
+      },
+      {
+        "title": "Bitcoins: entendiendo una criptomoneda"
+      },
+      {
+        "title": "COBIT 5 for Information Security"
+      },
+      {
+        "title": "Gestión integral de fraudes y abusos"
+      },
+      {
+        "title": "Riesgos de TI"
+      },
+      {
+        "title": "Integrando un BCMS a las prácticas de gestión de la empresa"
+      },
+      {
+        "title": "Auditoría y seguridad de TI: estado del arte y aplicación en entidades bancarias"
+      },
+      {
+        "title": "SGSI: de la academia a la práctica"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de CIGRAS 2013 con presentaciones (archivada)",
+        "url": "https://web.archive.org/web/20140811100847/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page1.aspx"
+      },
+      {
+        "label": "Folleto con el programa (archivado)",
+        "url": "https://web.archive.org/web/20170519191803/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/CIGRAS2013.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2013 (archivado)",
+        "url": "https://web.archive.org/web/20140811100847/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page1.aspx"
+      },
+      {
+        "label": "Programa de CIGRAS 2013 (archivado)",
+        "url": "https://web.archive.org/web/20170519191803/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/CIGRAS2013.pdf"
+      },
+      {
+        "label": "AGESIC: Resolución N° 31/013",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-31013-21082013-cdh"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2013-09-30": {
+    "attendance": "más de 3.500 participantes (proyección previa)",
+    "venue": "Hotel Radisson Montevideo Victoria Plaza",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/5330/10023869874_a55b67ca62_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10023869874/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/2893/10023922586_807604c952_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10023922586/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/2810/10023926096_7d1554b9f6_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10023926096/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7379/10022874745_37773155ba_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10022874745/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7397/10023817795_5c74aae1bf_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10023817795/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3665/10026509565_715f8d64a9_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10026509565/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3768/10026479954_f7c599f760_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10026479954/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/2880/10026686743_7b72a51007_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10026686743/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/5345/10026684843_1e6070c4e2_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10026684843/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3703/10041153606_5a6fdffde8_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10041153606/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7405/10041157315_409698fd05_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/10041157315/in/album-72157635947286953/",
+        "license": "Todos los derechos reservados"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr (álbum GX23)",
+        "url": "https://www.flickr.com/photos/genexus/albums/72157635947286953"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baguete: GeneXus, encontro em Montevidéu em 30 de setembro",
+        "url": "https://www.baguete.com.br/noticias/genexus-encontro-em-montevideu-em-30-de-setembro"
+      },
+      {
+        "label": "GeneXus en Flickr: álbum GX23",
+        "url": "https://www.flickr.com/photos/genexus/albums/72157635947286953"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2014-08": {
+    "venue": "Universidad ORT Uruguay, Campus Centro",
+    "talks": [
+      {
+        "title": "Taller: RAC Attack! (Oracle RAC)"
+      },
+      {
+        "title": "Taller: Oracle Linux y virtualización"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://storage.ghost.io/c/a3/6b/a36b5d7a-7ebf-48b4-a634-7224d6a30825/content/images/2016/05/07792Mike-session-300x170.jpg",
+        "by": "Edelweiss Kammermann",
+        "source": "Blog de Rittman Mead",
+        "page": "https://www.rittmanmead.com/blog/2014/08/rittman-mead-in-the-otn-tour-latin-america-2014/"
+      },
+      {
+        "src": "https://storage.ghost.io/c/a3/6b/a36b5d7a-7ebf-48b4-a634-7224d6a30825/content/images/2016/05/07791Edel-session-300x171.jpg",
+        "by": "Edelweiss Kammermann",
+        "source": "Blog de Rittman Mead",
+        "page": "https://www.rittmanmead.com/blog/2014/08/rittman-mead-in-the-otn-tour-latin-america-2014/"
+      },
+      {
+        "src": "https://storage.ghost.io/c/a3/6b/a36b5d7a-7ebf-48b4-a634-7224d6a30825/content/images/2016/05/07790Rac-Attack-300x171.jpg",
+        "by": "Edelweiss Kammermann",
+        "source": "Blog de Rittman Mead",
+        "page": "https://www.rittmanmead.com/blog/2014/08/rittman-mead-in-the-otn-tour-latin-america-2014/"
+      },
+      {
+        "src": "https://storage.ghost.io/c/a3/6b/a36b5d7a-7ebf-48b4-a634-7224d6a30825/content/images/2016/05/07787RAC-Attack2-300x227.jpg",
+        "by": "Edelweiss Kammermann",
+        "source": "Blog de Rittman Mead",
+        "page": "https://www.rittmanmead.com/blog/2014/08/rittman-mead-in-the-otn-tour-latin-america-2014/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2014-otn-tour"
+      },
+      {
+        "label": "Crónica de Rittman Mead",
+        "url": "https://www.rittmanmead.com/blog/2014/08/rittman-mead-in-the-otn-tour-latin-america-2014/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2014 OTN Tour (afiche con fechas y oradores)",
+        "url": "http://www.uyoug.org.uy/eventos/2014-otn-tour"
+      },
+      {
+        "label": "Rittman Mead: Rittman Mead in the OTN Tour Latin America 2014",
+        "url": "https://www.rittmanmead.com/blog/2014/08/rittman-mead-in-the-otn-tour-latin-america-2014/"
+      }
+    ]
+  },
+  "conf:cigras:2014-09": {
+    "venue": "Torre de los Profesionales",
+    "talks": [
+      {
+        "title": "Fuga de datos en dispositivos móviles... batalla (casi) perdida"
+      },
+      {
+        "title": "Preparándose para una auditoría integral"
+      },
+      {
+        "title": "Cuantificación del riesgo en etapas tempranas del proyecto"
+      },
+      {
+        "title": "Seguridad en tiempos de Big Data"
+      },
+      {
+        "title": "Implementación exitosa de ISO 20000"
+      },
+      {
+        "title": "Implementación efectiva de un SGSI ISO 27001"
+      },
+      {
+        "title": "COBIT 5: niveles de capacidad"
+      },
+      {
+        "title": "Proteger millones de datos al día"
+      },
+      {
+        "title": "Seguridad y privacidad en la nube"
+      },
+      {
+        "title": "Factura electrónica"
+      },
+      {
+        "title": "COBIT y gobernanza de TI"
+      },
+      {
+        "title": "Riesgo, fraude, continuidad y productividad"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de CIGRAS 2014 con presentaciones (archivada)",
+        "url": "https://web.archive.org/web/20151107161844/http://www.isaca.org/chapters8/Montevideo/cigras/Pages/Page10.aspx"
+      },
+      {
+        "label": "Programa (archivado)",
+        "url": "https://web.archive.org/web/20140912145520/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/Programa%20CIGRAS%202014.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2014 (archivado)",
+        "url": "https://web.archive.org/web/20151107161844/http://www.isaca.org/chapters8/Montevideo/cigras/Pages/Page10.aspx"
+      },
+      {
+        "label": "ISACA Capítulo Montevideo: anuncio de CIGRAS 2014 (archivado)",
+        "url": "https://web.archive.org/web/20140810030759/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/Page10.aspx"
+      },
+      {
+        "label": "AGESIC: Resolución 011/2014",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/sites/agencia-gobierno-electronico-sociedad-informacion-conocimiento/files/documentos/actas/resolucion_011_2014.pdf"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2015-08-03": {
+    "talks": [
+      {
+        "title": "How Oracle Single/Multitenant will change a DBA's life"
+      },
+      {
+        "title": "Pluggable Databases: What they will break and why you should use them anyway!"
+      },
+      {
+        "title": "PaaS4SaaS"
+      },
+      {
+        "title": "Oracle Database Consolidation: It's not all about Oracle database 12c"
+      },
+      {
+        "title": "Simple Minimal Downtime Migration to Oracle 12c using Full Transportable Export/Import"
+      },
+      {
+        "title": "Are cloud apps really ready?"
+      },
+      {
+        "title": "It's raining data! Oracle Databases in the Cloud"
+      },
+      {
+        "title": "Panel: MySQL y Oracle"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2015-otn-tour"
+      },
+      {
+        "label": "Crónica del día 1 (oracle-base.com)",
+        "url": "https://oracle-base.com/blog/2015/08/03/otn-tour-of-latin-america-2015-uyoug-uruguay-day-1/"
+      },
+      {
+        "label": "Crónica del día 2 (oracle-base.com)",
+        "url": "https://oracle-base.com/blog/2015/08/05/otn-tour-of-latin-america-2015-uyoug-uruguay-day-2/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "oracle-base.com: OTN Tour of Latin America 2015, southern leg",
+        "url": "https://oracle-base.com/blog/2015/07/26/otn-tour-of-latin-america-2015-southern-leg/"
+      },
+      {
+        "label": "oracle-base.com: UYOUG, Uruguay, día 1",
+        "url": "https://oracle-base.com/blog/2015/08/03/otn-tour-of-latin-america-2015-uyoug-uruguay-day-1/"
+      },
+      {
+        "label": "oracle-base.com: UYOUG, Uruguay, día 2",
+        "url": "https://oracle-base.com/blog/2015/08/05/otn-tour-of-latin-america-2015-uyoug-uruguay-day-2/"
+      },
+      {
+        "label": "UYOUG: 2015 OTN Tour",
+        "url": "http://www.uyoug.org.uy/eventos/2015-otn-tour"
+      }
+    ]
+  },
+  "conf:cigras:2015-09-09": {
+    "venue": "Hotel NH Columbia",
+    "talks": [
+      {
+        "title": "Ceremonia de apertura"
+      },
+      {
+        "title": "Redes sociales y los riesgos asociados a su uso"
+      },
+      {
+        "title": "Trusted Cloud"
+      },
+      {
+        "title": "Seguridad en la nube"
+      },
+      {
+        "title": "Gobierno de datos"
+      },
+      {
+        "title": "Nos importa la ciberseguridad"
+      },
+      {
+        "title": "COBIT 5 para riesgos. Metodología: una visión general"
+      },
+      {
+        "title": "Caso de éxito COBIT 5: una experiencia práctica"
+      },
+      {
+        "title": "Gestión de riesgos y continuidad operativa de IT: recomendaciones prácticas"
+      },
+      {
+        "title": "Cómo incrementar su productividad mediante controles continuos"
+      },
+      {
+        "title": "Análisis forense técnico en entornos virtuales"
+      },
+      {
+        "title": "Internet of Things: tendencias y desafíos"
+      },
+      {
+        "title": "Cloud: ¿moda o necesidad?"
+      },
+      {
+        "title": "Trámites en línea: su marco de ciberseguridad"
+      },
+      {
+        "title": "Ciberataques: ¿estamos preparados?"
+      },
+      {
+        "title": "El método Monte Carlo en la evaluación de riesgos de la seguridad de la información"
+      },
+      {
+        "title": "Data analytics: riesgos en infraestructura y plataformas de servicios en cloud"
+      },
+      {
+        "title": "El desafío de gestionar la diversidad generacional en Uruguay"
+      },
+      {
+        "title": "Solo cumplir o empoderar a las personas para actuar ante la inseguridad de la información"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de CIGRAS 2015 con presentaciones (archivada)",
+        "url": "https://web.archive.org/web/20151109142802/http://www.isaca.org/chapters8/Montevideo/cigras/Pages/CIGRAS-2015.aspx"
+      },
+      {
+        "label": "Videos de las conferencias (canal de YouTube del capítulo)",
+        "url": "https://www.youtube.com/channel/UCOu84XK43GkoTompAtYxHww"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2015 (archivado, después del evento)",
+        "url": "https://web.archive.org/web/20151109142802/http://www.isaca.org/chapters8/Montevideo/cigras/Pages/CIGRAS-2015.aspx"
+      },
+      {
+        "label": "ISACA Capítulo Montevideo: conferencistas confirmados (archivado)",
+        "url": "https://web.archive.org/web/20150904044025/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/CIGRAS-2015.aspx"
+      },
+      {
+        "label": "AGESIC: Resolución N° 16/015",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-16015-22072015-cdh"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2016": {
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/7539/30119204956_6efe37526e_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30119204956/in/album-72157671413905873/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/8412/30154299575_674f1908e0_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30154299575/in/album-72157671413905873/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/5140/30040951882_007fdef7ba_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30040951882/in/album-72157671413905873/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/5020/30154290525_23416f7e57_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30154290525/in/album-72157671413905873/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7503/30069755521_7400f7a741_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30069755521/in/album-72157671413905873/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/5303/30069755471_d01274fe56_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30069755471/in/album-72157671413905873/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/5707/30119201426_18c04d5b8c_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/30119201426/in/album-72157673037932662/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/5267/29316150843_1e704158bd_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/29316150843/in/album-72157673037932662/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/8340/29828534802_afbb7890c0_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/29828534802/in/album-72157673037932662/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/8758/29861757541_85e6a7f961_b.jpg",
+        "by": "GeneXus",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/genexus/29861757541/in/album-72157673037932662/",
+        "license": "Todos los derechos reservados"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr: GX26 Moments",
+        "url": "https://www.flickr.com/photos/genexus/albums/72157671413905873"
+      },
+      {
+        "label": "Fotos en Flickr: álbum GX26",
+        "url": "https://www.flickr.com/photos/genexus/albums/72157673037932662"
+      },
+      {
+        "label": "Crónica (GeneXus)",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/gx26-genexus-2016-international-meeting-recap-by-gabriel-simonet/auto/351/0"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus en Flickr: GX26 GeneXus International Meeting 2016 Moments",
+        "url": "https://www.flickr.com/photos/genexus/albums/72157671413905873"
+      },
+      {
+        "label": "GeneXus en Flickr: álbum GX26",
+        "url": "https://www.flickr.com/photos/genexus/albums/72157673037932662"
+      },
+      {
+        "label": "GeneXus: #GX26 International Meeting Recap",
+        "url": "https://www.genexus.com/en/news/noticias-capacitacion/gx26-genexus-2016-international-meeting-recap-by-gabriel-simonet/auto/351/0"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2016": {
+    "venue": "Universidad ORT Uruguay, Campus Centro",
+    "talks": [
+      {
+        "title": "OTN Updates y ACE Program"
+      },
+      {
+        "title": "Misconfigured by Default: Installing the Oracle Database for Expert Oracle DBAs"
+      },
+      {
+        "title": "WebLogic 101 for DBA"
+      },
+      {
+        "title": "Oracle Service Bus 12c: Everything You Always Wanted to Know About OSB 12c But Were Afraid to Ask"
+      },
+      {
+        "title": "Oracle Fusion Middleware High Availability"
+      },
+      {
+        "title": "El desafío de administrar CDBs y PDBs"
+      },
+      {
+        "title": "Docker in the Oracle Universe"
+      },
+      {
+        "title": "A Deep Introduction into Oracle Cloud and Amazon AWS"
+      },
+      {
+        "title": "Data Visualization Tips for OBICS and DVCS"
+      },
+      {
+        "title": "Oracle Database Performance Tuning: The Not SQL Option"
+      },
+      {
+        "title": "Sizing 101: Which Engineered System is right for your needs?"
+      },
+      {
+        "title": "Deploying Oracle Database in the Cloud with Oracle Exadata: Technical Deep Dive"
+      },
+      {
+        "title": "Supercharge OBIEE 12c with Continuous Integration and Delivery"
+      },
+      {
+        "title": "Oracle Business Intelligence 12c, and Why You Should Care"
+      },
+      {
+        "title": "Hybrid Cloud Test/Dev, Backup, Disaster Recovery Using Oracle Database Appliance"
+      },
+      {
+        "title": "Evolution of Performance Management with Oracle 12c: Adaptive Optimization"
+      },
+      {
+        "title": "The Best Features of Oracle Multitenant"
+      },
+      {
+        "title": "Oracle RAC 12c: mejores prácticas y nuevas funcionalidades"
+      },
+      {
+        "title": "Laboratorio: Oracle SQL tuning"
+      },
+      {
+        "title": "Laboratorio: creando una aplicación con Oracle APEX"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2016-otn-tour"
+      },
+      {
+        "label": "Inscripciones (Eventbrite)",
+        "url": "https://otn-tour-montevideo-2016.eventbrite.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2016 OTN Tour, afiche y agenda de ambos días",
+        "url": "http://www.uyoug.org.uy/eventos/2016-otn-tour"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Montevideo OTN Tour",
+        "url": "https://www.ort.edu.uy/en/news/montevideo-otn-tour-42745"
+      }
+    ]
+  },
+  "conf:cigras:2016-08-31": {
+    "venue": "Hotel NH Columbia",
+    "talks": [
+      {
+        "title": "La gobernanza de las empresas: una historia vieja… y muy actual"
+      },
+      {
+        "title": "Madurez en el gobierno de datos: en dónde estamos y cómo avanzamos"
+      },
+      {
+        "title": "Prevención en el lavado de dinero: mejores prácticas"
+      },
+      {
+        "title": "Una visión global de la seguridad de la empresa"
+      },
+      {
+        "title": "Riesgo de fraude: la ley de los números anómalos por parte de los auditores"
+      },
+      {
+        "title": "Servicio de pagos electrónicos"
+      },
+      {
+        "title": "Anticipando la jugada… seguridad para millennials"
+      },
+      {
+        "title": "Dominando nuestro riesgo con un programa de GRC basado en datos"
+      },
+      {
+        "title": "Aplicando COBIT para riesgos: casos reales"
+      },
+      {
+        "title": "Panel: estado de la ciberseguridad en América y la visión desde nuestro país"
+      },
+      {
+        "title": "Panel: ciberseguridad, visión desde la academia"
+      },
+      {
+        "title": "Ciberseguridad: un desafío para los ejecutivos de negocios"
+      },
+      {
+        "title": "Ciberseguridad: fuga de datos desde WikiLeaks a los Panamá Papers. ¿Qué sigue?"
+      },
+      {
+        "title": "Gestión de la información y el conocimiento como clave de la innovación (keynote)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de CIGRAS 2016 (archivada)",
+        "url": "https://web.archive.org/web/20160822175244/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/CIGRAS-2016.aspx"
+      },
+      {
+        "label": "Programa (archivado)",
+        "url": "https://web.archive.org/web/20160909103251/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/VII%20Congreso%20CIGRAS_PROGRAMA2016.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2016 (archivado)",
+        "url": "https://web.archive.org/web/20160822175244/http://www.isaca.org:80/chapters8/Montevideo/cigras/Pages/CIGRAS-2016.aspx"
+      },
+      {
+        "label": "Programa de CIGRAS 2016 (archivado)",
+        "url": "https://web.archive.org/web/20160909103251/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/VII%20Congreso%20CIGRAS_PROGRAMA2016.pdf"
+      },
+      {
+        "label": "AGESIC: Resolución N° 28/016",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-28016-13072016-cdh"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2017": {
+    "venue": "Universidad ORT Uruguay, Campus Centro",
+    "talks": [
+      {
+        "title": "DevOps for DBAs"
+      },
+      {
+        "title": "Navigating your DBA career in the Oracle Cloud"
+      },
+      {
+        "title": "Oracle ACFS 12c Release 2: Deep Dive"
+      },
+      {
+        "title": "Under the Hood of Oracle Real Application Clusters (RAC) 12c Release 2"
+      },
+      {
+        "title": "Backup de bases en la nube"
+      },
+      {
+        "title": "What's new with Oracle Multitenant 12.2, and how will it affect you?"
+      },
+      {
+        "title": "How can you choose between BICS, DVCS and Oracle Analytics Cloud Services?"
+      },
+      {
+        "title": "Maximizing Oracle Cloud Buffer Cache Throughput"
+      },
+      {
+        "title": "Database Security in a Single Day"
+      },
+      {
+        "title": "Oracle ACFS 12.2: Test and Dev Provisioning"
+      },
+      {
+        "title": "Make services work for you"
+      },
+      {
+        "title": "Redefining Tables Online without Surprises"
+      },
+      {
+        "title": "Oracle Real Application Clusters 12c Release 2 Best Practices"
+      },
+      {
+        "title": "Ensure Performance Stability when Upgrading Oracle Databases"
+      },
+      {
+        "title": "Hitchhiker's Guide to Open Source Tuning Tools"
+      },
+      {
+        "title": "Panel: Cloud Computing"
+      },
+      {
+        "title": "Laboratorio: Diagnosing Random Oracle Performance Incidents Using ASH"
+      },
+      {
+        "title": "Laboratorio: Database Upgrade to 12c R2"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2017-otn-tour"
+      },
+      {
+        "label": "Inscripciones (Eventbrite)",
+        "url": "https://otn17-uyoug.eventbrite.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2017 OTN Tour, afiche y agenda de ambos días",
+        "url": "http://www.uyoug.org.uy/eventos/2017-otn-tour"
+      }
+    ]
+  },
+  "conf:segurinfo-uruguay:2017-03-30": {
+    "venue": "Intendencia de Montevideo",
+    "links": [
+      {
+        "label": "Nota de CUTI sobre la apertura",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/cuti-participo-en-la-apertura-de-segurinfo-uruguay-2017/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI: CUTI participó en la apertura de Segurinfo Uruguay 2017",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/cuti-participo-en-la-apertura-de-segurinfo-uruguay-2017/"
+      }
+    ]
+  },
+  "conf:cigras:2017-08-30": {
+    "venue": "Hotel NH Columbia",
+    "talks": [
+      {
+        "title": "Innovación abierta"
+      },
+      {
+        "title": "Seguridad IT: la seguridad y la innovación van de la mano"
+      },
+      {
+        "title": "Planes de gestión de crisis: aprendiendo"
+      },
+      {
+        "title": "Implementación del programa de seguridad de la información: un enfoque práctico"
+      },
+      {
+        "title": "Cómo puedes impulsar la innovación en tu organización"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de CIGRAS del Capítulo Montevideo (archivado, noviembre de 2017)",
+        "url": "https://web.archive.org/web/20171106184519/http://www.isaca.org/chapters8/Montevideo/cigras/Pages/default.aspx"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISACA Capítulo Montevideo: CIGRAS 2017 (archivado)",
+        "url": "https://web.archive.org/web/20171106184519/http://www.isaca.org/chapters8/Montevideo/cigras/Pages/default.aspx"
+      },
+      {
+        "label": "Presentación en CIGRAS 2017 (archivada)",
+        "url": "https://web.archive.org/web/20171215052013/http://www.isaca.org:80/chapters8/Montevideo/cigras/Documents/CIGRAS_2017/Fernando%20Brum%20Innovacio%CC%81n%20abierta.pdf"
+      },
+      {
+        "label": "AGESIC: Resolución N° 21/017",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-21017-02082017-cdh"
+      }
+    ]
+  },
+  "conf:lacnic-montevideo:2017-09-18": {
+    "venue": "Hotel Radisson Victoria Plaza",
+    "talks": [
+      {
+        "title": "Keynote sobre IPv6",
+        "video": "https://www.youtube.com/watch?v=Fx9h13Rq18g"
+      },
+      {
+        "title": "Panel: 15 años construyendo comunidad",
+        "video": "https://www.youtube.com/watch?v=urKDla5mMmM"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://blog.lacnic.net/wp-content/uploads/2017/09/steve_crocker.png",
+        "by": "LACNIC",
+        "source": "Blog de LACNIC",
+        "page": "https://blog.lacnic.net/en/steve-crocker-there-are-only-two-kinds-of-ip-addresses-ipv6-and-non-ipv6/"
+      },
+      {
+        "src": "https://blog.lacnic.net/wp-content/uploads/2017/09/panel.png",
+        "by": "LACNIC",
+        "source": "Blog de LACNIC",
+        "page": "https://blog.lacnic.net/en/stories-behind-fifteen-years-of-the-lacnic-community/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Anuncio del evento (blog de LACNIC)",
+        "url": "https://blog.lacnic.net/en/celebrating-15-years-with-the-community/"
+      },
+      {
+        "label": "Crónica de la keynote",
+        "url": "https://blog.lacnic.net/en/steve-crocker-there-are-only-two-kinds-of-ip-addresses-ipv6-and-non-ipv6/"
+      },
+      {
+        "label": "Crónica del panel de los 15 años",
+        "url": "https://blog.lacnic.net/en/stories-behind-fifteen-years-of-the-lacnic-community/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LACNIC Blog: Celebrating 15 Years with the Community",
+        "url": "https://blog.lacnic.net/en/celebrating-15-years-with-the-community/"
+      },
+      {
+        "label": "LACNIC Blog: «There Are Only Two Kinds of IP Addresses»",
+        "url": "https://blog.lacnic.net/en/steve-crocker-there-are-only-two-kinds-of-ip-addresses-ipv6-and-non-ipv6/"
+      },
+      {
+        "label": "LACNIC Blog: Stories behind Fifteen Years of the LACNIC Community",
+        "url": "https://blog.lacnic.net/en/stories-behind-fifteen-years-of-the-lacnic-community/"
+      },
+      {
+        "label": "LACNIC Blog: New Policies for IPv6 and the Resource Recovery Process",
+        "url": "https://blog.lacnic.net/en/new-policies-for-ipv6-and-the-resource-recovery-process/"
+      },
+      {
+        "label": "ARIN: LACNIC 28",
+        "url": "https://www.arin.net/events/lacnic-28/"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2018": {
+    "venue": "Universidad ORT Uruguay, Campus Centro",
+    "talks": [
+      {
+        "title": "20 years of Hints and Tips"
+      },
+      {
+        "title": "Oracle Database features every developer should know about!"
+      },
+      {
+        "title": "Integración continua en aplicaciones Java"
+      },
+      {
+        "title": "Caveat Nuba Emptor: Matching Your Organization's 12cR2 Needs to the Best OPC DB"
+      },
+      {
+        "title": "Desarrollo Java en la nube de Oracle"
+      },
+      {
+        "title": "How to Diagnose Oracle Database Upgrade Issues"
+      },
+      {
+        "title": "Autonomous Data Warehouse & Data Visualization"
+      },
+      {
+        "title": "Oracle RAC Performance Internals"
+      },
+      {
+        "title": "Function as a Service with the Fn project: a serverless introduction"
+      },
+      {
+        "title": "Understanding the New Release and Patching Model for Oracle Database"
+      },
+      {
+        "title": "Oracle APEX 18.1 New Features"
+      },
+      {
+        "title": "Oracle Client Failover Best Practices"
+      },
+      {
+        "title": "APEX 18.1 and the REST of the world"
+      },
+      {
+        "title": "Best Practices for API Design Using Oracle Apiary"
+      },
+      {
+        "title": "Automate the operation of your Oracle Cloud infrastructure"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2018-developer-tour"
+      },
+      {
+        "label": "Inscripciones (Eventbrite)",
+        "url": "https://odt18uy.eventbrite.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2018 Developer Tour, afiche y agenda del 6 de agosto",
+        "url": "http://www.uyoug.org.uy/eventos/2018-developer-tour"
+      }
+    ]
+  },
+  "conf:jiap:2018-06-05": {
+    "attendance": "más de 1.800 asistentes",
+    "talks": [
+      {
+        "title": "Apertura"
+      }
+    ],
+    "links": [
+      {
+        "label": "Nota en CUTI (vía Montevideo Portal)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/no-cometamos-los-mismos-errores-que-en-la-antigua-economia-advirtio-la-ministra-cosse-en-jiap-2018/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI: «No cometamos los mismos errores que en la antigua economía» (JIAP 2018)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/no-cometamos-los-mismos-errores-que-en-la-antigua-economia-advirtio-la-ministra-cosse-en-jiap-2018/"
+      },
+      {
+        "label": "AsIAP: certificado de asistencia JIAP 2018 (archivado)",
+        "url": "https://web.archive.org/web/20180615111848/http://www.asiap.org/AsIAP/index.php/certificado-jiap-2018"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2018-09-24": {
+    "attendance": "más de 3.500 participantes",
+    "venue": "Radisson Montevideo Victoria Plaza (Plaza Independencia 759)",
+    "talks": [
+      {
+        "title": "Keynote"
+      },
+      {
+        "title": "GeneXus en el corto plazo"
+      },
+      {
+        "title": "Creando el Design System para grandes aplicaciones"
+      },
+      {
+        "title": "Innovación, startups y transformación digital de la mano de ThalesLab"
+      },
+      {
+        "title": "Construyendo naciones digitales"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto8.png?timestamp=20181018153227",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto10.png?timestamp=20181018153231",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto9.png?timestamp=20181018153236",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto14.png?timestamp=20181018154000",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto6.png?timestamp=20181018153226",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto16.png?timestamp=20181018154001",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto13.png?timestamp=20181018153959",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto1.png?timestamp=20181018153219",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto4.png?timestamp=20181018153225",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto7.png?timestamp=20181018153240",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto12.png?timestamp=20181018153233",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto3.png?timestamp=20181018153234",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx28_foto2.png?timestamp=20181018153238",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio del GX28",
+        "url": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "label": "El evento en la agenda de Uruguay XXI",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/gx28-the-annual-genexus-meeting"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: GX28 Encuentro GeneXus",
+        "url": "https://www.genexus.com/es/encuentros/encuentro2018/gx28"
+      },
+      {
+        "label": "Uruguay XXI: GX28 The Annual GeneXus Meeting",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/gx28-the-annual-genexus-meeting"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2019-08": {
+    "venue": "Universidad ORT Uruguay, Campus Centro",
+    "talks": [
+      {
+        "title": "Life's good: Upgrading hundreds of databases unattended to 19c"
+      },
+      {
+        "title": "Styleguide for Designing Web APIs with Oracle Apiary with Swagger & API Blueprint"
+      },
+      {
+        "title": "No outages: operations without impact!"
+      },
+      {
+        "title": "Moving your Oracle Databases to the Oracle Cloud: Exploring all options"
+      },
+      {
+        "title": "Best Practices for the most Impactful Oracle Database HA Features in 12c, 18c & 19c"
+      },
+      {
+        "title": "ODBCS+OGG+Standby in Cloud: Building an Elastic Data Environment for your Business"
+      },
+      {
+        "title": "A Cloud Journey: Move to the Oracle Cloud"
+      },
+      {
+        "title": "Introduction to Oracle NoSQL: fast, simple and highly available"
+      },
+      {
+        "title": "Nowadays Architecture Trends, from Monolith to Microservices and Serverless"
+      },
+      {
+        "title": "Workshop: Getting Started with Autonomous Data Warehouse"
+      },
+      {
+        "title": "Dockerizing Java applications with Oracle Cloud"
+      },
+      {
+        "title": "Project Amber: proving again that less is more"
+      },
+      {
+        "title": "Oracle Exadata Cloud Services guide from Practical Experience"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2019-groundbreakers-tour"
+      },
+      {
+        "label": "Inscripciones (Eventbrite)",
+        "url": "https://uyoug19.eventbrite.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2019 Groundbreakers Tour, afiche y agenda",
+        "url": "http://www.uyoug.org.uy/eventos/2019-groundbreakers-tour"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2019-09-23": {
+    "venue": "Radisson Montevideo Victoria Plaza",
+    "talks": [
+      {
+        "title": "Keynote"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-2.jpg?timestamp=20190925020528",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-3.jpg?timestamp=20190925020528",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-1.jpg?timestamp=20190925020525",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-9.jpg?timestamp=20190925020658",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-4.jpg?timestamp=20190925020528",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-6.jpg?timestamp=20190925020636",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-13.jpg?timestamp=20190925020702",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-5.jpg?timestamp=20190925020528",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-11.jpg?timestamp=20190925020659",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-7.jpg?timestamp=20190925020637",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-12.jpg?timestamp=20190925020701",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-14.jpg?timestamp=20190925020701",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-15.jpg?timestamp=20190925020731",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-16.jpg?timestamp=20190925020759",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-8.jpg?timestamp=20190925020529",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx29-foto-10.jpg?timestamp=20190925020731",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio del GX29",
+        "url": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "label": "Encuentros anteriores (GeneXus)",
+        "url": "https://www.genexus.com/en/meetings"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: GX29 GeneXus Meeting",
+        "url": "https://www.genexus.com/en/meetings/meeting2019/gx29"
+      },
+      {
+        "label": "GeneXus: GX29 GeneXus Meeting, previa",
+        "url": "https://genexus.com/en/meetings/meeting2019/gx29-genexus-meeting-previa"
+      },
+      {
+        "label": "GeneXus: listado de eventos",
+        "url": "https://genexus.com/en/meetings/anteriores"
+      },
+      {
+        "label": "GeneXus: GX30, con el GX29 como el último Encuentro presencial",
+        "url": "https://www.genexus.com/en/meetings/meeting2023"
+      }
+    ]
+  },
+  "conf:lacnic-montevideo:2021-10-11": {
+    "venue": "Auditorio del LATU (presencial) y en línea",
+    "photos": [
+      {
+        "src": "https://blog.lacnic.net/wp-content/uploads/2021/10/apertura_lacnic_36_lacnog_2021_dia2.png",
+        "by": "LACNIC",
+        "source": "Blog de LACNIC",
+        "page": "https://blog.lacnic.net/en/lacnic-36-lacnog-2021-opens-its-first-hybrid-event/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica de la apertura (blog de LACNIC)",
+        "url": "https://blog.lacnic.net/en/lacnic-36-lacnog-2021-opens-its-first-hybrid-event/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LACNIC Blog: LACNIC 36 LACNOG 2021 Opens Its First Hybrid Event",
+        "url": "https://blog.lacnic.net/en/lacnic-36-lacnog-2021-opens-its-first-hybrid-event/"
+      },
+      {
+        "label": "LACNIC: LACNIC 36 - LACNOG 2021 to be held as a blended event",
+        "url": "https://www.lacnic.net/5546/2/lacnic/lacnic-36---lacnog-2021-to-be-held-as-a-blended-event"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2023-08-14": {
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2023-oracle-community-tour-latam"
+      },
+      {
+        "label": "La gira en el sitio de LAOUC",
+        "url": "https://www.laouc.org/laouc-community-tour-2023/"
+      },
+      {
+        "label": "Inscripciones (Eventbrite)",
+        "url": "https://uyoug2023.eventbrite.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2023 Oracle Community Tour LATAM",
+        "url": "http://www.uyoug.org.uy/eventos/2023-oracle-community-tour-latam"
+      }
+    ]
+  },
+  "conf:genexus-meeting:2023-11-28": {
+    "venue": "Radisson Montevideo Victoria Plaza",
+    "talks": [
+      {
+        "title": "Opening Keynote"
+      },
+      {
+        "title": "Keynote"
+      },
+      {
+        "title": "Keynote: Quantum computing"
+      },
+      {
+        "title": "Simplifying Software Development with GeneXus in the Age of AI"
+      },
+      {
+        "title": "Artificial Intelligence in GeneXus"
+      },
+      {
+        "title": "GeneXus Enterprise AI: Integrate the power of Generative AI into your systems"
+      },
+      {
+        "title": "Exploring the intersection of Generative AI and Software Testing: Challenges & Applications"
+      },
+      {
+        "title": "Beyond Theory: Real Cases of AI in the Corporate World"
+      },
+      {
+        "title": "GeneXus as an innovative component of a software factory"
+      },
+      {
+        "title": "Closing Keynote"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.genexus.com/media/images/gx30-foto_1.jpg?timestamp=20231201193920",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2023"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx30-foto_2.jpg?timestamp=20231201193939",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2023"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx30-foto_3.jpg?timestamp=20231201193939",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2023"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx30-foto_4.jpg?timestamp=20231201194007",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2023"
+      },
+      {
+        "src": "https://www.genexus.com/media/images/gx30-foto_5.jpg?timestamp=20231201194008",
+        "by": "GeneXus",
+        "source": "Sitio de GeneXus",
+        "page": "https://www.genexus.com/en/meetings/meeting2023"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio del GX30",
+        "url": "https://www.genexus.com/en/meetings/meeting2023"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GeneXus: GX30 GeneXus Meeting",
+        "url": "https://www.genexus.com/en/meetings/meeting2023"
+      },
+      {
+        "label": "GeneXus: listado de eventos",
+        "url": "https://genexus.com/en/meetings/anteriores"
+      }
+    ]
+  },
+  "conf:oracle-tour-montevideo:2024-08-19": {
+    "talks": [
+      {
+        "title": "Oracle AI in Action: Understanding Cloud Services for Beginners"
+      },
+      {
+        "title": "Haga que su base de datos Oracle sea invisible para los atacantes"
+      },
+      {
+        "title": "What's Our Vector, Victor? Exploring Oracle 23ai AI Vector Search"
+      },
+      {
+        "title": "PostgreSQL OCI managed service: deep dive"
+      },
+      {
+        "title": "Data Viz is In: Add Pizzazz with Charts in APEX"
+      },
+      {
+        "title": "Chatea con tus datos en una base de datos autónoma usando IA generativa"
+      },
+      {
+        "title": "Key Principles for Modernizing Your User Interface"
+      },
+      {
+        "title": "PL/SQL Hidden Features for Devs & DBAs"
+      },
+      {
+        "title": "Boas práticas para desenvolvimento de aplicações modernas usando JSON e Java usando Oracle Database 23ai"
+      },
+      {
+        "title": "Kubernetes se encuentra con los servicios oscuros a través de OpenZiti.io: zero trust aplicado a tus microservicios"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento (UYOUG)",
+        "url": "http://www.uyoug.org.uy/eventos/2024-laouc-community-tour"
+      },
+      {
+        "label": "La gira en el sitio de LAOUC",
+        "url": "https://www.laouc.org/laouc-community-tour-2024/"
+      },
+      {
+        "label": "Evento en LinkedIn",
+        "url": "https://www.linkedin.com/events/laouccommunitytour2024-montevid7228426732054183937/comments/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYOUG: 2024 LAOUC Community Tour, descripción y agenda",
+        "url": "http://www.uyoug.org.uy/eventos/2024-laouc-community-tour"
+      }
+    ]
+  },
+  "conf:cigras:2026-08-03": {
+    "talks": [
+      {
+        "title": "Potenciando la AuditorIA"
+      },
+      {
+        "title": "Resiliencia real cuando el plan falla y el breach es inevitable"
+      },
+      {
+        "title": "Protegiendo al protector: especialistas de control frente al burnout, la presión y la crisis"
+      },
+      {
+        "title": "De la auditoría reactiva a la gestión predictiva: cómo la IA revoluciona el riesgo en las instituciones de salud"
+      },
+      {
+        "title": "PAARA: un modelo para atender los tres momentos de verdad de una crisis cibernética"
+      },
+      {
+        "title": "Aplicando COBIT 2019 Gobierno de las Tecnologías e Información a la IA"
+      },
+      {
+        "title": "Gobierno, riesgo y cumplimiento en tiempos de IA: una aproximación práctica"
+      },
+      {
+        "title": "Fortalecimiento de la seguridad en la nube con seis controles esenciales"
+      },
+      {
+        "title": "¿Seguro, conforme o viable? Dos perspectivas para una misma decisión de negocio"
+      },
+      {
+        "title": "Hospitales ciberresilientes: ¿mito o realidad?"
+      },
+      {
+        "title": "Crimeware 2026: amenazas reales, auditorías obsoletas y los riesgos que nadie está midiendo"
+      },
+      {
+        "title": "Auditoría de madurez en la gestión de riesgos de ciberdelincuencia: aplicación de normas NIST e ISO"
+      },
+      {
+        "title": "¿Estás listo para asegurar la IA? El mapa de competencias del nuevo profesional con el marco AAISM"
+      },
+      {
+        "title": "Evolución del SOC: de SIEM a TDIR"
+      },
+      {
+        "title": "Gobernanza y soberanía en la era de los espacios de datos"
+      },
+      {
+        "title": "Modelo RAFA: repensando la gestión del riesgo cibernético en las organizaciones"
+      },
+      {
+        "title": "Fortaleciendo las auditorías de seguridad de la información en el sector público: un enfoque basado en riesgos"
+      },
+      {
+        "title": "Panel de IA, la agenda que nos convoca: innovación, regulación, talento"
+      },
+      {
+        "title": "Tu política de seguridad no detiene a un insider motivado. Cómo la ISO 37001 apoya tu estrategia de ciberseguridad"
+      },
+      {
+        "title": "Mano a mano"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://cigras.com.uy/"
+      },
+      {
+        "label": "Programa completo",
+        "url": "https://cigras.com.uy/programa/"
+      },
+      {
+        "label": "ISACA Capítulo Montevideo",
+        "url": "https://engage.isaca.org/montevideochapter/home"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CIGRAS 2026: sitio oficial",
+        "url": "https://cigras.com.uy/"
+      },
+      {
+        "label": "CIGRAS 2026: programa",
+        "url": "https://cigras.com.uy/programa/"
+      }
+    ]
+  }
+}

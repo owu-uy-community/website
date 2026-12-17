@@ -1,0 +1,3351 @@
+{
+  "conf:flisol-uruguay:2007-04-28": {
+    "venue": "UTU Buceo, Av. Rivera 3729",
+    "links": [
+      {
+        "label": "Página de Uruguay en flisol.info",
+        "url": "https://flisol.info/FLISOL2007/Uruguay"
+      },
+      {
+        "label": "Sede Montevideo en flisol.info",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Montevideo"
+      },
+      {
+        "label": "Video de la jornada en Montevideo (Ogg, archivado)",
+        "url": "https://web.archive.org/web/20071030000608/http://www.fedaro.info/videos/Flisol.ogg"
+      },
+      {
+        "label": "Crónica en un blog personal (archivada)",
+        "url": "https://web.archive.org/web/20081205085223/http://www.fedaro.info/2007/04/22/flisol-2007-uruguay-montevideo/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FLISoL 2007 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay"
+      },
+      {
+        "label": "Ciudades FLISoL 2007 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/UruguayCiudades"
+      },
+      {
+        "label": "Sede Montevideo 2007 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Montevideo"
+      },
+      {
+        "label": "Sede Florida 2007 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Florida"
+      },
+      {
+        "label": "Sede Melo 2007 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Melo"
+      },
+      {
+        "label": "Sede Paysandú 2007 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Paysand%C3%BA"
+      },
+      {
+        "label": "Sede Rivera 2007 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Rivera"
+      },
+      {
+        "label": "Sede Rocha 2007 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2007/Uruguay/Rocha"
+      },
+      {
+        "label": "FLISOL 2007 Uruguay Montevideo (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20081205085223/http://www.fedaro.info/2007/04/22/flisol-2007-uruguay-montevideo/"
+      },
+      {
+        "label": "Sobre el FLISoL en Uruguay (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/start"
+      }
+    ]
+  },
+  "conf:software-freedom-day-uruguay:2007-09-15": {
+    "venue": "Altos del Mercado Municipal",
+    "city": "Paysandú",
+    "links": [
+      {
+        "label": "Crónica «Fundación de Linuxpay» (archivada)",
+        "url": "https://web.archive.org/web/20071226115746/http://www.linuxpay.org:80/index.php?option=com_content&task=view&id=25&Itemid=31"
+      },
+      {
+        "label": "Sitio de LinuxPay",
+        "url": "https://linuxpay.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LinuxPay: Fundación de Linuxpay (Wayback Machine)",
+        "url": "https://web.archive.org/web/20071226115746/http://www.linuxpay.org:80/index.php?option=com_content&task=view&id=25&Itemid=31"
+      },
+      {
+        "label": "LinuxPay: Nosotros",
+        "url": "https://linuxpay.org/"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2008-04-26": {
+    "talks": [
+      {
+        "title": "El software libre como herramienta para la apropiación de la tecnología"
+      },
+      {
+        "title": "¿Por qué no Linux? ¿Por qué Linux no?"
+      },
+      {
+        "title": "Bienvenidos a Montevideo Libre"
+      },
+      {
+        "title": "Las comunidades virtuales y los productos colaborativos"
+      },
+      {
+        "title": "Teletrabajo con software libre"
+      },
+      {
+        "title": "[In]seguridad en el correo electrónico"
+      },
+      {
+        "title": "Delitos informáticos"
+      },
+      {
+        "title": "Herramientas para científicos: Scilab y Maxima"
+      },
+      {
+        "title": "Diseño libre"
+      },
+      {
+        "title": "Concurrencia en Linux"
+      },
+      {
+        "title": "Plan Ceibal"
+      },
+      {
+        "title": "Brujos del software: «Contra la inquisición del conocimiento»"
+      },
+      {
+        "title": "Cómo ser un héroe de verdad: arrancando un proyecto de software libre"
+      }
+    ],
+    "venue": "Fundación de Cultura Informática, Venezuela 1299",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20160617045853im_/http://www.fedaro.info/wp-content/gallery/flisol2008/apertura.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617050359im_/http://www.fedaro.info/wp-content/gallery/flisol2008/gc_ceibal.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617045643im_/http://www.fedaro.info/wp-content/gallery/flisol2008/dsc_0079_77.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617045812im_/http://www.fedaro.info/wp-content/gallery/flisol2008/panoramadise.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160616225941im_/http://www.fedaro.info/wp-content/gallery/flisol2008/panoramaflisol_ceibal1_1.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617045728im_/http://www.fedaro.info/wp-content/gallery/flisol2008/panoramaflisolnico.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617045944im_/http://www.fedaro.info/wp-content/gallery/flisol2008/dsc_0091_87.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617050123im_/http://www.fedaro.info/wp-content/gallery/flisol2008/dsc_0092_88.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160616230706im_/http://www.fedaro.info/wp-content/gallery/flisol2008/gsl_entrega2.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "src": "https://web.archive.org/web/20160617050239im_/http://www.fedaro.info/wp-content/gallery/flisol2008/sorteo.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de Uruguay en flisol.info",
+        "url": "https://flisol.info/FLISOL2008/Uruguay"
+      },
+      {
+        "label": "Sede Montevideo 2008 en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2008"
+      },
+      {
+        "label": "Fotos (blog archivado)",
+        "url": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FLISoL 2008 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2008/Uruguay"
+      },
+      {
+        "label": "Ciudades FLISoL 2008 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2008/UruguayCiudades"
+      },
+      {
+        "label": "Montevideo 2008 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2008"
+      },
+      {
+        "label": "FLISOL 2008 (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20081205084506/http://www.fedaro.info/2008/04/27/flisol-2008/"
+      },
+      {
+        "label": "Sobre el FLISoL en Uruguay (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/start"
+      }
+    ]
+  },
+  "conf:world-usability-day-montevideo:2008-11-13": {
+    "talks": [
+      {
+        "title": "Mesa redonda «Usabilidad en el diseño de software en Uruguay» (con Artech, IdeaSoft y Urudata)"
+      }
+    ],
+    "venue": "Auditorio Centro, Universidad ORT Uruguay",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Nota de Universidad ORT",
+        "url": "https://www.ort.edu.uy/en/news/roundtable-on-usability-in-software-design-in-uruguay"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT: Mesa redonda «Usabilidad en el diseño de software en Uruguay» (30/11/2008)",
+        "url": "https://www.ort.edu.uy/en/news/roundtable-on-usability-in-software-design-in-uruguay"
+      },
+      {
+        "label": "Universidad ORT: Mesa redonda «La enseñanza de la usabilidad en la universidad» (2010, cuarto año consecutivo)",
+        "url": "https://www.ort.edu.uy/en/news/world-usability-day-2010"
+      },
+      {
+        "label": "Blog personal: Annual World Usability Day (14/11/2008)",
+        "url": "https://weblogs.asp.net/gmilano/annual-world-usability-day"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2009-04-25": {
+    "attendance": "más de 600 personas (Montevideo)",
+    "talks": [
+      {
+        "title": "Software libre: guía de supervivencia"
+      },
+      {
+        "title": "Tecnologías de accesibilidad"
+      },
+      {
+        "title": "Filtrado de contenidos para padres"
+      },
+      {
+        "title": "Amenazas en Internet"
+      },
+      {
+        "title": "Taller básico de Ubuntu"
+      },
+      {
+        "title": "El lenguaje de programación Python"
+      },
+      {
+        "title": "Uso básico de la XO"
+      },
+      {
+        "title": "Software libre y apropiación tecnológica (videoconferencia)"
+      },
+      {
+        "title": "Ceibal Chess"
+      },
+      {
+        "title": "Programación"
+      },
+      {
+        "title": "Taller de GIMP"
+      },
+      {
+        "title": "*BSD: sistemas operativos libres alternativos"
+      },
+      {
+        "title": "Promoviendo la independencia tecnológica"
+      },
+      {
+        "title": "Democratización del conocimiento en la era de la información (oportunidades, amenazas y desafíos)"
+      }
+    ],
+    "venue": "Complejo Torre de las Telecomunicaciones (Antel), Guatemala 1075",
+    "photos": [
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3818.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3828.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3838.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3852.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_0813.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_0834.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_0855.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3902.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_0865.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_0876.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3933.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_0940.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/img_3946.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_1012.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2009/random/dsc_1022.jpg",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2009/images/random",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Flisol2009_04.jpg",
+        "by": "Fedaro",
+        "source": "Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Flisol2009_04.jpg",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de Uruguay en flisol.info",
+        "url": "https://flisol.info/FLISOL2009/Uruguay"
+      },
+      {
+        "label": "Sede Montevideo 2009 en flisol.info",
+        "url": "https://flisol.info/FLISOL2009/Uruguay/Montevideo"
+      },
+      {
+        "label": "Fotos en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2009/images/random"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FLISoL 2009 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2009/Uruguay"
+      },
+      {
+        "label": "Sede Montevideo 2009 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2009/Uruguay/Montevideo"
+      },
+      {
+        "label": "Charlas Montevideo 2009 (flisol.info)",
+        "url": "https://flisol.info/FLISOL2009/Uruguay/MontevideoCharlas"
+      },
+      {
+        "label": "Sobre el FLISoL en Uruguay (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/start"
+      },
+      {
+        "label": "Fotos 2009 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2009/images/random"
+      },
+      {
+        "label": "FLISOL 2009 un día después (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20090430164654/http://www.fedaro.info:80/2009/04/26/flisol-2009-un-dia-despues/"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2010-04-24": {
+    "talks": [
+      {
+        "title": "Soluciones a la carta con OpenOffice.org"
+      },
+      {
+        "title": "NetNOWorking: monitoreo y gestión de redes con Zenoss"
+      },
+      {
+        "title": "Ubuntu y la comunidad"
+      },
+      {
+        "title": "Haz lo que te gusta y ayuda a otros en el proceso"
+      },
+      {
+        "title": "Qué es el software libre"
+      },
+      {
+        "title": "Generación de documentos LaTeX"
+      },
+      {
+        "title": "Fedora y su vínculo con el software libre"
+      },
+      {
+        "title": "Lenguaje Java y Grupo de Usuarios Java del Uruguay"
+      },
+      {
+        "title": "Cómo migrar"
+      },
+      {
+        "title": "Herramientas informáticas para el trabajo estudiantil"
+      },
+      {
+        "title": "La web abierta, sus características y amenazas. ¿Qué podemos hacer para defenderla?"
+      },
+      {
+        "title": "GoalBit, la primera herramienta open source y P2P para transmisión de contenido en vivo"
+      },
+      {
+        "title": "De fuentes abiertas hasta datos abiertos"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/dsc_4024.jpg?w=900&h=700&fit=1&tok=d429df",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/dsc_4066.jpg?w=900&h=700&fit=1&tok=6c82d2",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/img_6271.jpg?w=900&h=700&fit=1&tok=b31843",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/dsc_4133.jpg?w=900&h=700&fit=1&tok=b2f100",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/dsc_4244.jpg?w=900&h=700&fit=1&tok=50e955",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/img_6335.jpg?w=900&h=700&fit=1&tok=b25f6c",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/img_6369.jpg?w=900&h=700&fit=1&tok=320c0d",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/stands/dsc_4487.jpg?w=900&h=700&fit=1&tok=a99867",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/stands",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/demos_e_instalaciones/img_6285.jpg?w=900&h=700&fit=1&tok=e3ab0c",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/demos_e_instalaciones",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/demos_e_instalaciones/dsc_4169.jpg?w=900&h=700&fit=1&tok=104240",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/demos_e_instalaciones",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/demos_e_instalaciones/dsc_4362.jpg?w=900&h=700&fit=1&tok=15d4a2",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/demos_e_instalaciones",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/demos_e_instalaciones/dsc_4465.jpg?w=900&h=700&fit=1&tok=256852",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/demos_e_instalaciones",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/04/mg_4471.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/04/26/ubuntu-uruguay-in-flisol/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/04/27749_1440423899002_1485203402_31122987_2404236_n.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/04/26/ubuntu-uruguay-in-flisol/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/04/27749_1440413858751_1485203402_31122829_4339780_n.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/04/26/ubuntu-uruguay-in-flisol/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/04/27749_1440414098757_1485203402_31122834_4182408_n.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/04/26/ubuntu-uruguay-in-flisol/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/04/1.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/04/26/ubuntu-uruguay-in-flisol/"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/fotos_con_tux/img_6469.jpg?w=900&h=700&fit=1&tok=c6d5ed",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/fotos_con_tux",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/fotos_con_tux/img_6493.jpg?w=900&h=700&fit=1&tok=f415f9",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/fotos_con_tux",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      },
+      {
+        "src": "https://wiki.flisol.uy/_media/images/2010/fotos_con_tux/img_6511.jpg?w=900&h=700&fit=1&tok=e5fcac",
+        "by": "FLISoL Uruguay (wiki.flisol.uy)",
+        "source": "Sitio de FLISoL Uruguay",
+        "page": "https://wiki.flisol.uy/montevideo/2010/images/fotos_con_tux",
+        "license": "CC BY-SA 4.0 (licencia general del wiki)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2010"
+      },
+      {
+        "label": "Sitio oficial de Montevideo 2010 (archivado)",
+        "url": "https://web.archive.org/web/20100426013116/http://flisoluruguay.info:80/2010:montevideo"
+      },
+      {
+        "label": "Página de Uruguay en flisol.info",
+        "url": "https://flisol.info/FLISOL2010/Uruguay"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2010 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20100426013116/http://flisoluruguay.info:80/2010:montevideo"
+      },
+      {
+        "label": "FLISoL 2010 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2010/Uruguay"
+      },
+      {
+        "label": "Montevideo 2010 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2010"
+      },
+      {
+        "label": "Ubuntu Uruguay in Flisol (blog personal)",
+        "url": "https://pablorubianes.wordpress.com/2010/04/26/ubuntu-uruguay-in-flisol/"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2010-05-08": {
+    "talks": [
+      {
+        "title": "La Comunidad y la Oficialización"
+      }
+    ],
+    "attendance": "más de 90 personas",
+    "venue": "Facultad de Ciencias (UdelaR)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/3457/4600310524_ab863c394b_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600310524/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4062/4599742933_fdcfdf35a8_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4599742933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1407/4599693683_405e16db2a_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4599693683/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/3444/4600311998_dc1523326c_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600311998/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1323/4600308110_2b90f22e49_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600308110/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4053/4600309700_ffacb7b7cc_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600309700/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1154/4600311358_c4f0edb502_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600311358/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3403/4600310754_9c48fa191c_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600310754/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3304/4600311064_7f010af240_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600311064/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1104/4600309896_b5a1ae501b_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600309896/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4012/4599691555_3b9ea79bec_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4599691555/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4039/4600290936_7e77eee04e_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600290936/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1128/4600305424_2625cbc55c_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4600305424/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3342/4599670685_6fd6919db1_b.jpg",
+        "by": "Pablo Rubianes",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablorubianes/4599670685/",
+        "license": "Todos los derechos reservados"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr",
+        "url": "https://www.flickr.com/photos/pablorubianes/albums/72157624043829688"
+      },
+      {
+        "label": "Crónica en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2010/05/12/release-party-in-uruguay-was-a-big-hit/"
+      },
+      {
+        "label": "Evento en el portal de LoCo Teams (archivado)",
+        "url": "https://web.archive.org/web/20150907130321/http://loco.ubuntu.com/events/ubuntu-uy/26-lucid-release-party-uruguay/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Lucid Release Party Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20150907130321/http://loco.ubuntu.com/events/ubuntu-uy/26-lucid-release-party-uruguay/"
+      },
+      {
+        "label": "ubuntu.org.uy: Lanzamiento 10.04, Facultad de Ciencias (archivado)",
+        "url": "https://web.archive.org/web/20130528173656/http://www.ubuntu.org.uy:80/blog.php?id=17453232"
+      },
+      {
+        "label": "Blog personal: Release Party In Uruguay was a Big Hit",
+        "url": "https://pablorubianes.wordpress.com/2010/05/12/release-party-in-uruguay-was-a-big-hit/"
+      },
+      {
+        "label": "Blog personal: Ubuntu Uruguay Approved Team",
+        "url": "https://pablorubianes.wordpress.com/2010/05/18/ubuntu-uruguay-approved-team/"
+      },
+      {
+        "label": "Álbum «Ubuntu Uruguay Lucid Release Party» en Flickr",
+        "url": "https://www.flickr.com/photos/pablorubianes/albums/72157624043829688"
+      },
+      {
+        "label": "Wiki de Ubuntu Uruguay: FiestaLucid (archivado)",
+        "url": "https://web.archive.org/web/20190919064619/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaLucid"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2010-08-28": {
+    "venue": "Sala de conferencias del Museo Nacional de Artes Visuales (MNAV), Parque Rodó",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20190918183531im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam?action=AttachFile&do=get&target=foto30.png",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190918183531/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam"
+      },
+      {
+        "src": "https://web.archive.org/web/20190918183531im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam?action=AttachFile&do=get&target=foto29.png",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190918183531/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/08/28082010164.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/08/29/montevideos-global-jam/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2010/08/29/montevideos-global-jam/"
+      },
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20190918183531/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: Global Jam 2010 (archivado)",
+        "url": "https://web.archive.org/web/20190918183531/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam"
+      },
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Global Jam Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20150906012453/http://loco.ubuntu.com/events/ubuntu-uy/288-global-jam-uruguay/"
+      },
+      {
+        "label": "Blog personal: Montevideo's Global Jam",
+        "url": "https://pablorubianes.wordpress.com/2010/08/29/montevideos-global-jam/"
+      },
+      {
+        "label": "Lista de correo ubuntu-uy: U10n - MNAV (abril de 2010)",
+        "url": "https://lists.ubuntu.com/archives/ubuntu-uy/2010-April/001750.html"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2010-10-16": {
+    "city": "Carmelo (Colonia)",
+    "photos": [
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/10/16102010297.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/10/19/maverick-release-party/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/10/16102010290.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/10/19/maverick-release-party/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2010/10/16102010294.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2010/10/19/maverick-release-party/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2010/10/19/maverick-release-party/"
+      },
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20190922064756/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaMaverick"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: FiestaMaverick (archivado)",
+        "url": "https://web.archive.org/web/20190922064756/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaMaverick"
+      },
+      {
+        "label": "Lista de correo ubuntu-uy: Fiesta Lanzamiento Ubuntu 10.10",
+        "url": "https://lists.ubuntu.com/archives/ubuntu-uy/2010-September/001925.html"
+      },
+      {
+        "label": "Blog personal: Maverick Release Party",
+        "url": "https://pablorubianes.wordpress.com/2010/10/19/maverick-release-party/"
+      },
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Lanzamiento Ubuntu 10.10 (archivado)",
+        "url": "https://web.archive.org/web/20150915175606/http://loco.ubuntu.com/events/ubuntu-uy/425-lanzamiento-ubuntu-1010/"
+      }
+    ]
+  },
+  "conf:world-usability-day-montevideo:2010-11-11": {
+    "talks": [
+      {
+        "title": "Mesa redonda «La enseñanza de la usabilidad en la universidad»"
+      }
+    ],
+    "links": [
+      {
+        "label": "Nota de Universidad ORT",
+        "url": "https://www.ort.edu.uy/en/news/world-usability-day-2010"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT: Mesa redonda «La enseñanza de la usabilidad en la universidad» (04/11/2010)",
+        "url": "https://www.ort.edu.uy/en/news/world-usability-day-2010"
+      }
+    ]
+  },
+  "conf:barcamp-uy:2010-11-13": {
+    "venue": "Coworking Montevideo (casa de Cubox), Bulevar España esq. Libertad",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20101115203050/http://www.barcamp.com.uy/listos-para-primer-barcamp-uruguay"
+      },
+      {
+        "label": "Nota de Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/-uc124226"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo Portal: Hablando se entiende la gente (10/11/2010)",
+        "url": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/-uc124226"
+      },
+      {
+        "label": "barcamp.com.uy: El Primer BarCamp de Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20100926161345/http://www.barcamp.com.uy/primer-barcamp-uruguay"
+      },
+      {
+        "label": "barcamp.com.uy: Inicio de inscripciones para el primer BarCamp Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20101101182806/http://www.barcamp.com.uy/inicio-inscripciones-barcamp-uruguay-2010"
+      },
+      {
+        "label": "barcamp.com.uy: Todo listo para el primer BarCamp de Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20101115203050/http://www.barcamp.com.uy/listos-para-primer-barcamp-uruguay"
+      },
+      {
+        "label": "barcamp.com.uy: Nuestros auspiciadores (archivado)",
+        "url": "https://web.archive.org/web/20101114091219/http://www.barcamp.com.uy/auspiciadores-barcamp-uruguay-2010"
+      },
+      {
+        "label": "barcamp.com.uy: El logotipo ganador del BarCamp Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20101011115617/http://www.barcamp.com.uy/el-logotipo-ganador-del-barcamp-uruguay-es"
+      },
+      {
+        "label": "barcamp.com.uy: foro «Identidad digital, Redes sociales y Privacidad» (archivado)",
+        "url": "https://web.archive.org/web/20101116015019/http://www.barcamp.com.uy/node/12"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2011-04-02": {
+    "venue": "Auditorio del Museo Nacional de Artes Visuales (MNAV), Parque Rodó",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/04/02042011678.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/04/13/global-jam-montevideo-uruguay/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/04/02042011685.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/04/13/global-jam-montevideo-uruguay/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/04/02042011684.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/04/13/global-jam-montevideo-uruguay/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2011/04/13/global-jam-montevideo-uruguay/"
+      },
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20210506100507/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam1104"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: GlobalJam1104 (archivado)",
+        "url": "https://web.archive.org/web/20210506100507/https://wiki.ubuntu.com/UruguayTeam/Eventos/GlobalJam1104"
+      },
+      {
+        "label": "Lista de correo ubuntu-uy: Global Jam en el MNAV",
+        "url": "https://lists.ubuntu.com/archives/ubuntu-uy/2011-March/001969.html"
+      },
+      {
+        "label": "Blog personal: Global Jam Montevideo, Uruguay",
+        "url": "https://pablorubianes.wordpress.com/2011/04/13/global-jam-montevideo-uruguay/"
+      },
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Ubuntu Global Jam Uruguay (archivado)",
+        "url": "https://web.archive.org/web/20150915175752/http://loco.ubuntu.com/events/ubuntu-uy/836-ubuntu-global-jam-uruguay/"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2011-04-09": {
+    "talks": [
+      {
+        "title": "Android en celulares (demostración, sede Paysandú)"
+      },
+      {
+        "title": "Aplicaciones de audio para Linux (demostración, sede Paysandú)"
+      },
+      {
+        "title": "Software estatal en Linux (demostración, sede Paysandú)"
+      },
+      {
+        "title": "Linux en el servidor corporativo (sede Paysandú)"
+      },
+      {
+        "title": "Estado, apropiación tecnológica y software libre (sede Paysandú)"
+      }
+    ],
+    "venue": "Escuela Universitaria Centro de Diseño (EUCD), ex Cárcel de Miguelete, Miguelete 1825 esq. Arenal Grande",
+    "photos": [
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/04/flisol.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/04/24/flisol-montevideo/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/04/09042011694.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/04/24/flisol-montevideo/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/04/install.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/04/24/flisol-montevideo/"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Flisol2011.jpg",
+        "by": "Fedaro",
+        "source": "Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Flisol2011.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://web.archive.org/web/20110424131130im_/http://www.fedaro.info/wp-content/uploads/2011/04/FLISOL_2011_01.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/"
+      },
+      {
+        "src": "https://web.archive.org/web/20110424125335im_/http://www.fedaro.info/wp-content/uploads/2011/04/FLISOL_2011_03.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/"
+      },
+      {
+        "src": "https://web.archive.org/web/20110424111833im_/http://www.fedaro.info/wp-content/uploads/2011/04/FLISOL_2011_04.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/"
+      },
+      {
+        "src": "https://web.archive.org/web/20110424124423im_/http://www.fedaro.info/wp-content/uploads/2011/04/FLISOL_2011_05.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/"
+      },
+      {
+        "src": "https://web.archive.org/web/20110424114220im_/http://www.fedaro.info/wp-content/uploads/2011/04/Flisol2011a.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de Montevideo 2011 (archivado)",
+        "url": "https://web.archive.org/web/20110822123354/http://www.flisoluruguay.info/2011:montevideo"
+      },
+      {
+        "label": "Fotos de Ubuntu Uruguay (blog personal)",
+        "url": "https://pablorubianes.wordpress.com/2011/04/24/flisol-montevideo/"
+      },
+      {
+        "label": "Fotos de la sede Paysandú (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2011 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110822123354/http://www.flisoluruguay.info/2011:montevideo"
+      },
+      {
+        "label": "Organización Montevideo 2011 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110928160540/http://www.flisoluruguay.info/organizacion:2011:montevideo"
+      },
+      {
+        "label": "Maldonado 2011 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110926071031/http://flisoluruguay.info/_export/xhtml/2011:maldonado"
+      },
+      {
+        "label": "FLISoL 2011 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2011/Uruguay"
+      },
+      {
+        "label": "Flisol Montevideo (blog personal)",
+        "url": "https://pablorubianes.wordpress.com/2011/04/24/flisol-montevideo/"
+      },
+      {
+        "label": "FLISOL 2011 en Paysandú (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20110424122029/http://www.fedaro.info/2011/04/12/flisol-2011-en-paysandu/"
+      },
+      {
+        "label": "FLISOL (EcuRed)",
+        "url": "https://www.ecured.cu/FLISOL"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2011-05-07": {
+    "talks": [
+      {
+        "title": "Unity y 11.04"
+      },
+      {
+        "title": "Internet y redes sociales"
+      },
+      {
+        "title": "Comunidad"
+      },
+      {
+        "title": "Tuneando Ubuntu"
+      }
+    ],
+    "attendance": "más de 100 personas",
+    "rsvps": 56,
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20120306192206im_/http://www.ubuntu.org.uy/slide/img/3.jpg",
+        "by": "Ubuntu Uruguay",
+        "source": "Sitio de Ubuntu Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130318163556/http://www.ubuntu.org.uy:80/blog.php?id=38271794"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/06/p1000867.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/06/228133_2033905895681_1485203402_32301726_3308806_n.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/06/p1000854.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/06/p1000849.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2011/06/p1000868.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      },
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20190922152445/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaNatty"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: FiestaNatty (archivado)",
+        "url": "https://web.archive.org/web/20190922152445/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaNatty"
+      },
+      {
+        "label": "Lista de correo ubuntu-uy: Fiesta Lanzamiento 11.04 en Extensión Cultura",
+        "url": "https://lists.ubuntu.com/archives/ubuntu-uy/2011-April/001997.html"
+      },
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Fiesta Lanzamiento Ubuntu 11.04 (archivado)",
+        "url": "https://web.archive.org/web/20150915175619/http://loco.ubuntu.com/events/ubuntu-uy/919-fiesta-lanzamiento-ubuntu-1104/"
+      },
+      {
+        "label": "Blog personal: Release party Uruguay",
+        "url": "https://pablorubianes.wordpress.com/2011/06/02/release-party-uruguay-some-old-post/"
+      },
+      {
+        "label": "ubuntu.org.uy: Lanzamiento 11.04, Extensión Cultura (archivado)",
+        "url": "https://web.archive.org/web/20130318163556/http://www.ubuntu.org.uy:80/blog.php?id=38271794"
+      }
+    ]
+  },
+  "conf:software-freedom-day-uruguay:2011-09-17": {
+    "venue": "Colegio Nuestra Señora del Rosario, Florida 1278",
+    "city": "Paysandú",
+    "talks": [
+      {
+        "title": "Equivalencias Linux / Windows"
+      },
+      {
+        "title": "Magallanes Ceibal + Inkscape + Sozi"
+      },
+      {
+        "title": "GTK y lenguaje C"
+      },
+      {
+        "title": "Glade + GTK + FLTK"
+      },
+      {
+        "title": "Web: Joomla, DokuWiki, WordPress"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de LinuxPay en el wiki del SFD (archivada)",
+        "url": "https://web.archive.org/web/20110928042407/http://wiki.softwarefreedomday.org:80/2011/Uruguay/Paysandu/Linuxpay"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki del Software Freedom Day: 2011/Uruguay/Paysandu/Linuxpay (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110928042407/http://wiki.softwarefreedomday.org:80/2011/Uruguay/Paysandu/Linuxpay"
+      },
+      {
+        "label": "Wiki del Software Freedom Day: 2011/Uruguay (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110926153141/http://wiki.softwarefreedomday.org:80/2011/Uruguay"
+      },
+      {
+        "label": "LinuxPay: Software Freedom Day 2011 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110923080038/http://www.linuxpay.org/"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2011-10-29": {
+    "talks": [
+      {
+        "title": "¡Ubuntizate!"
+      },
+      {
+        "title": "¿Qué hay de nuevo en Ubuntu 11.10?"
+      },
+      {
+        "title": "Unite a Ubuntu-uy"
+      },
+      {
+        "title": "Enciclopedia libre Wikipedia"
+      },
+      {
+        "title": "Robótica libre en XO"
+      },
+      {
+        "title": "Ubuntu reconectado"
+      }
+    ],
+    "rsvps": 16,
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20131217231624im_/http://ubuntu.org.uy/news/11.jpg",
+        "by": "Ubuntu Uruguay",
+        "source": "Sitio de Ubuntu Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130528180009/http://www.ubuntu.org.uy:80/blog.php?id=52846715"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20150915230801/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaOneiric"
+      },
+      {
+        "label": "Crónica en ubuntu.org.uy (archivada)",
+        "url": "https://web.archive.org/web/20130528180009/http://www.ubuntu.org.uy:80/blog.php?id=52846715"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: FiestaOneiric (archivado)",
+        "url": "https://web.archive.org/web/20150915230801/https://wiki.ubuntu.com/UruguayTeam/Eventos/FiestaOneiric"
+      },
+      {
+        "label": "ubuntu.org.uy: Lanzamiento 11.10, AEBU Maldonado (archivado)",
+        "url": "https://web.archive.org/web/20130528180009/http://www.ubuntu.org.uy:80/blog.php?id=52846715"
+      },
+      {
+        "label": "ubuntu.org.uy: portada con «Jornada lanzamiento Ubuntu 11.10 un éxito» y el cambio de fecha (archivado)",
+        "url": "https://web.archive.org/web/20111110203539/http://www.ubuntu.org.uy:80/main/?"
+      },
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Fiesta lanzamiento de Ubuntu 11.10 (archivado)",
+        "url": "https://web.archive.org/web/20150915175701/http://loco.ubuntu.com/events/ubuntu-uy/1346-fiesta-lanzamiento-de-ubuntu-1110/"
+      }
+    ]
+  },
+  "conf:dal-uruguay:2011-12-03": {
+    "venue": "Coworking Montevideo, Bulevar España 2529 esq. Libertad",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/7012/6452240653_d302e6725b_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452240653/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7142/6452225617_1da10f2a4f_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452225617/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7021/6452226431_ed125a39f5_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452226431/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7164/6452258699_c865d954ea_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452258699/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7151/6452268141_dab775e363_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452268141/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7033/6452274551_97914433a0_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452274551/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7146/6452249255_3c078dbe33_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/6452249255/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://picandocodigo.net/wp-content/gallery/desarrollando-america-latina-2011/dal-2011-02.jpg",
+        "by": "Picando Código",
+        "source": "Sitio de Picando Código",
+        "page": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      },
+      {
+        "src": "https://picandocodigo.net/wp-content/gallery/desarrollando-america-latina-2011/dal-2011-05.jpg",
+        "by": "Picando Código",
+        "source": "Sitio de Picando Código",
+        "page": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      },
+      {
+        "src": "https://picandocodigo.net/wp-content/gallery/desarrollando-america-latina-2011/dal-2011-04.jpeg",
+        "by": "Picando Código",
+        "source": "Sitio de Picando Código",
+        "page": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      },
+      {
+        "src": "https://picandocodigo.net/wp-content/gallery/desarrollando-america-latina-2011/coworking-00.jpg",
+        "by": "Picando Código",
+        "source": "Sitio de Picando Código",
+        "page": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      },
+      {
+        "src": "https://picandocodigo.net/wp-content/gallery/desarrollando-america-latina-2011/coworking-02.jpg",
+        "by": "Picando Código",
+        "source": "Sitio de Picando Código",
+        "page": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr (DAL2011 - Uruguay)",
+        "url": "https://www.flickr.com/photos/desarrollalatam/albums/72157628272956449"
+      },
+      {
+        "label": "Crónica en Picando Código",
+        "url": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      },
+      {
+        "label": "Resultados en Global Voices",
+        "url": "https://globalvoices.org/2011/12/27/developing-latin-america-open-data-projects/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Global Voices: Latin American Hackathon Seeks to Create Web Apps to Solve Social Problems (2/12/2011)",
+        "url": "https://globalvoices.org/2011/12/02/latin-american-hackathon-seeks-to-create-web-apps-to-solve-social-problems/"
+      },
+      {
+        "label": "Global Voices: ‘Developing Latin America': Open Data Projects (27/12/2011)",
+        "url": "https://globalvoices.org/2011/12/27/developing-latin-america-open-data-projects/"
+      },
+      {
+        "label": "Picando Código: Meetup del concurso Desarrollando América Latina en Montevideo",
+        "url": "https://picandocodigo.net/2011/meetup-del-concurso-desarrollando-america-latina-en-montevideo/"
+      },
+      {
+        "label": "Picando Código: Mañana Desarrollando América Latina, el principio de una nueva etapa",
+        "url": "https://picandocodigo.net/2011/manana-desarrollando-america-latina-principo-etapa/"
+      },
+      {
+        "label": "Picando Código: Qué nos dejó Desarrollando América Latina 2011",
+        "url": "https://picandocodigo.net/2011/que-nos-dejo-desarrollando-america-latina-2011/"
+      },
+      {
+        "label": "DATA Uruguay: Sobre DATA",
+        "url": "https://data.org.uy/sobre-data/"
+      },
+      {
+        "label": "Álbum «DAL2011 - Uruguay» en Flickr",
+        "url": "https://www.flickr.com/photos/desarrollalatam/albums/72157628272956449"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2012-01-14": {
+    "venue": "Jardín del Museo Nacional de Artes Visuales (MNAV), Parque Rodó",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2012/02/100_6682.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2012/02/100_6684.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2012/02/100_6683.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2012/02/100_6687.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2012/02/100_6689.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2012/02/100_6688.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20131010000247/https://wiki.ubuntu.com/UruguayTeam/Eventos/UserDay_14-01-2012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: Día del usuario Ubuntu, 14 de enero de 2012 (archivado)",
+        "url": "https://web.archive.org/web/20131010000247/https://wiki.ubuntu.com/UruguayTeam/Eventos/UserDay_14-01-2012"
+      },
+      {
+        "label": "Blog personal: Montevideo, Ubuntu Welcome Day!!!",
+        "url": "https://pablorubianes.wordpress.com/2012/02/20/montevideo-ubuntu-welcome-day/"
+      },
+      {
+        "label": "Blog personal: User Days Change Proposal",
+        "url": "https://pablorubianes.wordpress.com/2011/12/30/user-days-change-proposal/"
+      },
+      {
+        "label": "Afiche del evento en ubuntu.org.uy (archivado)",
+        "url": "https://web.archive.org/web/20120306192018im_/http://www.ubuntu.org.uy/slide/img/16.jpg"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2012-04-28": {
+    "talks": [
+      {
+        "title": "Inventarios de programas"
+      },
+      {
+        "title": "Uso de software libre en ASSE"
+      },
+      {
+        "title": "Vigilancia, censura y red Tor"
+      },
+      {
+        "title": "Presentación de Ubuntu 12.04 Precise Pangolin"
+      },
+      {
+        "title": "Arduino"
+      },
+      {
+        "title": "Trisquel GNU/Linux"
+      },
+      {
+        "title": "Propiedad intelectual y las licencias libres"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://flisol.info/FLISOL2012/Uruguay?action=AttachFile&do=get&target=Banner_Flisol_2012_Uruguay_v4.png",
+        "by": "FLISoL Uruguay",
+        "source": "flisol.info",
+        "page": "https://flisol.info/FLISOL2012/Uruguay",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Montevideo 2012 en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2012"
+      },
+      {
+        "label": "Sitio de Montevideo 2012 (archivado)",
+        "url": "https://web.archive.org/web/20120502/http://flisoluruguay.info:80/montevideo-2012/"
+      },
+      {
+        "label": "Página de Uruguay en flisol.info",
+        "url": "https://flisol.info/FLISOL2012/Uruguay"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2012 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2012"
+      },
+      {
+        "label": "Montevideo 2012 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20120502/http://flisoluruguay.info:80/montevideo-2012/"
+      },
+      {
+        "label": "Charlas Montevideo 2012 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20120502011605/http://flisoluruguay.info:80/charlas-montevideo-2012/"
+      },
+      {
+        "label": "Paysandú 2012 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20120502074642/http://flisoluruguay.info/paysandu-2012/"
+      },
+      {
+        "label": "Rivera 2012 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20120502073053/http://flisoluruguay.info/rivera-2012/"
+      },
+      {
+        "label": "Salto 2012 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20120502020640/http://flisoluruguay.info/salto-2012/"
+      },
+      {
+        "label": "FLISOL 2012 (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20120502024138/http://www.fedaro.info:80/2012/04/25/flisol-2012/"
+      }
+    ]
+  },
+  "conf:squeakfest-uruguay:2012-05-17": {
+    "venue": "Universidad Católica del Uruguay y Escuela de UTU Buceo",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://www.linux.org.uy/wp-content/uploads/2012/05/afiche2012-724x1024.jpg",
+        "by": "UYLUG",
+        "source": "Sitio de UYLUG",
+        "page": "https://www.linux.org.uy/?p=8",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Anuncio en el sitio de UYLUG",
+        "url": "https://www.linux.org.uy/?p=8"
+      },
+      {
+        "label": "Anuncio de Squeakland en la lista Squeak-ev",
+        "url": "https://lists.squeakfoundation.org/pipermail/squeak-ev/2012-March/003362.html"
+      },
+      {
+        "label": "Talleres del proyecto Butiá en el Squeakfest 2012",
+        "url": "https://www.fing.edu.uy/inco/proyectos/butia/mediawiki/index.php?title=Squeak_Fest_2012,_Montevideo,_15/5/2012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UYLUG: SqueakFest 2012 (anuncio y afiche)",
+        "url": "https://www.linux.org.uy/?p=8"
+      },
+      {
+        "label": "Squeak-ev: Squeakfest 2012 in Uruguay und Argentinien",
+        "url": "https://lists.squeakfoundation.org/pipermail/squeak-ev/2012-March/003362.html"
+      },
+      {
+        "label": "Proyecto Butiá: Squeak Fest 2012, Montevideo",
+        "url": "https://www.fing.edu.uy/inco/proyectos/butia/mediawiki/index.php?title=Squeak_Fest_2012,_Montevideo,_15/5/2012"
+      },
+      {
+        "label": "The Weekly Squeak: Squeakfest coming up",
+        "url": "https://news.squeak.org/2012/05/07/squeakfest-coming-up/"
+      }
+    ]
+  },
+  "conf:dal-uruguay:2012-12-01": {
+    "venue": "Ingenio, edificio Los Naranjos (LATU)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/8206/8235647530_162b9e7756_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235647530/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8479/8234557805_597412ec51_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8234557805/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8064/8235649272_8e512db3ef_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235649272/",
+        "license": "CC BY-NC-SA 2.0",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/8199/8235650264_de586b189b_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235650264/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8488/8235651614_ac5b51fd63_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235651614/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8339/8235655606_bcd7028319_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235655606/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8486/8235660478_c703822d80_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235660478/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8208/8234597111_559b063d81_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8234597111/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8478/8235662568_20d402b041_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8235662568/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8482/8234599851_8b6a22c2f4_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8234599851/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8061/8234604537_87e9456a69_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8234604537/",
+        "license": "CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8197/8234605943_1cce60381e_b.jpg",
+        "by": "Desarrollando América Latina",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/desarrollalatam/8234605943/",
+        "license": "CC BY-NC-SA 2.0"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr (DAL2012 - Uruguay)",
+        "url": "https://www.flickr.com/photos/desarrollalatam/albums/72157632142844171"
+      },
+      {
+        "label": "Video: el equipo NaN presenta Ombudsman (DATA Uruguay)",
+        "url": "https://www.youtube.com/watch?v=pFSjkzX0Aq4"
+      },
+      {
+        "label": "«27 horas después…», crónica de DATA",
+        "url": "https://data.org.uy/27-horas-despues/"
+      },
+      {
+        "label": "Crónica en Picando Código",
+        "url": "https://picandocodigo.net/2013/desarrollando-america-latina-2012/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Picando Código: Desarrollando América Latina 2012 – ¡Abiertas las inscripciones!",
+        "url": "https://picandocodigo.net/2012/desarrollando-america-latina-2012-abiertas-las-inscripciones/"
+      },
+      {
+        "label": "Picando Código: Desarrollando América Latina 2012",
+        "url": "https://picandocodigo.net/2013/desarrollando-america-latina-2012/"
+      },
+      {
+        "label": "DATA: Resumen de la segunda reunión de coordinación #DAL2012 y tercera reunión",
+        "url": "https://data.org.uy/resumen-de-la-segunda-reunion-de-coordinacion-dal2012-y-tercera-reunion/"
+      },
+      {
+        "label": "DATA: Introducción a OpenStreetMap, TileMill y MapBox.js para registrados en DAL 2012",
+        "url": "https://data.org.uy/introduccion-a-openstreetmap-tilemill-y-mapbox-js-para-registrados-en-dal-2012/"
+      },
+      {
+        "label": "DATA: 27 horas después…",
+        "url": "https://data.org.uy/27-horas-despues/"
+      },
+      {
+        "label": "DATA: Tenemos un plan (balance de 2012)",
+        "url": "https://data.org.uy/tenemos-un-plan/"
+      },
+      {
+        "label": "Global Voices: Day 1 of Developing Latin America 2012",
+        "url": "https://globalvoices.org/2012/12/02/day-1-of-developing-latin-america-2012/"
+      },
+      {
+        "label": "Global Voices: Regional Winners of Developing Latin America 2012",
+        "url": "https://globalvoices.org/2013/01/28/regional-winners-of-developing-latin-america-2012/"
+      },
+      {
+        "label": "Álbum «DAL2012 - Uruguay» en Flickr",
+        "url": "https://www.flickr.com/photos/desarrollalatam/albums/72157632142844171"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2013-04-27": {
+    "talks": [
+      {
+        "title": "El Uruguay después de la ley del software libre"
+      },
+      {
+        "title": "Tecnologías libres, del borrador a la implementación"
+      },
+      {
+        "title": "Presentación del proyecto Creative Commons Uruguay"
+      },
+      {
+        "title": "Proyecto LibreQDA"
+      },
+      {
+        "title": "¿Por qué un portal de software público?"
+      },
+      {
+        "title": "Taller: instalando distintas distros"
+      },
+      {
+        "title": "Taller: sacando el jugo a la Raspberry Pi"
+      },
+      {
+        "title": "Taller: haciendo drones con MultiWii"
+      },
+      {
+        "title": "Taller: potenciá tu router con OpenWrt"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20161117232111im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1443.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117165621im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1440.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117124654im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN14581.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117165615im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1477.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117232057im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1482.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117172546im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1487.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117233148im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1496.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117172547im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1519.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117233109im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1534.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117183758im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1530.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117233200im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1532.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      },
+      {
+        "src": "https://web.archive.org/web/20161117165630im_/http://flisoluruguay.info/wp-content/uploads/2013/03/FLISOL_2013DSCN1543.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Sitio de FLISoL Uruguay (archivado)",
+        "page": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/",
+        "license": "CC BY-SA 3.0 (licencia del sitio)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de Montevideo 2013 (archivado)",
+        "url": "https://web.archive.org/web/20130503/http://flisoluruguay.info:80/montevideo-2013/"
+      },
+      {
+        "label": "Sitio de Rivera 2013 con fotos (archivado)",
+        "url": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2013 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20130503/http://flisoluruguay.info:80/montevideo-2013/"
+      },
+      {
+        "label": "«A no olvidarse es el sábado» (flisoluruguay.info, Wayback Machine)",
+        "url": "https://web.archive.org/web/20130901150015/http://flisoluruguay.info/2013/04/"
+      },
+      {
+        "label": "Rivera 2013 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20130901113037/http://flisoluruguay.info/rivera-2013/"
+      },
+      {
+        "label": "FLISOL 2013 (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20130526042110/http://www.fedaro.info/2013/04/26/flisol-2013/"
+      }
+    ]
+  },
+  "conf:squeakfest-uruguay:2013-06-07": {
+    "venue": "Escuela N.º 146 «Juan Antonio Lavalleja» y local del Municipio de Atlántida",
+    "city": "Atlántida (Canelones)",
+    "photos": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-ri4xQyl5tFEDtYtIqncZHybiwc3jbS-Hqjw1CKnjJ5VtNSA4iPe6dhaqAl4Rwc30UHeWIVmtkenwAgWIL67kh_iQDJ9yrTs4eOTcWqIstec9pfmiL5J6dbxw0jn0E8nE1Oii6-ojVoLl/s1600/DSCF1768.JPG",
+        "by": "Grupo de 6.º año, Escuela N.º 146 de Atlántida",
+        "source": "Blog del 6.º año de la Escuela 146",
+        "page": "http://escuela146sexto.blogspot.com/2013/09/squakfest-2013-uruguay-brasil.html"
+      },
+      {
+        "src": "https://news.squeak.org/wp-content/uploads/2013/05/squeakfest2013.jpg",
+        "by": "Squeakland",
+        "source": "The Weekly Squeak",
+        "page": "https://news.squeak.org/2013/05/23/squeakfest-2013-in-uruguay/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20130604082439/http://squeakfest2013.weebly.com/"
+      },
+      {
+        "label": "Programa (archivado)",
+        "url": "https://web.archive.org/web/20190920180423/https://squeakfest2013.weebly.com/programa.html"
+      },
+      {
+        "label": "Anuncio en The Weekly Squeak",
+        "url": "https://news.squeak.org/2013/05/23/squeakfest-2013-in-uruguay/"
+      },
+      {
+        "label": "Crónica de los alumnos de la Escuela 146",
+        "url": "http://escuela146sexto.blogspot.com/2013/09/squakfest-2013-uruguay-brasil.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Squeakfest 2013: inicio (Wayback Machine)",
+        "url": "https://web.archive.org/web/20130604082439/http://squeakfest2013.weebly.com/"
+      },
+      {
+        "label": "Squeakfest 2013: programa (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190920180423/https://squeakfest2013.weebly.com/programa.html"
+      },
+      {
+        "label": "Squeakfest 2013: organización (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190920180405/https://squeakfest2013.weebly.com/organizacioacuten.html"
+      },
+      {
+        "label": "UYLUG: Squeakfest – 7, 8 y 9 de junio en Atlántida",
+        "url": "https://www.linux.org.uy/?p=174"
+      },
+      {
+        "label": "The Weekly Squeak: Squeakfest 2013 in Uruguay",
+        "url": "https://news.squeak.org/2013/05/23/squeakfest-2013-in-uruguay/"
+      },
+      {
+        "label": "Blog del 6.º año de la Escuela 146: Squeakfest 2013 Uruguay – Brasil",
+        "url": "http://escuela146sexto.blogspot.com/2013/09/squakfest-2013-uruguay-brasil.html"
+      }
+    ],
+    "talks": [
+      {
+        "title": "Experiencias en el concurso Google Code-in"
+      },
+      {
+        "title": "Realidad virtual y realidad aumentada en la educación"
+      },
+      {
+        "title": "Etoys básico"
+      },
+      {
+        "title": "Primeros pasos con Etoys"
+      },
+      {
+        "title": "Etoys avanzado"
+      },
+      {
+        "title": "Robótica con Scratch"
+      },
+      {
+        "title": "Programando para aprender"
+      },
+      {
+        "title": "Trabajando Ciencias Sociales con Etoys"
+      },
+      {
+        "title": "Experiencia de intercambio a través de Scratch con los alumnos de la Escuela N.º 146 de Atlántida"
+      },
+      {
+        "title": "Diccionario de programación"
+      },
+      {
+        "title": "Realidad virtual"
+      },
+      {
+        "title": "Cómo motivar a los alumnos a aprender programación"
+      },
+      {
+        "title": "Kedama, moviendo partículas en Etoys"
+      },
+      {
+        "title": "Scratch 2.0… enseñando a jugar"
+      },
+      {
+        "title": "Aprendiendo inglés con realidad aumentada en Etoys"
+      },
+      {
+        "title": "Robótica con reciclaje"
+      },
+      {
+        "title": "Robótica educativa: imaginar, diseñar, construir, programar"
+      },
+      {
+        "title": "Enseñando matemáticas con Etoys"
+      },
+      {
+        "title": "Internet, HTML y seguridad en internet para niños"
+      },
+      {
+        "title": "Python para los que recién empiezan"
+      }
+    ]
+  },
+  "conf:ubuconla:2013-06-07": {
+    "talks": [
+      {
+        "title": "Instalación multiboot en salas de farq"
+      },
+      {
+        "title": "Edición de video: herramientas multimedia"
+      },
+      {
+        "title": "Gráficos 2D y 3D con software gratuito: ¡es posible!"
+      },
+      {
+        "title": "Proyecto Antel Integra y software libre en Antel"
+      },
+      {
+        "title": "Yo diseño libre"
+      },
+      {
+        "title": "Internet: luces y sombras (...y nubarrones)"
+      },
+      {
+        "title": "Migré a Ubuntu, duermo tranquilo"
+      },
+      {
+        "title": "El origen del Planeta de los Simios"
+      },
+      {
+        "title": "Migración progresiva en la empresa: lineamientos y caso de éxito"
+      },
+      {
+        "title": "Software libre en el gobierno municipal de Neuquén"
+      },
+      {
+        "title": "Software libre: ¿qué es, cómo migrar?"
+      },
+      {
+        "title": "Tecnologías libres, del borrador a la implementación"
+      },
+      {
+        "title": "Introducción a Ubuntu Touch"
+      },
+      {
+        "title": "Desarrollando aplicaciones para Ubuntu Phone"
+      },
+      {
+        "title": "Mozilla Webmaker, Thimble y Popcorn"
+      },
+      {
+        "title": "¿Cómo se hace Ubuntu?"
+      },
+      {
+        "title": "Portando Ubuntu Touch"
+      },
+      {
+        "title": "Virtualización con VirtualBox: ¡adiós a la necesidad de dual boot!"
+      },
+      {
+        "title": "Ubuntu en la Intendencia de Montevideo: una migración a gran escala"
+      },
+      {
+        "title": "¡Pregúntenme sobre Canonical!"
+      }
+    ],
+    "attendance": "casi 300 personas",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0542.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0352_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0395_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0357_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0376_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0374_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0391_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0507_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0496_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0429_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0435_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0339_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/dsc_0510_red.jpeg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/",
+        "banner": true
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/20130607_110924.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "src": "https://pablorubianes.wordpress.com/wp-content/uploads/2013/06/20130607_103115.jpg?w=1024",
+        "by": "Pablo Rubianes",
+        "source": "Blog de Pablo Rubianes",
+        "page": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20190920055705im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/UbuConLa2013?action=AttachFile&do=get&target=Casa%C3%B1as.jpeg",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190920055705/https://wiki.ubuntu.com/UruguayTeam/Eventos/UbuConLa2013"
+      },
+      {
+        "src": "https://web.archive.org/web/20190920055705im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/UbuConLa2013?action=AttachFile&do=get&target=Albisetti.jpeg",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190920055705/https://wiki.ubuntu.com/UruguayTeam/Eventos/UbuConLa2013"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial ubuconla.org (archivado)",
+        "url": "https://web.archive.org/web/20130611001530/http://www.ubuconla.org:80/conferencias.php"
+      },
+      {
+        "label": "Crónica y fotos en un blog personal (inglés)",
+        "url": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20190920055705/https://wiki.ubuntu.com/UruguayTeam/Eventos/UbuConLa2013"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ubuconla.org: conferencias y disertantes (archivado)",
+        "url": "https://web.archive.org/web/20130611001530/http://www.ubuconla.org:80/conferencias.php"
+      },
+      {
+        "label": "ubuconla.org: cronograma (archivado)",
+        "url": "https://web.archive.org/web/20130609042558/http://www.ubuconla.org:80/cronograma.php"
+      },
+      {
+        "label": "ubuconla.org: galería (archivado)",
+        "url": "https://web.archive.org/web/20131104053451/http://www.ubuconla.org:80/galeria.php"
+      },
+      {
+        "label": "Wiki de Ubuntu Uruguay: UbuConLa2013 (archivado)",
+        "url": "https://web.archive.org/web/20190920055705/https://wiki.ubuntu.com/UruguayTeam/Eventos/UbuConLa2013"
+      },
+      {
+        "label": "Lista de correo ubuntu-uy: UbuConLA 2013 en Montevideo",
+        "url": "https://lists.ubuntu.com/archives/ubuntu-uy/2013-May/001241.html"
+      },
+      {
+        "label": "Blog personal: UbuConLA This Week, latest News!!!",
+        "url": "https://pablorubianes.wordpress.com/2013/06/03/ubuconla-this-week-latest-news/"
+      },
+      {
+        "label": "Blog personal: UbuConLA 2013",
+        "url": "https://pablorubianes.wordpress.com/2013/06/12/ubuconla-2013-2/"
+      },
+      {
+        "label": "Ubuntu Weekly Newsletter 321 (archivado)",
+        "url": "https://web.archive.org/web/20150512093957/https://wiki.ubuntu.com/UbuntuWeeklyNewsletter/Issue321"
+      },
+      {
+        "label": "ubuntu.org.uy: portada con la UbuConLA 2012 en Buenos Aires (archivado)",
+        "url": "https://web.archive.org/web/20120117052454/http://www.ubuntu.org.uy:80/index.php?"
+      }
+    ]
+  },
+  "conf:software-freedom-day-uruguay:2013-09-14": {
+    "venue": "Cine Teatro Guichón, 18 de Julio entre Olazábal y Herrera",
+    "city": "Guichón (Paysandú)",
+    "talks": [
+      {
+        "title": "Breve introducción a la filosofía del software libre: por qué una Ley de Software Libre para el Estado uruguayo"
+      },
+      {
+        "title": "Hardware libre (Arduino)"
+      },
+      {
+        "title": "Android: desarrollo desde cero"
+      },
+      {
+        "title": "Raspberry Pi: controlar dispositivos de 220 V"
+      },
+      {
+        "title": "Raspberry Pi como centro multimedia"
+      },
+      {
+        "title": "Raspberry Pi como servidor de impresión"
+      },
+      {
+        "title": "EasyCap: capturadora de video en Ubuntu"
+      },
+      {
+        "title": "Arch + Ratpoison en la Magallanes; diseño gráfico con GIMP, Inkscape y Blender"
+      }
+    ],
+    "links": [
+      {
+        "label": "Programa en el wiki del SFD (archivado)",
+        "url": "https://web.archive.org/web/20130915095708/http://wiki.softwarefreedomday.org:80/2013/Uruguay/Paysandu/Guichon"
+      },
+      {
+        "label": "Crónica de LinuxPay «Software Freedom Day Guichón – Post jornada» (archivada)",
+        "url": "https://web.archive.org/web/20140112053759/http://linuxpay.org/?p=283"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki del Software Freedom Day: 2013/Uruguay/Paysandu/Guichon (Wayback Machine)",
+        "url": "https://web.archive.org/web/20130915095708/http://wiki.softwarefreedomday.org:80/2013/Uruguay/Paysandu/Guichon"
+      },
+      {
+        "label": "LinuxPay: Software Freedom Day 2013 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20140112141331/http://linuxpay.org/?p=270"
+      },
+      {
+        "label": "LinuxPay: Software Freedom Day Guichón – Post jornada (Wayback Machine)",
+        "url": "https://web.archive.org/web/20140112053759/http://linuxpay.org/?p=283"
+      },
+      {
+        "label": "Wiki del Software Freedom Day: 2013/Uruguay (Wayback Machine)",
+        "url": "https://web.archive.org/web/20150709155209/http://wiki.softwarefreedomday.org/2013/Uruguay"
+      }
+    ]
+  },
+  "conf:ubuntu-uy-events:2013-11-09": {
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20190916223152im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna?action=AttachFile&do=get&target=PB091773.JPG",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna"
+      },
+      {
+        "src": "https://web.archive.org/web/20190916223152im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna?action=AttachFile&do=get&target=PB091772.JPG",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna"
+      },
+      {
+        "src": "https://web.archive.org/web/20190916223152im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna?action=AttachFile&do=get&target=PB091774.JPG",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna"
+      },
+      {
+        "src": "https://web.archive.org/web/20190916223152im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna?action=AttachFile&do=get&target=PB091775.JPG",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna"
+      },
+      {
+        "src": "https://web.archive.org/web/20190916223152im_/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna?action=AttachFile&do=get&target=lanz1310.jpg",
+        "by": "Ubuntu Uruguay",
+        "source": "Wiki de Ubuntu Uruguay (archivada)",
+        "page": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en la wiki de Ubuntu (archivada)",
+        "url": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de Ubuntu Uruguay: Lanzamiento 13.10 (archivado)",
+        "url": "https://web.archive.org/web/20190916223152/https://wiki.ubuntu.com/UruguayTeam/Eventos/Lanzamiento%2013.10%20-%20Fac.%20Psicolog%C3%ADa%2C%20Aula%20Magna"
+      },
+      {
+        "label": "Portal de LoCo Teams de Ubuntu: Fiesta Lanzamiento Ubuntu 13.10 (archivado)",
+        "url": "https://web.archive.org/web/20150915091404/http://loco.ubuntu.com/events/ubuntu-uy/2625-fiesta-lanzamiento-ubuntu-1310/"
+      },
+      {
+        "label": "ubuntu.org.uy: eventos 2013 (archivado)",
+        "url": "https://web.archive.org/web/20140716005933/http://ubuntu.org.uy/blog.php?id=5681338"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2014-04-26": {
+    "talks": [
+      {
+        "title": "Impacto de la ley de software libre"
+      },
+      {
+        "title": "Asterisk: el motor de infinitas aplicaciones"
+      },
+      {
+        "title": "Muchos amos, un esclavo: multisource replication en MariaDB"
+      },
+      {
+        "title": "Redes neuronales"
+      },
+      {
+        "title": "Derechos de autor y acceso a la cultura",
+        "slides": "https://www.slideshare.net/slideshow/embed_code/key/tJjspETGlU5t0O"
+      },
+      {
+        "title": "Ubuntu 14.04: novedades y cambios"
+      },
+      {
+        "title": "Taller Ubuntu: consultas de instalación y configuración"
+      },
+      {
+        "title": "Una imprenta libre"
+      },
+      {
+        "title": "Yo diseño libre: el pasaje al software libre en la EUCD"
+      },
+      {
+        "title": "Edición de video 100 % libre con OpenShot"
+      },
+      {
+        "title": "Diseño de interiores 100 % libre con Sweet Home 3D"
+      },
+      {
+        "title": "El uso de la criptografía en la vida cotidiana (cripto-taller)"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20151024043030im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014_pano-1058.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024072602im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-0940.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024093001im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-0945.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024044402im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-0950.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/FLISOL_2014_Creative_Commons.jpg",
+        "by": "Fedaro",
+        "source": "Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:FLISOL_2014_Creative_Commons.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024092949im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-0969.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024041513im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-0981.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024095530im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-0999.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024043659im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-1027.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20151024095526im_/http://www.fedaro.info/wp-content/uploads/2014/04/FLISOL_2014-1040.jpg",
+        "by": "Fernando da Rosa",
+        "source": "Blog de Fernando da Rosa (archivado)",
+        "page": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Montevideo 2014 en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2014"
+      },
+      {
+        "label": "Sitio de Montevideo 2014 (archivado)",
+        "url": "https://web.archive.org/web/20140516221346/http://flisoluruguay.info:80/montevideo-2014/"
+      },
+      {
+        "label": "Fotos (blog archivado)",
+        "url": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2014 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20141019/http://flisoluruguay.info/montevideo-2014/"
+      },
+      {
+        "label": "Montevideo 2014 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2014"
+      },
+      {
+        "label": "FLISoL 2014 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2014/Uruguay"
+      },
+      {
+        "label": "FLISOL 2014 (blog personal, archivado)",
+        "url": "https://web.archive.org/web/20140507083949/http://www.fedaro.info:80/2014/04/25/flisol-2014/"
+      },
+      {
+        "label": "FLISOL 2014 Creative Commons (Wikimedia Commons)",
+        "url": "https://commons.wikimedia.org/wiki/File:FLISOL_2014_Creative_Commons.jpg"
+      },
+      {
+        "label": "Nos vemos en el #flisol2014 (Creative Commons Uruguay)",
+        "url": "https://www.creativecommons.uy/2014/04/24/nos-vemos-en-el-flisol2014/"
+      }
+    ]
+  },
+  "conf:software-freedom-day-uruguay:2014-09-19": {
+    "venue": "CeRP Centro, Independencia esq. 24 de Abril",
+    "city": "Florida",
+    "talks": [
+      {
+        "title": "Filosofía del software libre"
+      },
+      {
+        "title": "Ley de formatos abiertos"
+      },
+      {
+        "title": "Recursos educativos abiertos"
+      },
+      {
+        "title": "PMB: software para bibliotecas"
+      },
+      {
+        "title": "GeoGebra: software para matemáticas"
+      },
+      {
+        "title": "Juegos libres: demostraciones con distintas distribuciones"
+      },
+      {
+        "title": "Android: aplicaciones"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjULiyCDv9YyHHPTxUhtXRVjKeJ4Q_fz95UyOCUlgDY-xsI1LrZ77BY1WXen5gKCeRwKarAJ5yPf1_kuCzyT1GJlo7o4W0HrUtj8wMcJ3tP-xQwfI6HzMgS_unWEbS8fcwP1_3ya4IdHwE/s1600/Software+Freedom+Day+2014.jpg",
+        "by": "Comunidad Florida Libre",
+        "source": "Blog Música en Blanco y Negro",
+        "page": "https://musicabn.blogspot.com/2014/09/freedom-software-day-2014.html",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de la Comunidad Florida Libre en el wiki del SFD (archivada)",
+        "url": "https://web.archive.org/web/20190917122417/http://wiki.softwarefreedomday.org/2014/Uruguay/Florida/CFL"
+      },
+      {
+        "label": "Spot del evento en YouTube",
+        "url": "https://www.youtube.com/watch?v=2urhjD_owl4"
+      },
+      {
+        "label": "Afiche en el blog Música en Blanco y Negro",
+        "url": "https://musicabn.blogspot.com/2014/09/freedom-software-day-2014.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki del Software Freedom Day: 2014/Uruguay/Florida/CFL (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190917122417/http://wiki.softwarefreedomday.org/2014/Uruguay/Florida/CFL"
+      },
+      {
+        "label": "Música en Blanco y Negro: Freedom Software Day 2014",
+        "url": "https://musicabn.blogspot.com/2014/09/freedom-software-day-2014.html"
+      }
+    ]
+  },
+  "conf:software-freedom-day-uruguay:2014-09-20": {
+    "venue": "Aula Magna, UdelaR Regional Norte, Rivera 1350",
+    "city": "Salto",
+    "talks": [
+      {
+        "title": "Mozilla Webmaker y Mozilla Appmaker"
+      },
+      {
+        "title": "Raspberry Pi"
+      },
+      {
+        "title": "Videotutoriales con VokoScreen"
+      },
+      {
+        "title": "Sistemas de seguridad con ZoneMinder"
+      },
+      {
+        "title": "OWASP: seguridad informática"
+      },
+      {
+        "title": "Seguridad en TI, las básicas y las no tanto"
+      },
+      {
+        "title": "Cloud computing y OpenStack"
+      },
+      {
+        "title": "TurtleBots: software educativo libre para robótica"
+      },
+      {
+        "title": "Impresoras 3D"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20150215063018im_/http://linuxsalto.org/sites/default/files/fsd-2014.jpg",
+        "by": "LinuxSalto",
+        "source": "Sitio de LinuxSalto (archivado)",
+        "page": "https://web.archive.org/web/20150215063018/http://linuxsalto.org/content/libertad-del-software-linuxpaysaltosfd-2014",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/20140920_114938-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/20140920_120335-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/20140920_122128-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/P9200001-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/P9200015-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/P9200020-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/P9200026-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20160217122053im_/http://linuxpay.org/wp-content/uploads/2014/09/P9200036-150x150.jpg",
+        "by": "LinuxPay",
+        "source": "Sitio de LinuxPay (archivado)",
+        "page": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Anuncio en el sitio de LinuxSalto (archivado)",
+        "url": "https://web.archive.org/web/20150215063018/http://linuxsalto.org/content/libertad-del-software-linuxpaysaltosfd-2014"
+      },
+      {
+        "label": "«Lo que nos dejó el SFD 2014», balance y fotos de LinuxPay (archivado)",
+        "url": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433"
+      },
+      {
+        "label": "Lista de actividades (archivada)",
+        "url": "https://web.archive.org/web/20150215061033/http://linuxsalto.org/lista-de-actividades-sfd-2014"
+      },
+      {
+        "label": "Evento en el archivo de Mozilla Reps",
+        "url": "https://mozilla.github.io/reps-archive/e/libertad-del-software-linux-pay-salto-sfd-2014/index.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LinuxSalto: Lista de actividades SFD 2014 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20150215061033/http://linuxsalto.org/lista-de-actividades-sfd-2014"
+      },
+      {
+        "label": "LinuxSalto: Libertad del Software * Linux{Pay,Salto}/SFD 2014 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20150215063018/http://linuxsalto.org/content/libertad-del-software-linuxpaysaltosfd-2014"
+      },
+      {
+        "label": "LinuxPay: Lo que nos dejó el SFD 2014 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20160217122053/http://linuxpay.org/?p=433"
+      },
+      {
+        "label": "LinuxPay: Software Freedom Day 2014 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20160217073052/http://linuxpay.org/?p=423"
+      },
+      {
+        "label": "LinuxSalto: portada con información del 20 de setiembre (Wayback Machine)",
+        "url": "https://web.archive.org/web/20141217131835/http://linuxsalto.org/"
+      },
+      {
+        "label": "Mozilla Reps: Libertad del Software * Linux{Pay,Salto}/SFD 2014",
+        "url": "https://mozilla.github.io/reps-archive/e/libertad-del-software-linux-pay-salto-sfd-2014/index.html"
+      },
+      {
+        "label": "Blog personal: SFD 2014 en Paysandú",
+        "url": "https://pilas.guru/20140919/sfd-2014-en-paysandu/"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2015-04-25": {
+    "talks": [
+      {
+        "title": "Experiencia en el uso de software libre en Plan Ceibal"
+      },
+      {
+        "title": "«La nube tiene raíces», una mirada a OpenStack"
+      },
+      {
+        "title": "Software libre, nube y soberanía tecnológica"
+      },
+      {
+        "title": "Aprendiendo a usar las licencias Creative Commons"
+      },
+      {
+        "title": "Alta disponibilidad con herramientas libres"
+      },
+      {
+        "title": "Una imprenta libre"
+      },
+      {
+        "title": "Taller de GIMP e Inkscape"
+      },
+      {
+        "title": "Taller de Scribus"
+      },
+      {
+        "title": "Taller de Blender y FreeCAD"
+      },
+      {
+        "title": "Taller de consultas de uso e instalación de Ubuntu"
+      },
+      {
+        "title": "Digitalización con el escáner de libros «Do It Yourself»"
+      },
+      {
+        "title": "Nadie entiende la nube, es un misterio (sede Florida)",
+        "slides": "https://pilas.guru/20150427/nadie-entiende-la-nube-es-un-misterio/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.creativecommons.uy/wp-content/uploads/2015/04/flisolmontevideo1.jpg",
+        "by": "E. Amestoy",
+        "source": "Sitio de Creative Commons Uruguay",
+        "page": "https://www.creativecommons.uy/2015/04/22/cc-uruguay-en-el-flisol-2015/"
+      },
+      {
+        "src": "https://www.creativecommons.uy/wp-content/uploads/2015/04/flisolmontevideo2.jpg",
+        "by": "L. Trujillo",
+        "source": "Sitio de Creative Commons Uruguay",
+        "page": "https://www.creativecommons.uy/2015/04/22/cc-uruguay-en-el-flisol-2015/"
+      },
+      {
+        "src": "https://www.creativecommons.uy/wp-content/uploads/2015/04/flisolmontevideo3.jpg",
+        "by": "G. Targhetta",
+        "source": "Sitio de Creative Commons Uruguay",
+        "page": "https://www.creativecommons.uy/2015/04/22/cc-uruguay-en-el-flisol-2015/"
+      },
+      {
+        "src": "https://www.creativecommons.uy/wp-content/uploads/2015/04/flisolflorida2015.jpg",
+        "by": "José Mignone",
+        "source": "Sitio de Creative Commons Uruguay",
+        "page": "https://www.creativecommons.uy/2015/04/22/cc-uruguay-en-el-flisol-2015/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Montevideo 2015 en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2015"
+      },
+      {
+        "label": "Sitio de Montevideo 2015 (archivado)",
+        "url": "https://web.archive.org/web/20150815/http://flisoluruguay.info/events/2015-montevideo/"
+      },
+      {
+        "label": "Fotos de Creative Commons Uruguay",
+        "url": "https://www.creativecommons.uy/2015/04/22/cc-uruguay-en-el-flisol-2015/"
+      },
+      {
+        "label": "Video: Post FLISoL Florida 2015 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=n-ikiAJKXTg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2015 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2015"
+      },
+      {
+        "label": "Montevideo 2015 en flisoluruguay.info (Wayback Machine)",
+        "url": "https://web.archive.org/web/20150815/http://flisoluruguay.info/events/2015-montevideo/"
+      },
+      {
+        "label": "FLISoL 2015 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2015/Uruguay"
+      },
+      {
+        "label": "CC Uruguay en el FLISoL 2015 (Creative Commons Uruguay)",
+        "url": "https://www.creativecommons.uy/2015/04/22/cc-uruguay-en-el-flisol-2015/"
+      },
+      {
+        "label": "FLISOL 2015 (LinuxPay, archivado)",
+        "url": "https://web.archive.org/web/20160217011434/http://linuxpay.org/?p=513"
+      },
+      {
+        "label": "FLISOL 2015: lo que sucedió en otras sedes (LinuxPay, archivado)",
+        "url": "https://web.archive.org/web/20160217074934/http://linuxpay.org/?p=532"
+      },
+      {
+        "label": "FLISOL 2015 en Florida (blog personal)",
+        "url": "https://pilas.guru/20150423/flisol-2015-en-florida/"
+      }
+    ]
+  },
+  "conf:software-freedom-day-uruguay:2015-09-18": {
+    "venue": "Instituto de Formación Docente (IFD) de Florida, Pocho Fernández 444",
+    "city": "Florida",
+    "talks": [
+      {
+        "title": "Video: Software libre"
+      },
+      {
+        "title": "Juegos en GNU/Linux"
+      },
+      {
+        "title": "Talleres de sensores y robótica educativa (Butiá)"
+      },
+      {
+        "title": "Seguridad informática"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEileMWn7402VhuU6lc88O2dftjTd2ox2ZOY1lmq7TgwV40Y6KB_QgbPuDnz5JQ3TyM3cNbMJPrc-Z8Bbxrv7MyzKZJN300xvIcPH1i-_5Dgdcr-HYhMnRwdjQkn3flG6dhU8eIgjp5pZj0/s1600/Collage.jpg",
+        "by": "Alejandra Bauzán, Verónica Silva y Lara Blanché",
+        "source": "Blog Música en Blanco y Negro",
+        "page": "https://musicabn.blogspot.com/2015/09/collage-software-freedom-day-2015-en.html"
+      },
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTKvNUG91XxM7J5vG9wHq-MR_ad7pGpQim6qglSf47Icoh0HOwj_ZSNBsJy37hTWsoo0XsQMckCo2q9fo9WTO-h3jzj6yockQP2wUd_XJj7tV2xQvW-Ta76pNVS8hLsH_i-k-4Oxl-piM/s1600/FSD+2015+Programa+Tentativo.jpg",
+        "by": "Comunidad Florida Libre",
+        "source": "Blog Música en Blanco y Negro",
+        "page": "https://musicabn.blogspot.com/2015/09/dia-del-software-libre-en-florida.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de la Comunidad Florida Libre en el wiki del SFD (archivada)",
+        "url": "https://web.archive.org/web/20211016081825/https://wiki.softwarefreedomday.org/2015/Uruguay/Florida/CFL"
+      },
+      {
+        "label": "Video «SFD 2015 – instantes del evento» en YouTube",
+        "url": "https://www.youtube.com/watch?v=qv8tjK6s6Gc"
+      },
+      {
+        "label": "Spot del evento en YouTube",
+        "url": "https://www.youtube.com/watch?v=A4_tKP5UxTQ"
+      },
+      {
+        "label": "Programa en el blog Música en Blanco y Negro",
+        "url": "https://musicabn.blogspot.com/2015/09/dia-del-software-libre-en-florida.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki del Software Freedom Day: 2015/Uruguay/Florida/CFL (Wayback Machine)",
+        "url": "https://web.archive.org/web/20211016081825/https://wiki.softwarefreedomday.org/2015/Uruguay/Florida/CFL"
+      },
+      {
+        "label": "Música en Blanco y Negro: Día del Software Libre en Florida, cronograma",
+        "url": "https://musicabn.blogspot.com/2015/09/dia-del-software-libre-en-florida.html"
+      },
+      {
+        "label": "Música en Blanco y Negro: Software Freedom Day 2015 en Florida",
+        "url": "https://musicabn.blogspot.com/2015/09/software-freedom-day-2015-en-florida.html"
+      },
+      {
+        "label": "Música en Blanco y Negro: Collage Software Freedom Day 2015 en IFD Florida",
+        "url": "https://musicabn.blogspot.com/2015/09/collage-software-freedom-day-2015-en.html"
+      },
+      {
+        "label": "Música en Blanco y Negro: Instantes del festejo del Día de la Libertad del Software",
+        "url": "https://musicabn.blogspot.com/2015/11/instantes-del-festejo-del-dia-de-la.html"
+      }
+    ]
+  },
+  "conf:world-usability-day-montevideo:2015-11-26": {
+    "talks": [
+      {
+        "title": "Panel «Innovación en usabilidad y experiencia de usuario»"
+      }
+    ],
+    "links": [
+      {
+        "label": "Anuncio de Universidad ORT",
+        "url": "https://www.ort.edu.uy/en/news/world-usability-day-panel-innovation-in-usability-and-user-experience-58523"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT: Panel «Día Mundial de la usabilidad: Innovación en usabilidad y experiencia de usuario» (25/11/2015)",
+        "url": "https://www.ort.edu.uy/en/news/world-usability-day-panel-innovation-in-usability-and-user-experience-58523"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2016-04-23": {
+    "talks": [
+      {
+        "title": "Android + Arduino",
+        "video": "https://www.youtube.com/watch?v=Q-l2jDPes8c"
+      },
+      {
+        "title": "Frameworks + CodeCamp",
+        "video": "https://www.youtube.com/watch?v=9Rc6LJbK7n8"
+      },
+      {
+        "title": "Auditoría de seguridad"
+      },
+      {
+        "title": "Radio con software libre",
+        "video": "https://www.youtube.com/watch?v=KJzOTy497CQ"
+      },
+      {
+        "title": "Drupal 8"
+      },
+      {
+        "title": "PyGame",
+        "video": "https://www.youtube.com/watch?v=jh5yu3VwvJE"
+      },
+      {
+        "title": "Linux Containers, un enfoque práctico",
+        "video": "https://www.youtube.com/watch?v=KFud6NuCC0A",
+        "slides": "https://pilas.guru/20160506/linux-containers-un-enfoque-practico/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://pilas.guru/wp-content/uploads/2016/04/img_0200-1.jpg",
+        "by": "Rodolfo Pilas",
+        "source": "Blog de Rodolfo Pilas",
+        "page": "https://pilas.guru/20160423/socio-honorario-de-linuxpay/"
+      },
+      {
+        "src": "https://pilas.guru/wp-content/uploads/2016/04/FLISOL2016-724x1024.jpg",
+        "by": "LinuxPay",
+        "source": "Blog de Rodolfo Pilas",
+        "page": "https://pilas.guru/20160421/flisol-2016-en-paysandu/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de la sede en flisol.info",
+        "url": "https://flisol.info/FLISOL2016/Uruguay/Paysandu"
+      },
+      {
+        "label": "Videos de las charlas (canal de LinuxPay en YouTube)",
+        "url": "https://www.youtube.com/@linuxpay7483/videos"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FLISoL 2016 Paysandú (flisol.info)",
+        "url": "https://flisol.info/FLISOL2016/Uruguay/Paysandu"
+      },
+      {
+        "label": "FLISOL 2016 en Paysandú (blog personal)",
+        "url": "https://pilas.guru/20160421/flisol-2016-en-paysandu/"
+      },
+      {
+        "label": "Socio Honorario de LinuxPay (blog personal)",
+        "url": "https://pilas.guru/20160423/socio-honorario-de-linuxpay/"
+      },
+      {
+        "label": "Linux Containers, un enfoque práctico (blog personal)",
+        "url": "https://pilas.guru/20160506/linux-containers-un-enfoque-practico/"
+      },
+      {
+        "label": "Canal de LinuxPay en YouTube",
+        "url": "https://www.youtube.com/@linuxpay7483/videos"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2018-04-28": {
+    "talks": [
+      {
+        "title": "Introducción al software libre"
+      },
+      {
+        "title": "Economía social y solidaria"
+      },
+      {
+        "title": "RPMs for Devs"
+      },
+      {
+        "title": "Piratebox, compartir más allá de internet"
+      },
+      {
+        "title": "Chamilo LMS"
+      },
+      {
+        "title": "Teléfonos móviles y autodefensa digital"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de Uruguay en flisol.info",
+        "url": "https://flisol.info/FLISOL2018/Uruguay"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FLISoL 2018 Uruguay (flisol.info)",
+        "url": "https://flisol.info/FLISOL2018/Uruguay"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2023-04-22": {
+    "talks": [
+      {
+        "title": "De impertinentes a DevOps: 10 años de la RedUIdUI",
+        "video": "https://tube.undernet.uy/w/acCi489SEe27QKQ9RudMpF",
+        "slides": "https://nube.interior.edu.uy/index.php/s/ni8zFD3Sqtji7RB"
+      },
+      {
+        "title": "Acceso al conocimiento vs copyright: construyendo argumentos y herramientas para la lucha en América Latina",
+        "video": "https://tube.undernet.uy/w/fcGzxbWE4EokcyxL134Lph"
+      },
+      {
+        "title": "Hardware libre en educación: expectativa vs realidad",
+        "video": "https://tube.undernet.uy/w/1ryvgWQkUAyvwwFz4jmhNn"
+      },
+      {
+        "title": "El teclado Dvorak, un estándar en GNU/Linux",
+        "video": "https://tube.undernet.uy/w/iNeU8cLUxKwPpqHfMejHBd"
+      },
+      {
+        "title": "NVR con Raspi + MotionEye",
+        "video": "https://tube.undernet.uy/w/6nwdwZSXKRo7JuohF4Ee9x"
+      },
+      {
+        "title": "Archivo, obsolescencia y una edad oscura digital",
+        "video": "https://tube.undernet.uy/w/iwn56YoLqEwBnyUZBio3cw"
+      },
+      {
+        "title": "¿Qué es software libre? Vs. ¿Cuándo es software libre?",
+        "video": "https://tube.undernet.uy/w/jWRNDxR4pyzf3ZZjfijnCh"
+      },
+      {
+        "title": "Estándares abiertos para protocolos de Internet",
+        "video": "https://tube.undernet.uy/w/5czFHXXxV74uDbACXzd9r9"
+      },
+      {
+        "title": "Cómo reportar bugs"
+      },
+      {
+        "title": "Desafíos que afrontan los servicios libres autogestionados"
+      },
+      {
+        "title": "Privacidad en el uso de Internet: todo sobre Tor"
+      },
+      {
+        "title": "¿Cómo construir una enciclopedia libre, colaborativa y abierta? El ABC de Wikipedia",
+        "video": "https://tube.undernet.uy/w/vg9f4tGC4mj71mez8u62BU"
+      },
+      {
+        "title": "Nadie entiende la nube, es un misterio",
+        "video": "https://tube.undernet.uy/w/s3yqaVhgT48eFwwKP3z6Ax",
+        "slides": "https://pilas.guru/20150427/nadie-entiende-la-nube-es-un-misterio/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/967/286/981/620/original/5b51f7d67106b000.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110244978415586802"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/972/857/346/876/original/e610286ea9d96d00.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110244978415586802"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/976/166/131/734/original/8053e4280de1ad50.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110244978415586802"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/969/470/844/854/original/a6163b54e096e052.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110244978415586802"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/980/850/625/229/original/23d877acee8ef10b.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110245013040603038"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/995/175/319/288/original/850372b20a570496.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110245013040603038"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/244/996/512/167/202/original/5386baa091e445d3.jpeg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110245013040603038"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/245/012/198/268/969/original/ca4d8fec716b3b9d.png",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110245013040603038"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/250/476/068/174/191/original/bbc2e99942a0579d.jpeg",
+        "by": "Damián Muraña (@dmurana@mstdn.io)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110250483334241285"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/250/476/386/678/079/original/06e2ba9f578526ce.jpeg",
+        "by": "Damián Muraña (@dmurana@mstdn.io)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110250483334241285"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/250/476/689/741/821/original/6c2eb2d6cf1645ff.jpeg",
+        "by": "Damián Muraña (@dmurana@mstdn.io)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110250483334241285"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/250/482/737/731/043/original/3a006c7e517ba358.jpeg",
+        "by": "Damián Muraña (@dmurana@mstdn.io)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110250483334241285"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/110/250/491/726/150/594/original/dcd7e7ffdf785cf9.jpeg",
+        "by": "Damián Muraña (@dmurana@mstdn.io)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/110250496033010185"
+      }
+    ],
+    "links": [
+      {
+        "label": "Montevideo 2023 en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2023"
+      },
+      {
+        "label": "Charlas grabadas (PeerTube)",
+        "url": "https://tube.undernet.uy/w/p/avDUHkqzjWyVkHtuN5JWEg"
+      },
+      {
+        "label": "Fotos en Mastodon (@flisoluy)",
+        "url": "https://mastodon.uy/@flisoluy/110244978415586802"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2023 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2023"
+      },
+      {
+        "label": "Ediciones anteriores en Montevideo (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo"
+      },
+      {
+        "label": "Balance del evento (@flisoluy en Mastodon)",
+        "url": "https://mastodon.uy/@flisoluy/110244978415586802"
+      },
+      {
+        "label": "Canal de FLISoL Uruguay en PeerTube",
+        "url": "https://tube.undernet.uy/c/flisoluy/videos"
+      }
+    ]
+  },
+  "conf:flisol-uruguay:2025-04-25": {
+    "talks": [
+      {
+        "title": "Hablemos sobre inteligencia artificial con inteligencia natural"
+      },
+      {
+        "title": "Cifrado seguro con GPG"
+      },
+      {
+        "title": "Blockchain libre: democratizando el futuro",
+        "video": "https://tube.undernet.uy/w/bwsrGNduqJi3vnT3bZ69Xt"
+      },
+      {
+        "title": "Collapse OS: un sistema operativo post-apocalíptico",
+        "video": "https://tube.undernet.uy/w/6C6hUdxPkSXApUGYy8d89R"
+      },
+      {
+        "title": "Dando soporte a software libre desde Canonical"
+      },
+      {
+        "title": "El futuro del sysadmin en la generación Z"
+      },
+      {
+        "title": "Mixxx: software libre para DJing"
+      },
+      {
+        "title": "¿IA: revolución o burbuja?"
+      },
+      {
+        "title": "LibreOffice para América Latina"
+      },
+      {
+        "title": "Taller: ¿cómo convertir contribuciones a Wikimedia en un juego?"
+      },
+      {
+        "title": "Taller: domina tu propia IA (configuración local)"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/114/406/474/882/292/121/original/97a9a0c0ec41e688.jpg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/114406498851332185"
+      },
+      {
+        "src": "https://mastodon.uy/system/media_attachments/files/114/475/529/896/855/183/original/675362113995db1c.jpg",
+        "by": "FLISoL Uruguay (@flisoluy)",
+        "source": "Mastodon",
+        "page": "https://mastodon.uy/@flisoluy/114475597748841903"
+      }
+    ],
+    "links": [
+      {
+        "label": "Montevideo 2025 en wiki.flisol.uy",
+        "url": "https://wiki.flisol.uy/montevideo/2025"
+      },
+      {
+        "label": "Programa y libro de resúmenes (PDF)",
+        "url": "https://wiki.flisol.uy/_media/montevideo/2025/flisol_2025_libro_de_resumenes.pdf"
+      },
+      {
+        "label": "Videos en PeerTube",
+        "url": "https://tube.undernet.uy/c/flisoluy/videos"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montevideo 2025 (wiki.flisol.uy)",
+        "url": "https://wiki.flisol.uy/montevideo/2025"
+      },
+      {
+        "label": "@flisoluy en Mastodon",
+        "url": "https://mastodon.uy/@flisoluy/114406498851332185"
+      },
+      {
+        "label": "Remeras FLISoL Montevideo 2025 (@flisoluy en Mastodon)",
+        "url": "https://mastodon.uy/@flisoluy/114475597748841903"
+      },
+      {
+        "label": "Canal de FLISoL Uruguay en PeerTube",
+        "url": "https://tube.undernet.uy/c/flisoluy/videos"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2971 @@
+{
+  "conf:rubyconf-uy:2010-10-29": {
+    "talks": [
+      {
+        "title": "Tutorial: Ruby en Windows"
+      },
+      {
+        "title": "TreeTop"
+      },
+      {
+        "title": "Dry Code"
+      },
+      {
+        "title": "Introduction to Sinatra"
+      },
+      {
+        "title": "Ohm / Redis"
+      },
+      {
+        "title": "Rubinius"
+      },
+      {
+        "title": "Node.js"
+      },
+      {
+        "title": "SCRUM: Getting Started Kit"
+      },
+      {
+        "title": "Fun with Fibers in Ruby 1.9"
+      },
+      {
+        "title": "Tutorial: Git"
+      },
+      {
+        "title": "Clojure vs Ruby"
+      },
+      {
+        "title": "Identity Map en ActiveRecord"
+      },
+      {
+        "title": "The Hashrocket Way"
+      },
+      {
+        "title": "HTML5, Websockets & Ruby"
+      },
+      {
+        "title": "jRuby"
+      },
+      {
+        "title": "Patterns en Ruby"
+      },
+      {
+        "title": "Mi viaje por RSpec"
+      },
+      {
+        "title": "Metaprogramming"
+      },
+      {
+        "title": "Social Software for Robots"
+      },
+      {
+        "title": "Ruby (and others) on Android"
+      },
+      {
+        "title": "Keynote"
+      }
+    ],
+    "venue": "Auditorio de la Torre de las Telecomunicaciones (Antel)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/1050/5156706402_db8298f2e7_b.jpg",
+        "by": "Evan Henshaw-Plath (rabble)",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/rabble/5156706402/"
+      },
+      {
+        "src": "https://live.staticflickr.com/1410/5130116941_796c1eca7d_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130116941/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/4153/5130114381_4017c5ba15_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130114381/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/1372/5130113765_4b774844bb_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130113765/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/4037/5130717062_5fd782be9c_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130717062/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/4026/5130717434_861aa1a655_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130717434/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/1068/5130718102_ea744c07ed_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130718102/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/1204/5130718578_08193e2d44_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130718578/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/4057/5130113305_09fb20ca6d_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130113305/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/1048/5130117487_c1689275c9_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130117487/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/1056/5156708088_24f72bfa17_b.jpg",
+        "by": "Evan Henshaw-Plath (rabble)",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/rabble/5156708088/",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/1427/5130726944_e000b5968c_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130726944/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/4035/5130118475_466ee32b4a_b.jpg",
+        "by": "Nacho Facello",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/nachof/5130118475/",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20101028120112/http://rubyconfuruguay.org/en"
+      },
+      {
+        "label": "Programa y charlas en RubyEvents",
+        "url": "https://www.rubyevents.org/events/rubyconf-uruguay-2010"
+      },
+      {
+        "label": "Fotos en Flickr",
+        "url": "https://www.flickr.com/search/?text=RubyConf%20Uruguay%202010"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio oficial de RubyConf Uruguay 2010 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20101028120112/http://rubyconfuruguay.org/en"
+      },
+      {
+        "label": "RubyEvents · RubyConf Uruguay 2010 (datos en GitHub)",
+        "url": "https://github.com/rubyevents/rubyevents/blob/main/data/rubyconf-uruguay/rubyconf-uruguay-2010/videos.yml"
+      },
+      {
+        "label": "ruby-lang.org · Anuncio de RubyConf Uruguay",
+        "url": "https://www.ruby-lang.org/es/news/2010/08/23/RubyConf-Uruguay"
+      },
+      {
+        "label": "Blog personal · Rubyconf Uruguay",
+        "url": "https://www.tbray.org/ongoing/When/201x/2010/10/12/Rubyconf-Uruguay"
+      }
+    ]
+  },
+  "conf:pyday-uy:2011-08-20": {
+    "attendance": "más de 200 personas",
+    "venue": "Club del Expositor del LATU, Av. Italia 6201",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20130514025442im_/http://tryolabs.com/static/images/Blog/martin-pyday.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/2012/http://www.tryolabs.com/Blog/2011/08/22/first-python-day-uruguay/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130514013939im_/http://tryolabs.com/static/images/Blog/raul-pyday.JPG",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/2012/http://www.tryolabs.com/Blog/2011/08/22/first-python-day-uruguay/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130514001047im_/http://tryolabs.com/static/images/Blog/team-pyday.JPG",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/2012/http://www.tryolabs.com/Blog/2011/08/22/first-python-day-uruguay/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en Eventioz (archivada)",
+        "url": "https://web.archive.org/web/20110812182929/https://eventioz.com/events/python-day-uruguay-2011"
+      },
+      {
+        "label": "Crónica de Tryolabs (archivada)",
+        "url": "https://web.archive.org/web/2012/http://www.tryolabs.com/Blog/2011/08/22/first-python-day-uruguay/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eventioz · Python Day Uruguay 2011 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20110812182929/https://eventioz.com/events/python-day-uruguay-2011"
+      },
+      {
+        "label": "Tryolabs · We were personal co-organizers of the First Python Day Uruguay (Wayback Machine)",
+        "url": "https://web.archive.org/web/2012/http://www.tryolabs.com/Blog/2011/08/22/first-python-day-uruguay/"
+      },
+      {
+        "label": "PyCon Uruguay 2012 · Acerca de (Wayback Machine)",
+        "url": "https://web.archive.org/web/20121113080246/http://uy.pycon.org/es/acerca-de"
+      }
+    ]
+  },
+  "conf:startup-weekend-montevideo:2011-11-25": {
+    "sources": [
+      {
+        "label": "Sitio de Startup Weekend Montevideo 2011 (archivado)",
+        "url": "https://web.archive.org/web/20111028182548/http://montevideo.startupweekend.org/"
+      },
+      {
+        "label": "Startup Weekend Montevideo: «El primer Startup Weekend Montevideo fue todo un éxito» (archivado)",
+        "url": "https://web.archive.org/web/20120122030920/http://montevideo.startupweekend.org/2011/11/30/el-primer-startup-weekend-montevideo-fue-todo-un-exito/"
+      },
+      {
+        "label": "Startup Weekend Montevideo: panel de jueces (archivado)",
+        "url": "https://web.archive.org/web/20111108063438/http://montevideo.startupweekend.org/judges-panel/"
+      },
+      {
+        "label": "Startup Weekend Montevideo: información y agenda del evento (archivado)",
+        "url": "https://web.archive.org/web/20111110125557/http://montevideo.startupweekend.org/event/"
+      }
+    ]
+  },
+  "conf:startup-weekend-montevideo:2012-09-14": {
+    "sources": [
+      {
+        "label": "Startup Weekend Montevideo: «Se acerca la segunda edición» (archivado)",
+        "url": "https://web.archive.org/web/20120824005448/http://montevideo.startupweekend.org/2012/08/17/se-acerca-la-segunda-edicion-startup-weekend-montevideo/"
+      },
+      {
+        "label": "Startup Weekend Montevideo: mentores 2012 (archivado)",
+        "url": "https://web.archive.org/web/20120825022407/http://montevideo.startupweekend.org/mentors/"
+      },
+      {
+        "label": "Startup Weekend Montevideo: «E-Book gratuito para todos los participantes» (archivado)",
+        "url": "https://web.archive.org/web/20121104000742/http://montevideo.startupweekend.org/2012/09/11/e-book-gratuito-para-todos-los-participantes/"
+      },
+      {
+        "label": "InfoNegocios: «Se viene la tercera… setiembre trae otro Startup Weekend Mvd» (2013)",
+        "url": "https://infonegocios.biz/plus/se-viene-la-tercera-setiembre-trae-otro-startup-weekend-mvd-organizan-cuti-e-ingenio"
+      }
+    ]
+  },
+  "conf:pycon-uy:2012-11-10": {
+    "talks": [
+      {
+        "title": "Python para programadores PHP",
+        "video": "https://www.youtube.com/watch?v=JY-_0ELB4Z4"
+      },
+      {
+        "title": "Sistemas Distribuidos en Python",
+        "video": "https://www.youtube.com/watch?v=u6QB0jsUn_4"
+      },
+      {
+        "title": "RaspberryPi: una plataforma simpática",
+        "video": "https://www.youtube.com/watch?v=UJXWCUKBymQ"
+      },
+      {
+        "title": "Aprendizaje Automático con Python",
+        "video": "https://www.youtube.com/watch?v=j2C6YSaZhmI"
+      },
+      {
+        "title": "Desarrollando en Producción",
+        "video": "https://www.youtube.com/watch?v=D1G7YezRhVg"
+      },
+      {
+        "title": "Cómo curar las \"malicias\" de las arquitecturas \"enterprise\" con python + REST",
+        "video": "https://www.youtube.com/watch?v=JzG7wM56hQI"
+      },
+      {
+        "title": "GNU Health sobre Tryton platform",
+        "video": "https://www.youtube.com/watch?v=6jAfwsScPLc"
+      },
+      {
+        "title": "Creando aplicaciones client-side con Django y Backbone.js",
+        "video": "https://www.youtube.com/watch?v=_-Eh2-3DHBI"
+      },
+      {
+        "title": "How Brazil is building a digital nation with Open Source and Python",
+        "video": "https://www.youtube.com/watch?v=O7EMUV9ql1U"
+      },
+      {
+        "title": "Mesa redonda: Emprender con Python",
+        "video": "https://www.youtube.com/watch?v=efq4ae6v4sM"
+      },
+      {
+        "title": "Un vista rápida de Biopython",
+        "video": "https://www.youtube.com/watch?v=NiYibqQC3Yw"
+      },
+      {
+        "title": "Stack Geográfico en Python",
+        "video": "https://www.youtube.com/watch?v=q5NA6yjjg4Q"
+      },
+      {
+        "title": "Desarrollo de APIs con Django y Tastypie",
+        "video": "https://www.youtube.com/watch?v=It8VvG1ynMU"
+      },
+      {
+        "title": "Oily Python: a Reservoir Engineering Perspective",
+        "video": "https://www.youtube.com/watch?v=MpSxzEpWjjA"
+      }
+    ],
+    "venue": "Auditorio del LATU, Av. Italia 6201",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20130720210753im_/http://www.tryolabs.com/static/images/Blog/pycon_uy_2012/auditorium.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130514043417im_/http://tryolabs.com/static/images/Blog/pycon_uy_2012/raul_garreta.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130513233326im_/http://tryolabs.com/static/images/Blog/pycon_uy_2012/erico_andrei.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130513194408im_/http://tryolabs.com/static/images/Blog/pycon_uy_2012/andrea_gavana.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130720233856im_/http://www.tryolabs.com/static/images/Blog/pycon_uy_2012/francisco_silvera.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "src": "https://web.archive.org/web/20130720210627im_/http://www.tryolabs.com/static/images/Blog/pycon_uy_2012/organization_team.jpg",
+        "by": "Tryolabs",
+        "source": "Sitio de Tryolabs (archivado)",
+        "page": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20121113080246/http://uy.pycon.org/es/acerca-de"
+      },
+      {
+        "label": "Agenda (archivada)",
+        "url": "https://web.archive.org/web/20121113080257/http://uy.pycon.org/es/schedule"
+      },
+      {
+        "label": "Crónica de Tryolabs (archivada)",
+        "url": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "label": "Videos de las charlas (YouTube, canal PyConUy)",
+        "url": "https://www.youtube.com/@PyConUy/videos"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PyCon Uruguay 2012 · Acerca de (Wayback Machine)",
+        "url": "https://web.archive.org/web/20121113080246/http://uy.pycon.org/es/acerca-de"
+      },
+      {
+        "label": "PyCon Uruguay 2012 · Agenda (Wayback Machine)",
+        "url": "https://web.archive.org/web/20121113080257/http://uy.pycon.org/es/schedule"
+      },
+      {
+        "label": "PyCon Uruguay 2012 · Sponsors (Wayback Machine)",
+        "url": "https://web.archive.org/web/20121103225814/http://uy.pycon.org/en/sponsors"
+      },
+      {
+        "label": "Tryolabs · PyCon Uruguay 2012 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20130507011005/http://tryolabs.com/Blog/2012/11/27/pycon-uruguay-2012/"
+      },
+      {
+        "label": "YouTube · canal PyConUy",
+        "url": "https://www.youtube.com/@PyConUy/videos"
+      }
+    ]
+  },
+  "conf:startup-weekend-montevideo:2013-09-20": {
+    "photos": [
+      {
+        "src": "https://fi.ort.edu.uy/innovaportal/file/11766/1/startup-weekend-20131.jpg",
+        "by": "Universidad ORT Uruguay",
+        "source": "Sitio de Universidad ORT Uruguay",
+        "page": "https://fi.ort.edu.uy/11766/33/startup-weekend-montevideo-2013.html",
+        "banner": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: «Startup Weekend Montevideo 2013»",
+        "url": "https://fi.ort.edu.uy/11766/33/startup-weekend-montevideo-2013.html"
+      },
+      {
+        "label": "InfoNegocios: «Se viene la tercera… setiembre trae otro Startup Weekend Mvd (organizan Cuti e Ingenio)»",
+        "url": "https://infonegocios.biz/plus/se-viene-la-tercera-setiembre-trae-otro-startup-weekend-mvd-organizan-cuti-e-ingenio"
+      }
+    ]
+  },
+  "conf:oktoberdatafest:2013-10": {
+    "sources": [
+      {
+        "label": "AGESIC, Resolución N° 41/013 (apoyo al Oktober DATAFEST 2013)",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-41013-16102013-cdh"
+      },
+      {
+        "label": "GovFresh: D.A.T.A., opening Uruguay",
+        "url": "https://govfresh.com/signal/d-t-opening-uruguay"
+      },
+      {
+        "label": "Global Voices: This weekend at Developing Latin America 2013 apps challenge (part II)",
+        "url": "https://globalvoices.org/2013/10/24/this-weekend-at-developing-latin-america-2013-apps-challenge-part-ii/"
+      },
+      {
+        "label": "Global Voices: Developing Latin America, winners of the regional acceleration event",
+        "url": "https://globalvoices.org/2014/02/21/developing-latin-america-winners-of-the-regional-acceleration-event/"
+      }
+    ]
+  },
+  "conf:pycon-uy:2013-11-01": {
+    "talks": [
+      {
+        "title": "Big data, hadoop, python y otros nombres raros",
+        "video": "https://www.youtube.com/watch?v=GzorUnKdwb4"
+      },
+      {
+        "title": "The Future of Django",
+        "video": "https://www.youtube.com/watch?v=a1zi-N94-Fk"
+      },
+      {
+        "title": "Build a company around your open source project",
+        "video": "https://www.youtube.com/watch?v=9YSAonos9Rc"
+      },
+      {
+        "title": "Introducción a PyQt",
+        "video": "https://www.youtube.com/watch?v=WlAgJtBEdGU"
+      },
+      {
+        "title": "Keynote: Python Everywhere",
+        "video": "https://www.youtube.com/watch?v=fnY2yIbLHFA"
+      },
+      {
+        "title": "django-social-auth is dead, long live to python-social-auth",
+        "video": "https://www.youtube.com/watch?v=fIzqLpzlDwk"
+      },
+      {
+        "title": "Python en la educación universitaria",
+        "video": "https://www.youtube.com/watch?v=QkhAC79B58s"
+      },
+      {
+        "title": "From a Python beginner to a Django developer in 6 months",
+        "video": "https://www.youtube.com/watch?v=1F5e6Nf7bQ8"
+      },
+      {
+        "title": "Workflow de trabajo con Emacs y Django",
+        "video": "https://www.youtube.com/watch?v=JD8s3Uc5Mpk"
+      },
+      {
+        "title": "Python for Zombies: 5000 enrolled in the first Python Brazilian MOOC",
+        "video": "https://www.youtube.com/watch?v=cLPz6cI2t4Q"
+      },
+      {
+        "title": "Sugar Labs: Una plataforma educativa basada en Python",
+        "video": "https://www.youtube.com/watch?v=h1RBAq6GN7o"
+      },
+      {
+        "title": "Caching para hordas y estampidas",
+        "video": "https://www.youtube.com/watch?v=mb68Y8AkL7c"
+      },
+      {
+        "title": "NINJA-IDE, un IDE especialmente diseñado para Python",
+        "video": "https://www.youtube.com/watch?v=jgTa8PbSBvc"
+      },
+      {
+        "title": "Charla relámpago: Documentor",
+        "video": "https://www.youtube.com/watch?v=n7mmQ3JIQoU"
+      }
+    ],
+    "venue": "Auditorio de la Torre de las Telecomunicaciones (Antel)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/a1zi-N94-Fk/sddefault.jpg",
+        "by": "PyConUy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=a1zi-N94-Fk"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/GzorUnKdwb4/sddefault.jpg",
+        "by": "PyConUy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=GzorUnKdwb4",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/jgTa8PbSBvc/sddefault.jpg",
+        "by": "PyConUy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=jgTa8PbSBvc"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20131206185840/http://uy.pycon.org/en/about"
+      },
+      {
+        "label": "Agenda (archivada)",
+        "url": "https://web.archive.org/web/20131207101420/http://uy.pycon.org/en/schedule"
+      },
+      {
+        "label": "Videos de las charlas (YouTube, canal PyConUy)",
+        "url": "https://www.youtube.com/@PyConUy/videos"
+      },
+      {
+        "label": "Videos en pyvideo.org",
+        "url": "https://pyvideo.org/events/pycon-uy-2013.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PyCon Uruguay 2013 · About (Wayback Machine)",
+        "url": "https://web.archive.org/web/20131206185840/http://uy.pycon.org/en/about"
+      },
+      {
+        "label": "PyCon Uruguay 2013 · Schedule (Wayback Machine)",
+        "url": "https://web.archive.org/web/20131207101420/http://uy.pycon.org/en/schedule"
+      },
+      {
+        "label": "PyCon Uruguay 2013 · Sponsors (Wayback Machine)",
+        "url": "https://web.archive.org/web/20131207121840/http://uy.pycon.org/en/sponsors"
+      },
+      {
+        "label": "PyCon Uruguay 2013 · Blog (Wayback Machine)",
+        "url": "https://web.archive.org/web/20131203211011/http://uy.pycon.org/en/blog"
+      },
+      {
+        "label": "pyvideo.org · PyCon UY 2013 (datos en GitHub)",
+        "url": "https://github.com/pyvideo/data/tree/main/pycon-uy-2013"
+      },
+      {
+        "label": "YouTube · canal PyConUy",
+        "url": "https://www.youtube.com/@PyConUy/videos"
+      }
+    ]
+  },
+  "github:TechMeetupUY/landing2013v2:2013-11-23:techmeetup-uy-2013": {
+    "talks": [
+      {
+        "title": "Estructura, Infra. y Método para Desarrollo Ágil en MercadoLibre",
+        "video": "https://www.youtube.com/watch?v=6GWwLEMFJJo"
+      },
+      {
+        "title": "Redis: la herramienta indicada",
+        "video": "https://www.youtube.com/watch?v=M8lPr5Rf290"
+      },
+      {
+        "title": "Diseño para desarrolladores",
+        "video": "https://www.youtube.com/watch?v=DCJW6lHdNwU"
+      },
+      {
+        "title": "Sistemas distribuidos observables",
+        "video": "https://www.youtube.com/watch?v=QFGfIZ36OAk"
+      },
+      {
+        "title": "Un sprint con Git",
+        "speakers": [
+          "Marcelo Domínguez"
+        ],
+        "video": "https://www.youtube.com/watch?v=IgV4Xu3rKcg"
+      },
+      {
+        "title": "Skynet son los padres",
+        "video": "https://www.youtube.com/watch?v=b9Vm6gH6d1o"
+      },
+      {
+        "title": "Resolviendo problemas imposibles",
+        "video": "https://www.youtube.com/watch?v=YFheBztojZA"
+      },
+      {
+        "title": "Viviendo en la nube",
+        "video": "https://www.youtube.com/watch?v=gVXgl3fYsAM"
+      },
+      {
+        "title": "Simplemente REST",
+        "video": "https://www.youtube.com/watch?v=NXtMM7Wmn8M"
+      },
+      {
+        "title": "Delivery continuo, kaizen y lunes como la gente",
+        "video": "https://www.youtube.com/watch?v=Q9lgmqxt2eE"
+      }
+    ],
+    "attendance": "más de 320 personas",
+    "links": [
+      {
+        "label": "Videos de las charlas",
+        "url": "https://www.youtube.com/playlist?list=PLgJwmkWpD_oOBH0PRudIDlaO3FL2Y88Je"
+      },
+      {
+        "label": "Resumen en video",
+        "url": "https://www.youtube.com/watch?v=tkuR03Gr3a4"
+      },
+      {
+        "label": "Código del sitio de la v2013",
+        "url": "https://github.com/TechMeetupUY/landing2013v2"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de la techMeetup UY v2013 (código en GitHub)",
+        "url": "https://github.com/TechMeetupUY/landing2013v2/blob/HEAD/site/index.php"
+      },
+      {
+        "label": "Sitio de la TechMeetup 2014, sección «Lo que pasó en 2013» (código en GitHub)",
+        "url": "https://github.com/TechMeetupUY/landing2014/blob/HEAD/src/frontend/index.php"
+      },
+      {
+        "label": "Lista de reproducción v2013 en YouTube (meetupuy)",
+        "url": "https://www.youtube.com/playlist?list=PLgJwmkWpD_oOBH0PRudIDlaO3FL2Y88Je"
+      },
+      {
+        "label": "Universidad ORT: techMeetup UY v2013",
+        "url": "https://www.ort.edu.uy/en/news/techmeetup-uy-v2013-14050"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://raw.githubusercontent.com/TechMeetupUY/landing2014/HEAD/src/frontend/assets/images/2013.jpg",
+        "by": "Mauricio Stekl",
+        "source": "Sitio de TechMeetup UY",
+        "page": "https://github.com/TechMeetupUY/landing2014/blob/HEAD/src/frontend/assets/images/2013.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/TechMeetupUY/landing2013v2/HEAD/site/images/team.jpg",
+        "by": "TechMeetup UY",
+        "source": "Sitio de TechMeetup UY",
+        "page": "https://github.com/TechMeetupUY/landing2013v2/blob/HEAD/site/images/team.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/TechMeetupUY/landing2013v2/HEAD/site/images/collage_2013.jpg",
+        "by": "TechMeetup UY",
+        "source": "Sitio de TechMeetup UY",
+        "page": "https://github.com/TechMeetupUY/landing2013v2/blob/HEAD/site/images/collage_2013.jpg"
+      }
+    ]
+  },
+  "conf:oktoberdatafest:2014-09-27": {
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/3883/15394491692_68130b6f70_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15394491692/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/2947/15394832695_389f5733c3_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15394832695/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/2950/15207995237_ac96fba07e_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15207995237/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/2942/15391387241_a340134e90_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15391387241/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/2943/15394226662_4870dd2dbc_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15394226662/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3838/15207772329_395bc9dda4_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15207772329/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/2942/15207985410_79585a0b5a_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15207985410/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3854/15394403312_87b1068324_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15394403312/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/2945/15394777145_7a8b970f55_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15394777145/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3865/15207880429_fc0fe97d16_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15207880429/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3860/15371728086_cf613088c3_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15371728086/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/3908/15207918530_d287ee0138_b.jpg",
+        "by": "Data Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/datauy/15207918530/",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "links": [
+      {
+        "label": "Proyectos en HackDash",
+        "url": "https://hackdash.org/dashboards/oktober"
+      },
+      {
+        "label": "Fotos en Flickr (Data Uruguay)",
+        "url": "https://www.flickr.com/photos/tags/oktoberdatafest"
+      }
+    ],
+    "sources": [
+      {
+        "label": "AGESIC, Resolución N° 34/014 (apoyo a la segunda edición del Oktober DATAFEST)",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-34014-24092014-cdh"
+      },
+      {
+        "label": "Tablero «OktoberDATAFEST 2014» en HackDash",
+        "url": "https://hackdash.org/dashboards/oktober"
+      },
+      {
+        "label": "Proyectos del tablero (API de HackDash)",
+        "url": "https://hackdash.org/api/v2/oktober/projects"
+      },
+      {
+        "label": "Fotos de Data Uruguay con la etiqueta oktoberdatafest",
+        "url": "https://www.flickr.com/photos/tags/oktoberdatafest"
+      }
+    ]
+  },
+  "conf:netconf-uy:2014-10-01": {
+    "attendance": "más de 300 personas",
+    "venue": "Auditorio Antel, Torre de las Telecomunicaciones (workshops en la Universidad ORT e Infocorp)",
+    "city": "Montevideo",
+    "talks": [
+      {
+        "title": "Keynote: Microsoft Platform Vision",
+        "video": "https://www.youtube.com/watch?v=15YWvTg4tcY",
+        "slides": "https://www.slideshare.net/netconfuy/microsoft-platform-vision-by-eduardo-mangarelli"
+      },
+      {
+        "title": "Arquitectura para Windows Azure: Pienso, luego existo",
+        "video": "https://www.youtube.com/watch?v=lYYAnHJeZdo",
+        "slides": "https://www.slideshare.net/netconfuy/arquitectura-para-windows-azure-pienso-luego-existo-by-fernando-machado"
+      },
+      {
+        "title": "Desarrollo ágil en 45 minutos",
+        "video": "https://www.youtube.com/watch?v=TKQvxlIvE_4",
+        "slides": "https://github.com/carlospeix/NetConfUy"
+      },
+      {
+        "title": "Tips & tricks for sharing C# code on iOS, Android and Windows Phone",
+        "video": "https://www.youtube.com/watch?v=doj1pA85L5o",
+        "slides": "https://www.slideshare.net/netconfuy/tips-tricks-for-sharing-c-code-on-ios-android-and-windows-phone-by-jaime-rodriguez"
+      },
+      {
+        "title": "Machine Learning: Inteligencia Artificial no es sólo un tema de Ciencia Ficción",
+        "video": "https://www.youtube.com/watch?v=i4zB-YJ0gsw",
+        "slides": "https://www.slideshare.net/netconfuy/machine-learning-inteligencia-artificial-no-es-slo-un-tema-de-ciencia-ficcin-by-raul-garreta"
+      },
+      {
+        "title": "Extendiendo SharePoint, Project y Office 2013 con el nuevo modelo de Apps",
+        "video": "https://www.youtube.com/watch?v=hRoPjVhht-E",
+        "slides": "https://www.slideshare.net/netconfuy/extendiendo-sharepoint-project-y-office-2013-con-el-nuevo-modelo-de-apps-by-fabian-imaz"
+      },
+      {
+        "title": "Uruguayos en Redmond (panel)",
+        "video": "https://www.youtube.com/watch?v=2l_4pAYFyVo"
+      },
+      {
+        "title": "Introduction to Aspect Oriented Programming",
+        "video": "https://www.youtube.com/watch?v=I4IAhhuGYJo",
+        "slides": "https://www.slideshare.net/netconfuy/introduction-to-aspect-oriented-programming-by-donald-belcham"
+      },
+      {
+        "title": "Roslyn: el futuro de C# y VB.NET",
+        "video": "https://www.youtube.com/watch?v=n38iwt_K6Hs",
+        "slides": "https://www.slideshare.net/netconfuy/roslyn-el-futuro-de-c-y-vbnet-by-rodolfo-finochietti"
+      },
+      {
+        "title": "Emprendiendo un futuro",
+        "video": "https://www.youtube.com/watch?v=0TEzNEHOyIQ",
+        "slides": "https://www.slideshare.net/netconfuy/emprendiendo-un-futuro-by-gabriel-camargo"
+      },
+      {
+        "title": "Azure: un parque de diversiones en la nube para el desarrollador moderno",
+        "video": "https://www.youtube.com/watch?v=ZDzm_b_rdcY",
+        "slides": "https://www.slideshare.net/netconfuy/ariel-schapiroazure"
+      },
+      {
+        "title": "Code Smells y Refactoring o haciendo que nuestro código huela (y se vea) mejor",
+        "video": "https://www.youtube.com/watch?v=tXDgc9aCh3U",
+        "slides": "https://www.slideshare.net/netconfuy/code-smells-y-refactoring-o-haciendo-que-nuestro-codigo-huela-y-se-vea-mejor-by-mariano-sanchez"
+      },
+      {
+        "title": "Metodologías ¿Ágiles o productivas? Una visión desde la trinchera",
+        "video": "https://www.youtube.com/watch?v=aBgjyifH4-M",
+        "slides": "https://www.slideshare.net/netconfuy/metodologas-giles-o-productivas-una-visin-desde-la-trinchera-by-marcos-ezquerra"
+      },
+      {
+        "title": "El futuro de ASP.NET, Katana y ASP.NET vNext",
+        "video": "https://www.youtube.com/watch?v=JJMeCE3jP_o",
+        "slides": "https://www.slideshare.net/netconfuy/el-futuro-de-aspnet-katana-y-aspnet-vnext-by-pablo-cibraro"
+      },
+      {
+        "title": "Fun with .NET: Windows Phone, LEGO Mindstorms and Azure",
+        "video": "https://www.youtube.com/watch?v=T4276A_a8PE",
+        "slides": "https://www.slideshare.net/netconfuy/fun-with-net-windows-phone-lego-mindstorms-and-azure-by-dan-fernandez"
+      },
+      {
+        "title": "RESTful para todos",
+        "video": "https://www.youtube.com/watch?v=DWedzq8o5TU",
+        "slides": "https://www.slideshare.net/netconfuy/restful-para-todos-by-diego-sapriza"
+      },
+      {
+        "title": "I just met you, and \"this\" is crazy, but here's my NaN, so call(me), maybe?",
+        "video": "https://www.youtube.com/watch?v=ZPh5TsmxrG4",
+        "slides": "https://www.slideshare.net/netconfuy/i-just-met-you-and-this-is-crazy-but-heres-my-nan-so-callme-maybe-by-rachel-appel"
+      },
+      {
+        "title": "Windows y .NET en la Internet of Things",
+        "video": "https://www.youtube.com/watch?v=n0yE10ze39U",
+        "slides": "https://www.slideshare.net/netconfuy/windows-y-net-en-la-internet-of-things-by-pablo-garcia"
+      },
+      {
+        "title": "Opportunities to Improve System Reliability and Resilience",
+        "video": "https://www.youtube.com/watch?v=7w_brIkDJPs",
+        "slides": "https://www.slideshare.net/netconfuy/opportunities-to-improve-system-reliability-and-resilience-by-donald-belcham"
+      },
+      {
+        "title": "Workshop: Getting Ahead of Delivery Issues with Deep SDLC Analysis",
+        "slides": "https://www.slideshare.net/netconfuy/getting-ahead-of-delivery-issues-with-deep-sdlc-analysis-by-donald-belcham"
+      },
+      {
+        "title": "Workshop: Windows Phone 8.1 App Development"
+      },
+      {
+        "title": "Workshop: Build an ASP.NET Web App",
+        "slides": "https://www.slideshare.net/netconfuy/build-an-aspnet-web-app-by-rachel-appel"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20170314102234im_/http://netconf.uy/Content/images/demo/slide.2014.2.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20150805151116im_/http://netconf.uy/Content/images/demo/conference/07.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150805115634im_/http://netconf.uy/Content/images/demo/conference/01.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20150805120041im_/http://netconf.uy/Content/images/demo/conference/09.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814043938im_/http://netconf.uy/Content/images/demo/conference/03.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150805142649im_/http://netconf.uy/Content/images/demo/conference/12.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20150805132655im_/http://netconf.uy/Content/images/demo/conference/08.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814044454im_/http://netconf.uy/Content/images/demo/conference/02.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814043908im_/http://netconf.uy/Content/images/demo/conference/04.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150805172638im_/http://netconf.uy/Content/images/demo/conference/05.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814043743im_/http://netconf.uy/Content/images/demo/workshops/01.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814043628im_/http://netconf.uy/Content/images/demo/workshops/02.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20170314111839im_/http://netconf.uy/Content/images/demo/slide.2014.3.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150805125204im_/http://netconf.uy/Content/images/demo/afterparty/03.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814044335im_/http://netconf.uy/Content/images/demo/afterparty/07.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814043929im_/http://netconf.uy/Content/images/demo/recreation/03.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "src": "https://web.archive.org/web/20150814043814im_/http://netconf.uy/Content/images/demo/recreation/04.jpg",
+        "by": ".NET Conf UY",
+        "source": "Sitio de .NET Conf UY (archivado)",
+        "page": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "label": "Videos de las charlas",
+        "url": "https://www.youtube.com/playlist?list=PLX15MdVP0ce930pbL8hcIxPHHdg6mohzW"
+      },
+      {
+        "label": "Resumen del evento en video",
+        "url": "https://www.youtube.com/watch?v=Sf_b_Jl95LM"
+      },
+      {
+        "label": "Slides en SlideShare",
+        "url": "https://www.slideshare.net/netconfuy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de .NET Conf UY v2014 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20150429055453/http://netconf.uy/es/2014/"
+      },
+      {
+        "label": "Universidad ORT: El mayor evento sobre tecnologías Microsoft en Uruguay",
+        "url": "https://www.ort.edu.uy/en/news/el-mayor-evento-sobre-tecnologias-microsoft-en-uruguay-30346"
+      },
+      {
+        "label": "JetBrains: patrocinio de .NET Conf UY 2014",
+        "url": "https://blog.jetbrains.com/pt-br/2014/08/18/jetbrains-patrocinando-net-conf-en-uruguay-con-descuentos-para-participantes/"
+      },
+      {
+        "label": "YouTube: lista .NET Conf UY v2014",
+        "url": "https://www.youtube.com/playlist?list=PLX15MdVP0ce930pbL8hcIxPHHdg6mohzW"
+      }
+    ]
+  },
+  "conf:startup-weekend-mujeres-montevideo:2014-10-03": {
+    "attendance": "más de 50 participantes y 20 coaches",
+    "sources": [
+      {
+        "label": "NetUruguay: «Llegó la primera edición del Startup Weekend Mujeres a Montevideo»",
+        "url": "https://neturuguay.com/2014/10/13/llego-la-primera-edicion-del-startup-weekend-mujeres-montevideo/"
+      },
+      {
+        "label": "Universidad ORT Uruguay: «Una iniciativa pensada para mujeres» (anuncio, 2014)",
+        "url": "https://fi.ort.edu.uy/20377/33/una-iniciativa-pensada-para-mujeres.html"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://fi.ort.edu.uy/innovaportal/file/20377/1/startupweekendmujeres.jpg",
+        "by": "Universidad ORT Uruguay",
+        "source": "Sitio de Universidad ORT Uruguay",
+        "page": "https://fi.ort.edu.uy/20377/33/una-iniciativa-pensada-para-mujeres.html",
+        "banner": true
+      }
+    ]
+  },
+  "github:TechMeetupUY/landing2014:2014-11-14:techmeetup-uy-2014": {
+    "talks": [
+      {
+        "title": "Drones: la industria del futuro",
+        "video": "https://www.youtube.com/watch?v=L_okkmuLyIY"
+      },
+      {
+        "title": "Alice in browserland",
+        "video": "https://www.youtube.com/watch?v=MKuN1RIDjgg",
+        "slides": "https://speakerdeck.com/cherta/alice-in-browserland"
+      },
+      {
+        "title": "How to become an Infrastructure Developer",
+        "video": "https://www.youtube.com/watch?v=a4qM3-7Kofw"
+      },
+      {
+        "title": "Backends-as-a-Service (BaaS) y el sueño de pegarla con tu nueva app",
+        "video": "https://www.youtube.com/watch?v=Jd-ey8ZxrYs"
+      },
+      {
+        "title": "¿Qué puedo hacer si el producto que desarrollo no está claro?",
+        "video": "https://www.youtube.com/watch?v=2C-SzYWuphg"
+      },
+      {
+        "title": "Machine Learning, Python y el Titanic",
+        "video": "https://www.youtube.com/watch?v=6MZFsZ9HINE"
+      },
+      {
+        "title": "Internet of Things: el límite es el cielo",
+        "video": "https://www.youtube.com/watch?v=azTHp0p5rcQ"
+      },
+      {
+        "title": "Uruguayos campeones: ni muy muy, ni tan tan",
+        "video": "https://www.youtube.com/watch?v=qDwrjhVdEIM"
+      }
+    ],
+    "attendance": "entradas agotadas",
+    "links": [
+      {
+        "label": "Videos de las charlas",
+        "url": "https://www.youtube.com/playlist?list=PLgJwmkWpD_oO4aE3AIKdE9D5HtC1lavzo"
+      },
+      {
+        "label": "Resumen en video",
+        "url": "https://www.youtube.com/watch?v=_EjBk_pdjBw"
+      },
+      {
+        "label": "Código del sitio de la v2014",
+        "url": "https://github.com/TechMeetupUY/landing2014"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de la TechMeetup 2014 (código en GitHub)",
+        "url": "https://github.com/TechMeetupUY/landing2014/blob/HEAD/src/frontend/index.php"
+      },
+      {
+        "label": "Oradores y sponsors de la v2014 (data.php)",
+        "url": "https://github.com/TechMeetupUY/landing2014/blob/HEAD/src/frontend/data.php"
+      },
+      {
+        "label": "Workshops de la v2014 (workshops.php)",
+        "url": "https://github.com/TechMeetupUY/landing2014/blob/HEAD/src/frontend/workshops.php"
+      },
+      {
+        "label": "Lista de reproducción v2014 en YouTube (meetupuy)",
+        "url": "https://www.youtube.com/playlist?list=PLgJwmkWpD_oO4aE3AIKdE9D5HtC1lavzo"
+      }
+    ]
+  },
+  "conf:jsconfuy:2015-04-24": {
+    "talks": [
+      {
+        "title": "Keynote: Build Your Own Bootstrap"
+      },
+      {
+        "title": "Sass Maps: working with responsive breakpoints."
+      },
+      {
+        "title": "Taller: WebSockets for Real - Real Time"
+      },
+      {
+        "title": "Getting over Moore's Law: Parallelization using JavaScript in the browser"
+      },
+      {
+        "title": "Descentralizing the web: the REAL backendless apps"
+      },
+      {
+        "title": "Patterns for Growth and Scale"
+      },
+      {
+        "title": "Support an Army"
+      },
+      {
+        "title": "Taller: Meteor. Isomorphic JS, the easy way"
+      },
+      {
+        "title": "High Performance in the Critical Rendering Path"
+      },
+      {
+        "title": "To 3D and beyond: WebGL & WebVR for fun and profit"
+      },
+      {
+        "title": "Gulp JS"
+      },
+      {
+        "title": "Taller: Node and the Internet of Things"
+      },
+      {
+        "title": "JavaScript ♥ Unicode"
+      },
+      {
+        "title": "The awesomeness of Angular 2"
+      },
+      {
+        "title": "Functional reactive programming for web apps"
+      },
+      {
+        "title": "Keynote: Flux in large applications"
+      },
+      {
+        "title": "Keynote: The offline distributed web"
+      },
+      {
+        "title": "Taller: Ember bootcamp: create your first Ember app!"
+      },
+      {
+        "title": "Recreating a dialup modem in JavaScript"
+      },
+      {
+        "title": "OSX Automation using JavaScript"
+      },
+      {
+        "title": "Signal Processing with JavaScript"
+      },
+      {
+        "title": "Writing a MongoDB Shell in NodeJS"
+      },
+      {
+        "title": "Say my name (JavaScript)"
+      },
+      {
+        "title": "ES6 in production"
+      },
+      {
+        "title": "Taller: Hybrid Apps with Ionic Framework"
+      },
+      {
+        "title": "When <<Inheritance>> is not enough. <<Mixins>> and others ways to reuse code."
+      },
+      {
+        "title": "Enabling developers to build next-generation app the easy way"
+      },
+      {
+        "title": "JavaScript Transducers"
+      },
+      {
+        "title": "Taller: WebGL and Three.js"
+      },
+      {
+        "title": "TypeScript and the JavaScript of tomorrow"
+      },
+      {
+        "title": "Reactive Programming at Netflix"
+      },
+      {
+        "title": "Keynote: io.js: The Future of Node"
+      }
+    ],
+    "venue": "Auditorio de la Torre de las Telecomunicaciones (Antel)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20151215015426/http://2015.jsconf.uy/"
+      },
+      {
+        "label": "Agenda (archivada)",
+        "url": "https://web.archive.org/web/20151217081750/http://2015.jsconf.uy/schedule"
+      }
+    ],
+    "sources": [
+      {
+        "label": "JSConf Uruguay 2015 · Sitio oficial (Wayback Machine)",
+        "url": "https://web.archive.org/web/20151215015426/http://2015.jsconf.uy/"
+      },
+      {
+        "label": "JSConf Uruguay 2015 · Schedule (Wayback Machine)",
+        "url": "https://web.archive.org/web/20151217081750/http://2015.jsconf.uy/schedule"
+      }
+    ]
+  },
+  "conf:netconf-uy:2015-09-30": {
+    "venue": "Auditorio Antel, Torre de las Telecomunicaciones (workshops en Infocorp)",
+    "city": "Montevideo",
+    "talks": [
+      {
+        "title": "Keynote: Microsoft Development platform hoy",
+        "video": "https://www.youtube.com/watch?v=aTsjZruOLd0"
+      },
+      {
+        "title": ".NET Multiplataforma (Linux y Mac OS)",
+        "video": "https://www.youtube.com/watch?v=qBD4jR32CeA"
+      },
+      {
+        "title": "Building Reactive Services using Functional Programming",
+        "video": "https://www.youtube.com/watch?v=l1tZ8She768",
+        "slides": "https://github.com/rachelreese/Current-Talks/tree/master/Reactive%20Services"
+      },
+      {
+        "title": "Single Page Apps con AngularJS y WebAPI"
+      },
+      {
+        "title": "ÁNIMA, una nueva propuesta de formación tecnológica para jóvenes",
+        "video": "https://www.youtube.com/watch?v=5CrB5j4Fd_Y"
+      },
+      {
+        "title": "Stairway to heaven, hybrid environments with SharePoint Server 2016"
+      },
+      {
+        "title": "Construyendo cosas que valen la pena"
+      },
+      {
+        "title": "Understanding Xamarin Development"
+      },
+      {
+        "title": "¿Cómo es un desarrollador ágil \"full stack\"?",
+        "slides": "http://www.slideshare.net/kleer_la/como-es-un-desarrollador-agil-full-stack"
+      },
+      {
+        "title": "Universal Windows Platform: Programming for everything"
+      },
+      {
+        "title": "Keynote: Women in Tech"
+      },
+      {
+        "title": "Dev/Ops on the cloud with Microsoft Azure"
+      },
+      {
+        "title": "Azure, Internet of Things and BBQ"
+      },
+      {
+        "title": "Machine Learning: buscándole el sentido a nuestros datos con Microsoft Azure"
+      },
+      {
+        "title": "C# 6: ¿qué hay de nuevo?"
+      },
+      {
+        "title": "Team Building: comentarios y técnicas para formar un gran equipo de trabajo",
+        "slides": "http://www.slideshare.net/mezquerra2/net-conf-uy-2015-team-building"
+      },
+      {
+        "title": "The dirty secrets of building large, highly available, scalable HTTP APIs",
+        "slides": "https://github.com/dschenkelman/api-secrets-talk"
+      },
+      {
+        "title": "Age of Azure: Machine Learning Revolution"
+      },
+      {
+        "title": "Building Awesome Native Apps with C# (Xamarin & Universal Apps)"
+      },
+      {
+        "title": "How we use Hadoop and R to crack complex problems of IoT, Agriculture, Mining and Smart Cities in Chile"
+      },
+      {
+        "title": "Get the Best of Web Technologies and Native Features with Apache Cordova and Visual Studio"
+      },
+      {
+        "title": "Workshop: SOLID principles code kata"
+      },
+      {
+        "title": "Workshop: Azure Mobile Services Jumpstart"
+      },
+      {
+        "title": "Workshop: Type Provider Treasure Hunt Dojo",
+        "slides": "https://github.com/rachelreese/Current-Talks/tree/master/TypeProviderTrasureHunt-Dojo-Slides"
+      },
+      {
+        "title": "Workshop: Desarrollo de aplicaciones para Windows 10"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/5CrB5j4Fd_Y/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=5CrB5j4Fd_Y"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/aTsjZruOLd0/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=aTsjZruOLd0"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/l1tZ8She768/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=l1tZ8She768"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/qBD4jR32CeA/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=qBD4jR32CeA"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20160512094253/http://netconf.uy/en/2015"
+      },
+      {
+        "label": "Videos de las charlas",
+        "url": "https://www.youtube.com/playlist?list=PLX15MdVP0ce9Shi4plbT0o7p1lAQsYVpz"
+      },
+      {
+        "label": "Resumen del evento en video",
+        "url": "https://www.youtube.com/watch?v=EL9NmwVwW5M"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de .NET Conf UY v2015 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20160512094253/http://netconf.uy/en/2015"
+      },
+      {
+        "label": "Universidad ORT: El mayor evento sobre tecnologías Microsoft en Uruguay",
+        "url": "https://www.ort.edu.uy/en/news/el-mayor-evento-sobre-tecnologias-microsoft-en-uruguay-30346"
+      },
+      {
+        "label": "YouTube: lista .NET Conf UY v2015",
+        "url": "https://www.youtube.com/playlist?list=PLX15MdVP0ce9Shi4plbT0o7p1lAQsYVpz"
+      }
+    ]
+  },
+  "conf:agiles-latam:2015-10-22": {
+    "talks": [
+      {
+        "title": "Friction (keynote)"
+      },
+      {
+        "title": "Hackeando la cultura para gestionar el cambio",
+        "video": "https://www.youtube.com/watch?v=W6U9LAqnMCs",
+        "slides": "https://es.slideshare.net/slideshow/hackeando-la-cultura-para-gestionar-el-cambio-en-la-empresa/54272798"
+      },
+      {
+        "title": "En busca de la Agilidad Esencial"
+      },
+      {
+        "title": "¿Qué tienen en común Plan Ceibal y Lean Management? (keynote)"
+      },
+      {
+        "title": "Fábrica de tecnología y cultura empresarial"
+      },
+      {
+        "title": "El último keynote que deberías escuchar (si todo sale bien)"
+      }
+    ],
+    "attendance": "entradas agotadas (los organizadores anunciaban más de 400 asistentes)",
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20151006133251/http://agiles2015.agiles.org/es/"
+      },
+      {
+        "label": "Agenda completa en Sched",
+        "url": "https://viiijornadaslatinoamericana2015.sched.com/"
+      },
+      {
+        "label": "Video: «Hackeando la cultura para gestionar el cambio»",
+        "url": "https://www.youtube.com/watch?v=W6U9LAqnMCs"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de Ágiles 2015 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20151006133251/http://agiles2015.agiles.org/es/"
+      },
+      {
+        "label": "«Publicamos la Agenda!» (Wayback Machine)",
+        "url": "https://web.archive.org/web/2015/http://agiles2015.agiles.org/es/?page_id=1943"
+      },
+      {
+        "label": "Noticias de Ágiles 2015 (Wayback Machine)",
+        "url": "https://web.archive.org/web/2016/http://agiles2015.agiles.org/es/?cat=3"
+      },
+      {
+        "label": "Agenda en Sched",
+        "url": "https://viiijornadaslatinoamericana2015.sched.com/"
+      },
+      {
+        "label": "AGESIC, Resolución N° 11/015",
+        "url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/institucional/normativa/resolucion-n-11015-20052015-cdh"
+      },
+      {
+        "label": "INVAP en las VIII Jornadas Latinoamericanas de Metodologías Ágiles",
+        "url": "https://www.invap.com.ar/en/invap-took-part-in-the-viii-latin-american-conference-on-agile-methodologies/"
+      }
+    ]
+  },
+  "conf:jsconfuy:2016-04-15": {
+    "talks": [
+      {
+        "title": "The !future of Javascript"
+      },
+      {
+        "title": "Let’s talk about MIDI"
+      },
+      {
+        "title": "Taller: React Native 101"
+      },
+      {
+        "title": "Cross-Platform Desktop Apps using Electron"
+      },
+      {
+        "title": "Effective JavaScript Debugging with Chrome’s Developer Tools"
+      },
+      {
+        "title": "Lateralus: A distributed relay system in JavaScript"
+      },
+      {
+        "title": "Real time front-end alchemy"
+      },
+      {
+        "title": "Taller: Angular 2.0"
+      },
+      {
+        "title": "Why Johnny can't collect browser errors"
+      },
+      {
+        "title": "Taking on Genetically Evolving Cellular Automata with JavaScript"
+      },
+      {
+        "title": "OpenComponents as microservices in the front-end world"
+      },
+      {
+        "title": "Keynote: Programming The JavaScript Future"
+      },
+      {
+        "title": "Keynote: Design Decisions in jspm"
+      },
+      {
+        "title": "Taller: Ember 2.0"
+      },
+      {
+        "title": "Statistical Programming with JavaScript"
+      },
+      {
+        "title": "elm => javascript, How to Enjoy Functional Programming in ES5"
+      },
+      {
+        "title": "Building Graphical Command Line Applications in JavaScript"
+      },
+      {
+        "title": "Scientific computing with JavaScript"
+      },
+      {
+        "title": "Taller: Create an app using Electron"
+      },
+      {
+        "title": "Isomorphic Universal Javascript"
+      },
+      {
+        "title": "Code at the Speed of Light: Content Delivery Networks for JavaScripters"
+      },
+      {
+        "title": "Taller: Performance testing and optimization"
+      },
+      {
+        "title": "Web Compatible JavaScript and CSS"
+      },
+      {
+        "title": "ReactJS: Tips and Tricks to create accessible SVG components"
+      },
+      {
+        "title": "Node.js Releases, how do they work?"
+      },
+      {
+        "title": "Keynote: How the Node Project Works"
+      }
+    ],
+    "venue": "Auditorio de la Torre de las Telecomunicaciones (Antel), Guatemala 1075",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20160401/https://jsconf.uy/"
+      },
+      {
+        "label": "Agenda (archivada)",
+        "url": "https://web.archive.org/web/20160529041745/https://jsconf.uy/schedule"
+      }
+    ],
+    "sources": [
+      {
+        "label": "JSConf Uruguay 2016 · Sitio oficial (Wayback Machine)",
+        "url": "https://web.archive.org/web/20160401/https://jsconf.uy/"
+      },
+      {
+        "label": "JSConf Uruguay 2016 · Schedule (Wayback Machine)",
+        "url": "https://web.archive.org/web/20160529041745/https://jsconf.uy/schedule"
+      },
+      {
+        "label": "Blog personal · In Uruguay",
+        "url": "https://soledadpenades.com/posts/2016/in-uruguay/"
+      }
+    ]
+  },
+  "conf:startup-weekend-punta-del-este:2016-05-06": {
+    "venue": "StartUp M3 (cowork), Puerto de Punta del Este",
+    "photos": [
+      {
+        "src": "https://cms.puntadelesteinternacional.com/wp-content/uploads/2016/05/startup1.jpg",
+        "by": "PuntaDelEsteInternacional.com",
+        "source": "Sitio de PuntaDelEsteInternacional.com",
+        "page": "https://puntadelesteinternacional.com/primer-startup-weekend-en-punta-del-este"
+      }
+    ],
+    "links": [
+      {
+        "label": "Presentación del evento (PDF, Facultad de Ingeniería)",
+        "url": "https://www.fing.edu.uy/sites/default/files/noticias/2016/3/25262/Presentacion%20START%20UP%20WEEKEND%20-%20FIN%20DE%20SEMANA%20EMPRENDEDOR%20ESTE%202016.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Facultad de Ingeniería (UdelaR): «Startup Weekend de Región Este»",
+        "url": "https://www.fing.edu.uy/es/noticias/area-de-comunicaci%C3%B3n/startup-weekend-de-regi%C3%B3n-este"
+      },
+      {
+        "label": "Vamos el Este: presentación del Startup Weekend Este 2016 (PDF)",
+        "url": "https://www.fing.edu.uy/sites/default/files/noticias/2016/3/25262/Presentacion%20START%20UP%20WEEKEND%20-%20FIN%20DE%20SEMANA%20EMPRENDEDOR%20ESTE%202016.pdf"
+      },
+      {
+        "label": "CCI: «Primer Startup Weekend de la Región Este»",
+        "url": "https://www.cci.edu.uy/node/175"
+      },
+      {
+        "label": "PuntaDelEsteInternacional.com: «Primer Startup Weekend en Punta del Este»",
+        "url": "https://puntadelesteinternacional.com/primer-startup-weekend-en-punta-del-este"
+      }
+    ]
+  },
+  "conf:startup-weekend-montevideo:2016-07-22": {
+    "attendance": "más de 60 emprendedores, 16 coaches y dos facilitadores",
+    "venue": "Incubadora Ingenio, Edificio Los Naranjos, Parque Tecnológico del LATU (Av. Italia 6201)",
+    "links": [
+      {
+        "label": "Página del evento en Techstars (archivada)",
+        "url": "https://web.archive.org/web/20200201185721/https://communities.techstars.com/uruguay/montevideo/startup-weekend/9338"
+      },
+      {
+        "label": "Crónica de CUTI: SparKids, el proyecto más destacado",
+        "url": "https://cuti.org.uy/institucionales/sparkids-fue-el-proyecto-mas-destacado-del-startup-weekend-montevideo-2016/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI — Sparkids fue el proyecto más destacado del Startup Weekend Montevideo 2016",
+        "url": "https://cuti.org.uy/institucionales/sparkids-fue-el-proyecto-mas-destacado-del-startup-weekend-montevideo-2016/"
+      },
+      {
+        "label": "Techstars — Startup Weekend Montevideo, 22 al 24 de julio de 2016 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20200201185721/https://communities.techstars.com/uruguay/montevideo/startup-weekend/9338"
+      },
+      {
+        "label": "CUTI — Startup Weekend Montevideo (convocatoria 2016)",
+        "url": "https://cuti.org.uy/noticias/de-interes/startup-weekend-montevideo/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://cuti.org.uy/wp-content/uploads/2020/12/dsc-1240.jpg",
+        "by": "CUTI",
+        "source": "Sitio de CUTI",
+        "page": "https://cuti.org.uy/institucionales/sparkids-fue-el-proyecto-mas-destacado-del-startup-weekend-montevideo-2016/"
+      }
+    ]
+  },
+  "conf:girls-in-tech-uruguay:2016-09-08": {
+    "links": [
+      {
+        "label": "Nota de El Observador (convocatoria)",
+        "url": "https://www.elobservador.com.uy/nota/hackaton-para-despertar-el-espiritu-emprendedor-en-adolescentes-201682418300"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador — Hackatón para despertar el espíritu emprendedor en adolescentes (24/8/2016)",
+        "url": "https://www.elobservador.com.uy/nota/hackaton-para-despertar-el-espiritu-emprendedor-en-adolescentes-201682418300"
+      },
+      {
+        "label": "CUTI — Hackatón para despertar el espíritu emprendedor en adolescentes",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/hackaton-para-despertar-el-espiritu-emprendedor-en-adolescentes/"
+      },
+      {
+        "label": "CUTI — Llegó Girls in Tech a Uruguay (3/3/2016)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/llego-girls-in-tech-a-uruguay/"
+      }
+    ]
+  },
+  "conf:netconf-uy:2016-09-29": {
+    "venue": "Auditorio de las Telecomunicaciones, Antel",
+    "city": "Montevideo",
+    "talks": [
+      {
+        "title": "Keynote: El futuro que es hoy"
+      },
+      {
+        "title": "Hololens para proyectos de educación militar"
+      },
+      {
+        "title": "Un paseo por Azure Search"
+      },
+      {
+        "title": "Transform your Startup into an Exponential Organization through the power of Azure and IoT"
+      },
+      {
+        "title": "Cognitive Services: Creando aplicaciones mas inteligentes y atractivas"
+      },
+      {
+        "title": "Industria 4.0: ¿La revolución de las maquinas o de la información?"
+      },
+      {
+        "title": "My business 365: productivity and enterprise mobility"
+      },
+      {
+        "title": "Conociendo TypeScript"
+      },
+      {
+        "title": "The Future of C#"
+      },
+      {
+        "title": "Performance en la nube"
+      },
+      {
+        "title": "Construye tu propio Chat Bot"
+      },
+      {
+        "title": "Introducción al desarrollo de aplicaciones en Xamarin"
+      },
+      {
+        "title": "Controlando Robots y dispositivos con Azure IoT Hub"
+      },
+      {
+        "title": "Creando una SPA con Angular 2 y ASP.NET Core"
+      },
+      {
+        "title": "Machine Learning en Azure y SQL 2016"
+      },
+      {
+        "title": "Azure Stream Analytics: Análisis de datos en tiempo real"
+      },
+      {
+        "title": "¿Estamos preparados para la economía digital?"
+      },
+      {
+        "title": "Programando con Hololens"
+      },
+      {
+        "title": "Recorriendo SQL 2016"
+      },
+      {
+        "title": "Let's microservice all the things"
+      },
+      {
+        "title": "Modern day C# development in Visual Studio \"15\""
+      },
+      {
+        "title": "DevOps, PowerShell and Windows containers"
+      },
+      {
+        "title": "Redes Sociales Corporativas, en la tierra como en la nube"
+      },
+      {
+        "title": "Política en Uruguay: entendiendo el juego con Analytics y Computación Cognitiva"
+      },
+      {
+        "title": "Big data en Azure: Azure Data Lake"
+      },
+      {
+        "title": "Power BI in Action"
+      },
+      {
+        "title": "Ánima - Be someone's StackOverflow"
+      },
+      {
+        "title": "Docker for People Who Think Docker Is This Weird Linux Thing That Doesn't Impact Them"
+      },
+      {
+        "title": "Cómo asegurar la performance de aplicaciones móviles tanto en el device como en el servidor"
+      },
+      {
+        "title": "Xamarin Forms: Máximizando la productividad del desarrollo móvil"
+      },
+      {
+        "title": "Desarrollo de aplicaciones en plataformas no Microsoft"
+      },
+      {
+        "title": "Que es ASP.NET Core 1.0, y por que lo necesitamos"
+      },
+      {
+        "title": "Serverless computing con Azure Functions"
+      },
+      {
+        "title": "Workshop: Prototipado de aplicaciones Moviles con Xamarin Forms"
+      },
+      {
+        "title": "Workshop: EmberJS and .NET Core from scratch"
+      },
+      {
+        "title": "Workshop: Ruby on Rails en Azure"
+      },
+      {
+        "title": "Workshop: IoT para principiantes: Mis primeros pasos con Arduino"
+      },
+      {
+        "title": "Workshop: ASP.NET & ReactJS"
+      },
+      {
+        "title": "Workshop: Build more reliable and scalable .NET systems"
+      },
+      {
+        "title": "Workshop: Introducción a ASP.NET Core con Angular 2"
+      },
+      {
+        "title": "Workshop: Developing Universal Windows Platform Apps"
+      },
+      {
+        "title": "Workshop: Building C# Analyzers and Quick Fixes with \"Roslyn\""
+      },
+      {
+        "title": "Workshop: ASP.NET Core 1.0 en linux"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20161004150733/http://netconf.uy/es/2016/Index"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de .NET Conf UY v2016 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20161004150733/http://netconf.uy/es/2016/Index"
+      },
+      {
+        "label": "CUTI: el mayor foro sobre tecnologías de Microsoft de Sudamérica",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/mayor-foro-sobre-tecnologias-de-microsoft-de-sudamerica/"
+      }
+    ]
+  },
+  "meetup:234592932": {
+    "venue": "La Chopería, 21 de Setiembre 2650",
+    "rsvps": 27,
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/reactjs-uruguay/events/234592932/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: Learn and share React experiences (17/11/2016)",
+        "url": "https://www.meetup.com/reactjs-uruguay/events/234592932/"
+      },
+      {
+        "label": "Meetup: eventos pasados de ReactJS Uruguay",
+        "url": "https://www.meetup.com/reactjs-uruguay/events/past/"
+      },
+      {
+        "label": "Sitio de ReactJS Uruguay (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190825013332/https://reactjsuy.now.sh/"
+      }
+    ]
+  },
+  "github:js-uy/newsletter:2017-06-15:reactjs-uruguay-meetup": {
+    "venue": "Ingenious Softworks, Plaza Cagancha 1335 of. 1002 (Torre Libertad)",
+    "city": "Montevideo",
+    "rsvps": 30,
+    "talks": [
+      {
+        "title": "Redux"
+      },
+      {
+        "title": "Sagas"
+      },
+      {
+        "title": "Novedades del mes"
+      }
+    ],
+    "links": [
+      {
+        "label": "Evento en Meetup",
+        "url": "https://www.meetup.com/reactjs-uruguay/events/240845248/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: Learn and share React experiences (22/06/2017)",
+        "url": "https://www.meetup.com/reactjs-uruguay/events/240845248/"
+      },
+      {
+        "label": "js.uy newsletter, issue #2 (junio 2017)",
+        "url": "https://github.com/js-uy/newsletter/blob/HEAD/_posts/2017-06-01-issue-2.md"
+      },
+      {
+        "label": "js.uy newsletter, issue #3 (julio 2017)",
+        "url": "https://github.com/js-uy/newsletter/blob/HEAD/_posts/2017-07-01-issue-3.md"
+      }
+    ]
+  },
+  "conf:startup-weekend-montevideo:2017-07-28": {
+    "venue": "Incubadora Ingenio, Edificio Los Naranjos, Parque Tecnológico del LATU (Av. Italia 6201)",
+    "links": [
+      {
+        "label": "Página del evento en Techstars (archivada)",
+        "url": "https://web.archive.org/web/20170812234857/https://communities.techstars.com/uruguay/montevideo/startup-weekend/10905"
+      },
+      {
+        "label": "Crónica del LATU",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-montevideo-2017"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LATU — Startup Weekend Montevideo 2017 (crónica)",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-montevideo-2017"
+      },
+      {
+        "label": "LATU — Startup Weekend Montevideo 2017: un fin de semana para convertir ideas en negocios",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-montevideo-2017-un-fin-de-semana-para-convertir-ideas-en-negocios"
+      },
+      {
+        "label": "Techstars — Startup Weekend Montevideo, 28 al 30 de julio de 2017 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20170812234857/https://communities.techstars.com/uruguay/montevideo/startup-weekend/10905"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://images.prismic.io/latu/2efed75e-5046-42fd-8fb4-3b49be50043c_swmvd2017.jpg?auto=compress,format",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-montevideo-2017"
+      }
+    ]
+  },
+  "conf:startup-weekend-punta-del-este:2018-05-04": {
+    "venue": "Startup Cowork Café, calle 18 esquina calle 28, Punta del Este",
+    "city": "Punta del Este",
+    "photos": [
+      {
+        "src": "https://www.uruguayemprendedor.uy/uploads/evento/8a3ed4529fb4d6395570a681ba35a1ed37aa2506.jpg",
+        "by": "Startup Weekend Punta del Este",
+        "source": "Sitio de Uruguay Emprendedor",
+        "page": "https://www.uruguayemprendedor.uy/evento/startup-weekend-punta-del-este-1/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en Techstars (archivada)",
+        "url": "https://web.archive.org/web/20190916064502/http://communities.techstars.com/uruguay/este/startup-weekend/12741"
+      },
+      {
+        "label": "Ficha en Uruguay Emprendedor",
+        "url": "https://www.uruguayemprendedor.uy/evento/startup-weekend-punta-del-este-1/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Techstars — Startup Weekend Punta del Este, 4 al 6 de mayo de 2018 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190916064502/http://communities.techstars.com/uruguay/este/startup-weekend/12741"
+      },
+      {
+        "label": "Uruguay Emprendedor — Startup Weekend Punta del Este",
+        "url": "https://www.uruguayemprendedor.uy/evento/startup-weekend-punta-del-este-1/"
+      }
+    ]
+  },
+  "conf:startup-weekend-montevideo:2018-05-11": {
+    "venue": "Incubadora Ingenio, Edificio Los Naranjos, Parque Tecnológico del LATU (Av. Italia 6201)",
+    "links": [
+      {
+        "label": "Página del evento en Techstars (archivada)",
+        "url": "https://web.archive.org/web/20180706062104/http://communities.techstars.com/uruguay/montevideo/startup-weekend/12930"
+      },
+      {
+        "label": "Crónica en CUTI",
+        "url": "https://cuti.org.uy/noticias/de-interes/startup-weekend-montevideo-2018/"
+      },
+      {
+        "label": "Crónica y fotos del LATU",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LATU — Startup Weekend 2018",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      },
+      {
+        "label": "CUTI — Startup weekend Montevideo 2018 (fuente: Uruguay Emprendedor)",
+        "url": "https://cuti.org.uy/noticias/de-interes/startup-weekend-montevideo-2018/"
+      },
+      {
+        "label": "Techstars — Startup Weekend Montevideo, 11 al 13 de mayo de 2018 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20180706062104/http://communities.techstars.com/uruguay/montevideo/startup-weekend/12930"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://images.prismic.io/latu/e400a76d-d3a8-4b12-b149-1b1374a7cae4_DSC_1185.jpeg?auto=compress,format&w=1600",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      },
+      {
+        "src": "https://images.prismic.io/latu/b4cbe4fb-106a-4961-bc9f-8c033632e4be_DSC_0939.jpg?auto=compress,format&w=1600",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-2018",
+        "banner": true
+      },
+      {
+        "src": "https://images.prismic.io/latu/aecd4653-7da6-4ee3-97c6-72260eb5de3f_DSC_0994-copia.jpg?auto=compress,format&w=1600",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      },
+      {
+        "src": "https://images.prismic.io/latu/53e7544c-bce3-4ada-8b81-e09222a02edb_DSC_1056.jpg?auto=compress,format&w=1600",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      },
+      {
+        "src": "https://images.prismic.io/latu/3e321389-08d0-4bbb-a81b-96cfa038d36d_DSC_1136.jpg?auto=compress,format&w=1600",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      },
+      {
+        "src": "https://images.prismic.io/latu/01a6d5ff-3c99-43a6-af7e-fa1ebcca39f0_DSC_1183.jpg?auto=compress,format&w=1600",
+        "by": "LATU",
+        "source": "Sitio del LATU",
+        "page": "https://www.latu.org.uy/noticias/startup-weekend-2018"
+      }
+    ]
+  },
+  "conf:startup-weekend-fray-bentos:2018-07-27": {
+    "venue": "ITR Suroeste (UTEC), Barrio Anglo, Fray Bentos",
+    "city": "Fray Bentos",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/8o-at0isjuw/maxresdefault.jpg",
+        "by": "UTEC - Universidad Tecnológica",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=8o-at0isjuw"
+      },
+      {
+        "src": "https://www.uruguayemprendedor.uy/uploads/evento/9ffe38976d4ab41d5a39a0ce0e947fc3cfb21489.jpg",
+        "by": "Startup Weekend Fray Bentos",
+        "source": "Sitio de Uruguay Emprendedor",
+        "page": "https://www.uruguayemprendedor.uy/evento/startup-weekend-fray-bentos/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en Techstars (archivada)",
+        "url": "https://web.archive.org/web/20180716125249/http://communities.techstars.com/uruguay/fray-bentos-uruguay/startup-weekend/13223"
+      },
+      {
+        "label": "Ficha en Uruguay Emprendedor",
+        "url": "https://www.uruguayemprendedor.uy/evento/startup-weekend-fray-bentos/"
+      },
+      {
+        "label": "Video resumen de la UTEC",
+        "url": "https://www.youtube.com/watch?v=8o-at0isjuw"
+      },
+      {
+        "label": "Nota del LATU",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-por-primera-vez-en-fray-bentos"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay Emprendedor — Startup Weekend Fray Bentos",
+        "url": "https://www.uruguayemprendedor.uy/evento/startup-weekend-fray-bentos/"
+      },
+      {
+        "label": "Techstars — Startup Weekend Fray Bentos, 27 al 29 de julio de 2018 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20180716125249/http://communities.techstars.com/uruguay/fray-bentos-uruguay/startup-weekend/13223"
+      },
+      {
+        "label": "LATU — Startup Weekend por primera vez en Fray Bentos",
+        "url": "https://www.latu.org.uy/noticias/startup-weekend-por-primera-vez-en-fray-bentos"
+      },
+      {
+        "label": "UTEC en YouTube — StartUp Weekend FB 2018",
+        "url": "https://www.youtube.com/watch?v=8o-at0isjuw"
+      },
+      {
+        "label": "Startup Weekend UY (@swmontevideo) en X",
+        "url": "https://x.com/swmontevideo"
+      }
+    ]
+  },
+  "conf:netconf-uy:2018-11-15": {
+    "venue": "Auditorio Antel",
+    "city": "Montevideo",
+    "talks": [
+      {
+        "title": "Keynote: Cómo podemos generar más talento en TI? Cómo mejorar la cultura emprendedora? Por qué esto es importante?",
+        "video": "https://www.youtube.com/watch?v=crbYbXJ8__w"
+      },
+      {
+        "title": "Migrating Legacy Applications to the Cloud",
+        "video": "https://www.youtube.com/watch?v=GDkI2mg7FxU"
+      },
+      {
+        "title": "Microsoft Bizz Apps",
+        "video": "https://www.youtube.com/watch?v=EALnCtLooks"
+      },
+      {
+        "title": "Google Home meets .NET containers",
+        "video": "https://www.youtube.com/watch?v=KzsDd_dAA4M"
+      },
+      {
+        "title": "Adding Augmented Reality to your Xamarin App",
+        "video": "https://www.youtube.com/watch?v=bJ5tJqjHocE"
+      },
+      {
+        "title": "Event Driven Architecture – Enabling Microservices",
+        "video": "https://www.youtube.com/watch?v=LgfmyoyVSLg"
+      },
+      {
+        "title": "Programación de Sistemas con Rust",
+        "video": "https://www.youtube.com/watch?v=IDpe6k_IIfU"
+      },
+      {
+        "title": "Handling Real Time Analytics Scenarios: IoT + Power BI",
+        "video": "https://www.youtube.com/watch?v=PxmbO69aOfA"
+      },
+      {
+        "title": "Conocé HTTP/2",
+        "video": "https://www.youtube.com/watch?v=M2YdeviNidU"
+      },
+      {
+        "title": "Introducing Dapps: Blockchain in your fingertips",
+        "video": "https://www.youtube.com/watch?v=owdqh9GdbKA"
+      },
+      {
+        "title": "Integrá fácilmente login social con Azure B2C y .NET",
+        "video": "https://www.youtube.com/watch?v=aDIzh3TsZZU"
+      },
+      {
+        "title": "Guía de supervivencia mobile para el desarrollador .NET",
+        "video": "https://www.youtube.com/watch?v=U3cCZVcATmM"
+      },
+      {
+        "title": "Inteligencia Artificial y el desarrollo de software",
+        "video": "https://www.youtube.com/watch?v=WN7z7GE-j4c"
+      },
+      {
+        "title": "Human hacking",
+        "video": "https://www.youtube.com/watch?v=Jey0skoG0MU"
+      },
+      {
+        "title": "Diseño guiado por el dominio",
+        "video": "https://www.youtube.com/watch?v=sQw5vnjdLok"
+      },
+      {
+        "title": "Istio Service Mesh",
+        "video": "https://www.youtube.com/watch?v=sh0F7FMFVSI"
+      },
+      {
+        "title": "Azure DevTest Labs: un espacio ideal para equipos de Desarrollo",
+        "video": "https://www.youtube.com/watch?v=EyVKF-o32ao"
+      },
+      {
+        "title": "Keynote: Reflexiones sobre el impacto de la Disrupción Tecnológica",
+        "video": "https://www.youtube.com/watch?v=fr3wLg1cIPE"
+      },
+      {
+        "title": "Microsoft Machine Learning",
+        "video": "https://www.youtube.com/watch?v=ofgyz9MsYp0"
+      },
+      {
+        "title": "Azure DevOps Projects: equipos de trabajo ágiles sobre una plataforma robusta",
+        "video": "https://www.youtube.com/watch?v=Qw_V1RCgCU8"
+      },
+      {
+        "title": "Cómputo en la nube, diferentes sabores para todas nuestras necesidades",
+        "video": "https://www.youtube.com/watch?v=ZEPngBVAbIw"
+      },
+      {
+        "title": "Messaging in Azure",
+        "video": "https://www.youtube.com/watch?v=lWBlDiTUWyI"
+      },
+      {
+        "title": "Why not F#?",
+        "video": "https://www.youtube.com/watch?v=neAN0aTW1uA"
+      },
+      {
+        "title": "Usabilidad: El Software, como la comida, entra por los ojos",
+        "video": "https://www.youtube.com/watch?v=LXa-mTeCGFQ"
+      },
+      {
+        "title": "Mobile Wars",
+        "video": "https://www.youtube.com/watch?v=DM3BuDGdIO4"
+      },
+      {
+        "title": "Containers everywhere!",
+        "video": "https://www.youtube.com/watch?v=7r639oKPT_Y"
+      },
+      {
+        "title": "TypeScript ❤ ReactJS",
+        "video": "https://www.youtube.com/watch?v=P3CIalM0NG8"
+      },
+      {
+        "title": "Microservicios .NET: Arquitectura para Aplicaciones .NET Contenerizadas",
+        "video": "https://www.youtube.com/watch?v=EBVkRXAK70I"
+      },
+      {
+        "title": "Corriendo aplicaciones Go en Azure",
+        "video": "https://www.youtube.com/watch?v=gjZ9-tYLJ6w"
+      },
+      {
+        "title": "Infrastructure as Code on Azure",
+        "video": "https://www.youtube.com/watch?v=Skdq9gc_cyc"
+      },
+      {
+        "title": "Disaster Recovery Strategy for APIs - How to survive to Failures",
+        "video": "https://www.youtube.com/watch?v=o2KLO2cLgp4"
+      },
+      {
+        "title": "La evolucion de SQL Server como Servicio - SQL Azure Managed Instance",
+        "video": "https://www.youtube.com/watch?v=ViElbPAVxTk"
+      },
+      {
+        "title": "Conozca su nuevo entorno SQL Server-Linux",
+        "video": "https://www.youtube.com/watch?v=c1k2H-phzbA"
+      },
+      {
+        "title": "Workshop: Construyendo un BOT para Teams disponible con usuarios Dynamics 365"
+      },
+      {
+        "title": "Workshop: Develop your first web API for RSK"
+      },
+      {
+        "title": "Workshop: Kit de Supervivencia para el diseño de aplicaciones móviles"
+      },
+      {
+        "title": "Workshop: Introducción a Xamarin.Forms"
+      },
+      {
+        "title": "Workshop: Armando una solución de BI paso a paso"
+      },
+      {
+        "title": "Workshop: Azure Cloud Shell"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/fr3wLg1cIPE/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=fr3wLg1cIPE"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/KzsDd_dAA4M/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=KzsDd_dAA4M"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/Qw_V1RCgCU8/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=Qw_V1RCgCU8"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/IDpe6k_IIfU/maxresdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=IDpe6k_IIfU"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/PM5gSqx1LCM/hqdefault.jpg",
+        "by": ".NET Conf UY",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=PM5gSqx1LCM"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20190226100715/http://uy.netconf.global/en/2018/"
+      },
+      {
+        "label": "Videos de las charlas",
+        "url": "https://www.youtube.com/playlist?list=PLX15MdVP0ce--PxhtLJ8zPxNuXRV8E652"
+      },
+      {
+        "label": "Resumen del evento en video",
+        "url": "https://www.youtube.com/watch?v=PM5gSqx1LCM"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de .NET Conf UY v2018 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190226100715/http://uy.netconf.global/en/2018/"
+      },
+      {
+        "label": "YouTube: lista .NET Conf UY v2018",
+        "url": "https://www.youtube.com/playlist?list=PLX15MdVP0ce--PxhtLJ8zPxNuXRV8E652"
+      }
+    ]
+  },
+  "conf:khipu:2019-11-11": {
+    "attendance": "332 participantes de 13 países (1.030 postulaciones)",
+    "venue": "Facultad de Ingeniería, Universidad de la República",
+    "talks": [
+      {
+        "title": "Keynote: ML Challenges and Opportunities of Computational Behavioral Phenotyping in Developmental Health",
+        "video": "https://www.youtube.com/watch?v=KOK1-kmMk1E"
+      },
+      {
+        "title": "Machine Learning Fundamentals",
+        "video": "https://www.youtube.com/watch?v=mLmFhC2WsC8",
+        "slides": "https://drive.google.com/file/d/1j7lykMniKwBh1lQJFCbW77PjOQEaXqHM/view"
+      },
+      {
+        "title": "Deep Learning Fundamentals",
+        "video": "https://www.youtube.com/watch?v=ib_jKxUU-UQ"
+      },
+      {
+        "title": "Convolutional Neural Networks I",
+        "video": "https://www.youtube.com/watch?v=9TWz1NYBOss",
+        "slides": "https://drive.google.com/file/d/1DGQOyNvwUVC6BSQjNMdQJbTK3ys6b8BX/view"
+      },
+      {
+        "title": "Convolutional Neural Networks II",
+        "video": "https://www.youtube.com/watch?v=M7hbxCVNlVk",
+        "slides": "https://drive.google.com/file/d/1y24uU96D2OJq2IK9x6RGybJqDqiBqCqP/view"
+      },
+      {
+        "title": "Recurrent Neural Networks",
+        "video": "https://www.youtube.com/watch?v=XK0PaAu33FI",
+        "slides": "https://drive.google.com/file/d/1wo789FDt9-l8S2qhwQOoYV0TsKl17qho/view"
+      },
+      {
+        "title": "Machine Learning for Healthcare",
+        "video": "https://www.youtube.com/watch?v=tFoeK5sD7Rg"
+      },
+      {
+        "title": "Perspectives on AI",
+        "video": "https://www.youtube.com/watch?v=xhLPUMxB5i8"
+      },
+      {
+        "title": "Reinforcement Learning",
+        "video": "https://www.youtube.com/watch?v=ZU7MHDFyXpc",
+        "slides": "https://drive.google.com/file/d/1svTRtXbSTw-fa44YIbo97YliZmeFJ0ly/view"
+      },
+      {
+        "title": "Climate and Artificial Intelligence",
+        "video": "https://www.youtube.com/watch?v=FN8E_9AvUdc"
+      },
+      {
+        "title": "Robotics and Continuous Control",
+        "video": "https://www.youtube.com/watch?v=a8edFgaTs6s",
+        "slides": "https://drive.google.com/file/d/13Y2pdqCcd_iTrUEQDbDx3LddE0IkcLqE/view"
+      },
+      {
+        "title": "Causality and Generalization",
+        "video": "https://www.youtube.com/watch?v=eIGqUSBJEK4",
+        "slides": "https://drive.google.com/file/d/1IS26HUB20vDKuRGCUGGnukdMxqskRUJ9/view"
+      },
+      {
+        "title": "Modeling the Space of Natural Images: History and Applications",
+        "video": "https://www.youtube.com/watch?v=7DCatdBdGVk"
+      },
+      {
+        "title": "Microdata Anonymization for Learning Analytics",
+        "video": "https://www.youtube.com/watch?v=MzQtckMgy6o",
+        "slides": "https://drive.google.com/file/d/1pY-gdaEq3wBmXNwS7b2EYJBENT7xAJRH/view"
+      },
+      {
+        "title": "Privacy and Security in Machine Learning",
+        "video": "https://www.youtube.com/watch?v=zRBGYIOmKL4"
+      },
+      {
+        "title": "AlphaStar: StarCraft II using multi-agent RL",
+        "video": "https://www.youtube.com/watch?v=cBMjS6p2k44"
+      },
+      {
+        "title": "Machine Learning for Subsurface Characterization",
+        "video": "https://www.youtube.com/watch?v=wZa1O-Zd0fU",
+        "slides": "https://drive.google.com/file/d/1UsNufnYqJ2n340-7HoRw-a0yGj4vuqDc/view"
+      },
+      {
+        "title": "Deep Learning to Solve Challenging Problems",
+        "video": "https://www.youtube.com/watch?v=w0-AwmM_d1I",
+        "slides": "https://drive.google.com/file/d/1Xd40Wfw2iX3pE6EpR4Kq1-yCeWtuggI_/view"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2026/01/KHIPU-2019-group-photo.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/khipu-2019-group-photo/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2023/02/IMG_20191112_130826.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/img_20191112_130826/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2023/02/khipu2019_a.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/khipu2019_a/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2023/02/khipu2019_b.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/khipu2019_b/"
+      },
+      {
+        "src": "https://i0.wp.com/khipu.ai/wp-content/uploads/2023/02/khipu2019_c.jpg?fit=1024%2C768&ssl=1",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/khipu2019_c/"
+      },
+      {
+        "src": "https://i0.wp.com/khipu.ai/wp-content/uploads/2023/02/khipu_2019_stand_03.jpg?fit=1024%2C1024&ssl=1",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/khipu_2019_stand_03/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de KHIPU 2019",
+        "url": "https://khipu.ai/khipu2019/"
+      },
+      {
+        "label": "Programa, videos y slides",
+        "url": "https://khipu.ai/khipu2019/2019program/"
+      },
+      {
+        "label": "Informe de resultados (PDF, en inglés)",
+        "url": "https://khipu.ai/wp-content/uploads/2021/03/khipu_2019_report.pdf"
+      },
+      {
+        "label": "Videos de las charlas principales",
+        "url": "https://www.youtube.com/playlist?list=PL7_piSasXIU-lHScpZryqf51xHQK6ztiF"
+      },
+      {
+        "label": "Videos de la sesión AI for Social Good",
+        "url": "https://www.youtube.com/playlist?list=PL7_piSasXIU9b_GmfisOI0EBIcpqI7ZCN"
+      },
+      {
+        "label": "Videos de la sesión Advanced NLP",
+        "url": "https://www.youtube.com/playlist?list=PL7_piSasXIU_5jRRiPluFWMLRcnQ1Hzh9"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KHIPU 2019 — sitio oficial",
+        "url": "https://khipu.ai/khipu2019/"
+      },
+      {
+        "label": "KHIPU 2019 — videos y presentaciones",
+        "url": "https://khipu.ai/khipu2019/2019program/"
+      },
+      {
+        "label": "Strengthening Artificial Intelligence in Latin America — informe de KHIPU 2019 (PDF)",
+        "url": "https://khipu.ai/wp-content/uploads/2021/03/khipu_2019_report.pdf"
+      },
+      {
+        "label": "CUTI — KHIPU, Latin American Meeting in Artificial Intelligence",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/khipu-latin-american-meeting-in-artificial-intelligence/"
+      },
+      {
+        "label": "KHIPU AI en YouTube — Khipu 2019 main track",
+        "url": "https://www.youtube.com/playlist?list=PL7_piSasXIU-lHScpZryqf51xHQK6ztiF"
+      }
+    ]
+  },
+  "conf:latinr:2020-10-07": {
+    "talks": [
+      {
+        "title": "Learning without a net",
+        "slides": "https://alison.netlify.app/latinr-learn/#1"
+      },
+      {
+        "title": "Blogueo con R Markdown",
+        "video": "https://youtu.be/UYvSv8StDa8?t=800",
+        "slides": "https://bloguearrr.netlify.app/intro/slides/#/"
+      },
+      {
+        "title": "geouy: Acceso a las geometrías de Uruguay",
+        "slides": "https://github.com/LatinR/presentaciones-LatinR2020/blob/main/trabajos/LatinR2020_envio_7.pdf"
+      },
+      {
+        "title": "ReproHack: ¿Por qué es importante la reproducibilidad computacional?"
+      },
+      {
+        "title": "ReproHack: Contribuyendo al código libre en R"
+      },
+      {
+        "title": "ReproHack: Cómo escribir manuscritos reproducibles"
+      },
+      {
+        "title": "ReproHack: Reproducibilidad en torno a una aplicación web"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://2020.latinr.org/img/posts/reprohack_latinr.png",
+        "by": "LatinR",
+        "source": "Sitio de LatinR",
+        "page": "https://2020.latinr.org/blog/reprohack",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de LatinR 2020",
+        "url": "https://2020.latinr.org/"
+      },
+      {
+        "label": "Cronograma",
+        "url": "https://2020.latinr.org/cronograma/"
+      },
+      {
+        "label": "Charlas, trabajos y actas (GitHub)",
+        "url": "https://github.com/LatinR/presentaciones-LatinR2020"
+      },
+      {
+        "label": "Videos del ReproHack",
+        "url": "https://www.youtube.com/watch?v=TKhV3w467RI&list=PL9-E3cL2KgKliN3DFBWfUAUNXco_NOAMQ"
+      },
+      {
+        "label": "Talleres 2020",
+        "url": "https://github.com/LatinR/talleres-2020"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LatinR 2020 — sitio oficial",
+        "url": "https://2020.latinr.org/"
+      },
+      {
+        "label": "LatinR 2020 será virtual! (blog, 14/5/2020)",
+        "url": "https://2020.latinr.org/blog/virtual"
+      },
+      {
+        "label": "LatinR 2020 — Equipo organizador",
+        "url": "https://2020.latinr.org/equipo/"
+      },
+      {
+        "label": "LatinR 2020 — Cronograma",
+        "url": "https://2020.latinr.org/cronograma/"
+      },
+      {
+        "label": "ReproHack en LatinR 2020 (blog)",
+        "url": "https://2020.latinr.org/blog/reprohack"
+      },
+      {
+        "label": "GitHub · LatinR/presentaciones-LatinR2020",
+        "url": "https://github.com/LatinR/presentaciones-LatinR2020"
+      }
+    ]
+  },
+  "conf:agiles-latam:2020-11-08": {
+    "attendance": "2.078 asistentes (según BBVA, patrocinador)",
+    "links": [
+      {
+        "label": "Sitio oficial (archivado)",
+        "url": "https://web.archive.org/web/20201025044104/http://agiles2020.agiles.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio de Ágiles 2020 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20201025044104/http://agiles2020.agiles.org/"
+      },
+      {
+        "label": "«Ágiles 2020: conectando personas, lugares y experiencias» (Wayback Machine)",
+        "url": "https://web.archive.org/web/20201025055208/http://agiles2020.agiles.org/agiles-2020-conectando-personas-lugares-y-experiencias/"
+      },
+      {
+        "label": "BBVA: BBVA acompaña la transformación agile en Latinoamérica",
+        "url": "https://www.bbva.com/es/ar/innovacion/bbva-acompana-la-transformacion-agile-en-latinoamerica/"
+      }
+    ]
+  },
+  "conf:khipu:2023-03-06": {
+    "attendance": "más de 300 personas",
+    "talks": [
+      {
+        "title": "ML Fundamentals"
+      },
+      {
+        "title": "DL Fundamentals"
+      },
+      {
+        "title": "Computer Vision"
+      },
+      {
+        "title": "Research talk"
+      },
+      {
+        "title": "Natural Language Processing"
+      },
+      {
+        "title": "Large Multimodal Models"
+      },
+      {
+        "title": "Graph Neural Networks I"
+      },
+      {
+        "title": "Graph Neural Networks II"
+      },
+      {
+        "title": "Reinforcement Learning I"
+      },
+      {
+        "title": "Reinforcement Learning II"
+      },
+      {
+        "title": "Ethics and Fairness"
+      },
+      {
+        "title": "Generative Models"
+      },
+      {
+        "title": "Research talk: Optimal Transport"
+      },
+      {
+        "title": "Research talk"
+      },
+      {
+        "title": "Research talk"
+      },
+      {
+        "title": "Research talk"
+      },
+      {
+        "title": "Research talk: IA y cambio climático"
+      },
+      {
+        "title": "Keynote de cierre en el Teatro Solís",
+        "video": "https://www.youtube.com/watch?v=mPV8GuSGH8s"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2026/01/KHIPU-2023-group-photo.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/khipu-2023-group-photo/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2026/01/IMG_20230306_093721.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/img_20230306_093721/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2026/01/IMG_20230306_132310.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/img_20230306_132310/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2026/01/20230309-1924-001.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/20230309-1924-001/"
+      },
+      {
+        "src": "https://khipu.ai/wp-content/uploads/2026/01/IMG_20230305_170812.jpg",
+        "by": "KHIPU",
+        "source": "Sitio de KHIPU",
+        "page": "https://khipu.ai/img_20230305_170812/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de KHIPU 2023",
+        "url": "https://khipu.ai/khipu2023/"
+      },
+      {
+        "label": "Cronograma",
+        "url": "https://khipu.ai/khipu2023/khipu-2023-schedule/"
+      },
+      {
+        "label": "Videos de cada jornada",
+        "url": "https://khipu.ai/khipu2023/khipu-2023-video/"
+      },
+      {
+        "label": "Videos en YouTube",
+        "url": "https://www.youtube.com/playlist?list=PL7_piSasXIU9BV-9CZyozVyQ60PY1P4hl"
+      },
+      {
+        "label": "Informe de resultados (PDF, en inglés)",
+        "url": "https://khipu.ai/wp-content/uploads/2025/04/KHIPU-2023-Outcomes-Report.pdf"
+      },
+      {
+        "label": "Declaración de Montevideo sobre Inteligencia Artificial",
+        "url": "https://doi.org/10.5281/zenodo.8208793"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KHIPU 2023 — sitio oficial",
+        "url": "https://khipu.ai/khipu2023/"
+      },
+      {
+        "label": "KHIPU 2023 — cronograma",
+        "url": "https://khipu.ai/khipu2023/khipu-2023-schedule/"
+      },
+      {
+        "label": "KHIPU 2023 — Women in AI",
+        "url": "https://khipu.ai/khipu2023/khipu-2023-women-in-ai/"
+      },
+      {
+        "label": "KHIPU 2023 — evento de cierre",
+        "url": "https://khipu.ai/khipu2023/khipu-2023-closing_event/"
+      },
+      {
+        "label": "Outcomes of KHIPU 2023 (PDF)",
+        "url": "https://khipu.ai/wp-content/uploads/2025/04/KHIPU-2023-Outcomes-Report.pdf"
+      },
+      {
+        "label": "Portal Innova — Inria Chile participó de Khipu 2023",
+        "url": "https://portalinnova.cl/?p=35771"
+      }
+    ]
+  },
+  "conf:girls-in-tech-uruguay:2023-09-02": {
+    "venue": "Colegio North Schools",
+    "city": "Ciudad de la Costa (Canelones)",
+    "links": [
+      {
+        "label": "Nota de El Observador",
+        "url": "https://www.elobservador.com.uy/nota/realizan-un-evento-en-uruguay-que-busca-fomentar-el-interes-en-la-ciencia-y-la-tecnologia-en-ninos-202381695059"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador — Realizan un evento en Uruguay que busca fomentar el interés en la ciencia y la tecnología en niños y niñas (16/8/2023)",
+        "url": "https://www.elobservador.com.uy/nota/realizan-un-evento-en-uruguay-que-busca-fomentar-el-interes-en-la-ciencia-y-la-tecnologia-en-ninos-202381695059"
+      }
+    ]
+  },
+  "conf:latinr:2023-10-18": {
+    "venue": "Facultad de Ciencias Económicas y de Administración (FCEA), UdelaR — Av. Gonzalo Ramírez 1926; tutoriales en el Aulario del Área Social y Artística",
+    "talks": [
+      {
+        "title": "How do we know what we don't know?",
+        "video": "https://www.youtube.com/watch?v=6B5vKjPg8r8"
+      },
+      {
+        "title": "Cognition: Programming Edition!",
+        "video": "https://www.youtube.com/watch?v=1o-UoIF9vIc",
+        "slides": "https://hfrick.github.io/2023-latinr"
+      },
+      {
+        "title": "El poder de lo abierto, ¿aún vigente?",
+        "video": "https://www.youtube.com/watch?v=6sRsyE6_QkU"
+      },
+      {
+        "title": "Introduction to tidymodels",
+        "video": "https://www.youtube.com/watch?v=weqWXjGvYp4"
+      },
+      {
+        "title": "Tutorial: Introduction to Machine Learning with tidymodels"
+      },
+      {
+        "title": "Tutorial: Using and contributing to the data.table package for efficient big data analysis"
+      },
+      {
+        "title": "Tutorial: Creating data plots for effective decision-making using statistical inference with R",
+        "slides": "https://dicook.github.io/LatinR/"
+      },
+      {
+        "title": "Tutorial: Creación de reportes reproducibles con Quarto"
+      },
+      {
+        "title": "Tutorial: Introducción a Shiny - Buenas prácticas en un entorno de producción"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/268/733/683/466/553/original/dcc1f7005b8aa58d.jpeg",
+        "by": "Hannah Frick",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@hfrick/111268745644666274"
+      },
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/274/555/383/671/213/original/2a3afde4bcc369d6.jpeg",
+        "by": "Natalia da Silva",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@pacocuak/111274561838363976",
+        "banner": true
+      },
+      {
+        "src": "https://cdn.fosstodon.org/media_attachments/files/111/263/737/039/462/326/original/38c4e92ade9321fd.png",
+        "by": "Yanina Bellini Saibene",
+        "source": "Mastodon",
+        "page": "https://fosstodon.org/@yabellini/111263739757949161"
+      },
+      {
+        "src": "https://cdn.fosstodon.org/media_attachments/files/111/267/264/140/144/533/original/e13682f43cb640f9.png",
+        "by": "Yanina Bellini Saibene",
+        "source": "Mastodon",
+        "page": "https://fosstodon.org/@yabellini/111267272391226355"
+      },
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/263/917/833/209/990/original/6778e66ff781e0da.jpg",
+        "by": "Andrea",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@me_andre/111263959496956905"
+      },
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/274/556/528/433/854/original/8a3079606c210691.jpeg",
+        "by": "Natalia da Silva",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@pacocuak/111274561838363976"
+      },
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/274/555/949/887/747/original/8b43e35297c3136d.jpeg",
+        "by": "Natalia da Silva",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@pacocuak/111274561838363976"
+      },
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/274/561/119/360/966/original/600f8592c392b9ae.jpeg",
+        "by": "Natalia da Silva",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@pacocuak/111274561838363976"
+      },
+      {
+        "src": "https://media.hachyderm.io/media_attachments/files/111/330/068/124/019/404/original/1597019f8b2ec902.jpeg",
+        "by": "RLadies+ Global",
+        "source": "Mastodon",
+        "page": "https://hachyderm.io/@RLadiesGlobal/111330068400408493"
+      },
+      {
+        "src": "https://media.hachyderm.io/media_attachments/files/111/330/067/974/293/733/original/33c5cc68a58c924b.jpeg",
+        "by": "RLadies+ Global",
+        "source": "Mastodon",
+        "page": "https://hachyderm.io/@RLadiesGlobal/111330068400408493"
+      },
+      {
+        "src": "https://files.mastodon.social/media_attachments/files/111/269/303/460/903/055/original/9b4d8077e1f4ea6d.jpg",
+        "by": "Elio Campitelli",
+        "source": "Mastodon",
+        "page": "https://mastodon.social/@eliocamp/111269305990554157"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de LatinR 2023",
+        "url": "https://2023.latinr.org/"
+      },
+      {
+        "label": "Charlas, tutoriales y trabajos (GitHub)",
+        "url": "https://github.com/LatinR/presentaciones-LatinR2023"
+      },
+      {
+        "label": "Videos en el canal de LatinR",
+        "url": "https://www.youtube.com/@LatinR"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LatinR 2023 — sitio oficial",
+        "url": "https://2023.latinr.org/"
+      },
+      {
+        "label": "LatinR 2023 — Lugar",
+        "url": "https://2023.latinr.org/cronograma/lugar/index.html"
+      },
+      {
+        "label": "LatinR 2023 — Equipo organizador",
+        "url": "https://2023.latinr.org/sobre/equipo/index.html"
+      },
+      {
+        "label": "LatinR 2023 — Tutoriales",
+        "url": "https://2023.latinr.org/cronograma/tutoriales/index.html"
+      },
+      {
+        "label": "LatinR 2023 — Conferencistas",
+        "url": "https://2023.latinr.org/cronograma/conferencistas/index.html"
+      },
+      {
+        "label": "GitHub · LatinR/presentaciones-LatinR2023",
+        "url": "https://github.com/LatinR/presentaciones-LatinR2023"
+      },
+      {
+        "label": "R-bloggers / R Consortium — A Continental Movement: LatinR Event is Face-to-Face in Montevideo",
+        "url": "https://www.r-bloggers.com/2023/09/a-continental-movement-latinr-event-is-face-to-face-in-montevideo-uruguay-this-year/"
+      },
+      {
+        "label": "Publicación en Mastodon — títulos de las charlas plenarias",
+        "url": "https://fosstodon.org/@yabellini/111267028710686296"
+      }
+    ]
+  },
+  "conf:owu-la-meetup:2023-11-25": {
+    "talks": [
+      {
+        "title": "Testing de sistemas basados en LLMs"
+      },
+      {
+        "title": "Construyendo para todos: accesibilidad en el desarrollo web"
+      },
+      {
+        "title": "HDP: Historias de Pandemia"
+      }
+    ],
+    "sources": [
+      {
+        "label": "La Meetup I en owu.uy (agenda, speakers, comunidades y equipo)",
+        "url": "https://owu.uy/2023/la-meetup"
+      },
+      {
+        "label": "OWU CONF: de La Meetup a conferencia",
+        "url": "https://owu.uy/conf"
+      }
+    ]
+  },
+  "conf:owu-la-meetup:2025-11-01": {
+    "talks": [
+      {
+        "title": "¿Internet funciona? ¿Cómo? ¿… Y es segura?"
+      },
+      {
+        "title": "Debugging organizacional: cuando el problema no es el código"
+      },
+      {
+        "title": "LockSkin: un ransomware para bioimplantes"
+      }
+    ],
+    "sources": [
+      {
+        "label": "La Meetup III en owu.uy (agenda, charlas y facilitación)",
+        "url": "https://owu.uy/la-meetup"
+      },
+      {
+        "label": "Datos de la edición en el repositorio del sitio de OWU",
+        "url": "https://github.com/owu-uy-community/website/blob/main/content/la-meetup-2025/la-meetup/index.yaml"
+      },
+      {
+        "label": "OWU CONF: de La Meetup a conferencia",
+        "url": "https://owu.uy/conf"
+      }
+    ]
+  },
+  "conf:owu-conf:2026-11-07": {
+    "talks": [
+      {
+        "title": "Retrieval Augmented Gaslight"
+      },
+      {
+        "title": "Kingdom Rush Battles: del lanzamiento al live ops"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OWU CONF en owu.uy (programa, speakers y entradas)",
+        "url": "https://owu.uy/conf"
+      }
+    ]
+  }
+}

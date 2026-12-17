@@ -1,0 +1,1835 @@
+{
+  "conf:abrelatam:2013-06-24": {
+    "links": [
+      {
+        "label": "ABRELATAM en el sitio de DATA Uruguay",
+        "url": "https://data.org.uy/proyectos/abrelatam/"
+      },
+      {
+        "label": "Fotos de ABRELATAM 2013 en Flickr",
+        "url": "https://www.flickr.com/photos/abrelatam/albums/72177720311884639"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Invitación a ABRE LATAM (lista okfn-br, mayo de 2013)",
+        "url": "https://lists-archive.okfn.org/pipermail/okfn-br/2013-May/025986.html"
+      },
+      {
+        "label": "DATA Uruguay: ABRELATAM",
+        "url": "https://data.org.uy/proyectos/abrelatam/"
+      },
+      {
+        "label": "Álbum «ABRELATAM 2013 - Montevideo» en Flickr",
+        "url": "https://www.flickr.com/photos/abrelatam/albums/72177720311884639"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/7340/9737490235_e58a200b3a_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737490235/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/7454/9739683846_3337a0cf90_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9739683846/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7310/9737835069_6524110958_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737835069/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7399/9737566457_12ec75fce7_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737566457/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7287/9739814898_46f2a6b694_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9739814898/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7457/9737567195_9bd502f8e3_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737567195/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/7307/9737559737_4a0b9087ef_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737559737/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7413/9739761472_8011648550_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9739761472/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7281/9737564503_2c44e6ef91_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737564503/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/7360/9737837759_56c6c75006_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737837759/in/album-72177720311884639/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7432/9737836343_08f44d8e20_b.jpg",
+        "by": "ABRELATAM",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/abrelatam/9737836343/in/album-72177720311884639/",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  },
+  "conf:agile-open-space-uy:2013-05-04": {
+    "links": [
+      {
+        "label": "Nota de la Universidad ORT",
+        "url": "https://www.ort.edu.uy/en/news/agile-is-in-the-air---open-space-9432"
+      },
+      {
+        "label": "Mural del evento en Flickr",
+        "url": "https://www.flickr.com/photos/pablolfc/8711426199/"
+      },
+      {
+        "label": "Open Space UY en Facebook",
+        "url": "https://www.facebook.com/OpenSpaceUy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: «Agile is in the Air - Open Space» (abril de 2013)",
+        "url": "https://www.ort.edu.uy/en/news/agile-is-in-the-air---open-space-9432"
+      },
+      {
+        "label": "Flickr: «Agile Open Uruguay (4-Mayo-2013)»",
+        "url": "https://www.flickr.com/photos/pablolfc/8711426199/"
+      },
+      {
+        "label": "Open Space UY en Facebook: fecha, lugar y organizadores",
+        "url": "https://www.facebook.com/OpenSpaceUy"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/8409/8711426199_6dd608f480_b.jpg",
+        "by": "pablitux",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/pablolfc/8711426199/",
+        "license": "CC BY-NC-SA 2.0"
+      }
+    ],
+    "venue": "Club del Expositor, LATU",
+    "city": "Montevideo"
+  },
+  "conf:agile-open-space-uy:2014-05-17": {
+    "sources": [
+      {
+        "label": "AgileUY en Meetup: «Agile Open Space UY 2014»",
+        "url": "https://www.meetup.com/agileuy/events/177467782/"
+      },
+      {
+        "label": "Open Space UY en Facebook: fecha, lugar y organizadores",
+        "url": "https://www.facebook.com/OpenSpaceUy"
+      }
+    ]
+  },
+  "conf:app-circus-montevideo:2013-11-21": {
+    "venue": "Ingenio, incubadora de empresas (Av. Italia 6201)",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Ficha del evento en Mozilla Reps (archivo)",
+        "url": "https://mozilla.github.io/reps-archive/e/app-circus-montevideo-uruguay/index.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mozilla Reps: App Circus Montevideo - Uruguay",
+        "url": "https://mozilla.github.io/reps-archive/e/app-circus-montevideo-uruguay/index.html"
+      }
+    ]
+  },
+  "meetup:273117649": {
+    "rsvps": 59,
+    "links": [
+      {
+        "label": "Evento en Meetup (archivado)",
+        "url": "https://web.archive.org/web/20201106193752/https://www.meetup.com/Arquitectura-de-Software-Montevideo/events/273117649/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: PRIMER EVENTO #ARQUITECTURASOFTWARE #FINOPS #REDHAT #INGENIA (Wayback Machine)",
+        "url": "https://web.archive.org/web/20201106193752/https://www.meetup.com/Arquitectura-de-Software-Montevideo/events/273117649/"
+      },
+      {
+        "label": "Meetup: página del evento",
+        "url": "https://www.meetup.com/arquitectura-de-software-montevideo/events/273117649/"
+      }
+    ]
+  },
+  "meetup:208096202": {
+    "rsvps": 3,
+    "venue": "Bitácora Bar (Sarmiento y Luis de la Torre)",
+    "links": [
+      {
+        "label": "Grupo BeerJS Uruguay en Meetup (archivado)",
+        "url": "https://web.archive.org/web/20151023100135/http://www.meetup.com/beerjsuy/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: BeerJS - 18Sep14 (datos del evento)",
+        "url": "https://www.meetup.com/3bc1988e-f0c4-4f36-aaef-5c825b077a92/events/208096202/"
+      },
+      {
+        "label": "Grupo BeerJS Uruguay en Meetup (Wayback Machine, 2015)",
+        "url": "https://web.archive.org/web/20151023100135/http://www.meetup.com/beerjsuy/"
+      }
+    ]
+  },
+  "conf:connectia:2026-10-31": {
+    "venue": "Auditorio del LATU",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://connectia.uy/"
+      },
+      {
+        "label": "Llamado a charlas en Sessionize",
+        "url": "https://sessionize.com/connectia2026/"
+      },
+      {
+        "label": "Ediciones anteriores",
+        "url": "https://connectia.uy/ediciones-anteriores.html"
+      },
+      {
+        "label": "Meetup de la comunidad",
+        "url": "https://www.meetup.com/montevideo-applied-data-science-and-big-data/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio oficial de ConnectIA 2026",
+        "url": "https://connectia.uy/"
+      },
+      {
+        "label": "Sessionize: ConnectIA 2026 Call for Speakers",
+        "url": "https://sessionize.com/connectia2026/"
+      },
+      {
+        "label": "ConnectIA: ediciones anteriores",
+        "url": "https://connectia.uy/ediciones-anteriores.html"
+      }
+    ]
+  },
+  "conf:databootcamp-uruguay:2014-03-12": {
+    "attendance": "cupos gratuitos para 75 participantes (25 periodistas, 25 desarrolladores y 25 creativos digitales)",
+    "venue": "Hotel Cottage (Miraflores 1360, Carrasco)",
+    "links": [
+      {
+        "label": "Sitio original (archivado)",
+        "url": "https://web.archive.org/web/20171017112442/http://uruguay.dbootcamp.org/"
+      },
+      {
+        "label": "Proyectos en Hackdash",
+        "url": "https://hackdash.org/dashboards/dbootcamp"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay Data Bootcamp (sitio archivado en Wayback Machine)",
+        "url": "https://web.archive.org/web/20171017112442/http://uruguay.dbootcamp.org/"
+      },
+      {
+        "label": "Mozilla Reps: DataBootCamp Uruguay",
+        "url": "https://mozilla.github.io/reps-archive/e/databootcamp-uruguay/index.html"
+      },
+      {
+        "label": "Hackdash: dashboard dbootcamp",
+        "url": "https://hackdash.org/dashboards/dbootcamp"
+      },
+      {
+        "label": "Hackdash: «Sé lo que compraste UY»",
+        "url": "https://hackdash.org/projects/5321a531087bc3db30000001"
+      }
+    ]
+  },
+  "conf:devopsdays-montevideo:2019-08-21": {
+    "attendance": "entradas agotadas",
+    "venue": "Hotel NH Montevideo Columbia (Rambla Gran Bretaña 473)",
+    "talks": [
+      {
+        "title": "Opening & Welcome Panel"
+      },
+      {
+        "title": "Enterprise transformation (and you can too)"
+      },
+      {
+        "title": "From Zero to DevOps Superhero: The Container Edition"
+      },
+      {
+        "title": "10 Years of Devops"
+      },
+      {
+        "title": "Como se hace #resiliencia en Twitter"
+      },
+      {
+        "title": "Play a video game. Lose. Learn about DevOps."
+      },
+      {
+        "title": "BeerDevSecOps - Our route to digital transformation"
+      },
+      {
+        "title": "PedidosYa Hearts DevOps"
+      },
+      {
+        "title": "Just Accelerate"
+      },
+      {
+        "title": "Testing como parte de la cultura DevOps"
+      },
+      {
+        "title": "Adoptando DevOps"
+      },
+      {
+        "title": "System Status: OK?"
+      },
+      {
+        "title": "Automatizar o NO desde el principio, ese es el dilema..."
+      },
+      {
+        "title": "DeadOps: ¿Y si la cultura no cambia?"
+      },
+      {
+        "title": "DevSecOps - Evolucionando las respuestas a los riesgos existentes"
+      },
+      {
+        "title": "Dificultades y Estrategias de Adopción DevOps en un Organismo del Estado"
+      },
+      {
+        "title": "La Observabilidad en tiempos modernos y Elasticsearch"
+      },
+      {
+        "title": "The IOs app for my daughter"
+      },
+      {
+        "title": "El camino Infrastructure as Code para aplicaciones basadas en contenedores"
+      },
+      {
+        "title": "Che vos, junior!! No estas solo, sumate a NahualUY"
+      },
+      {
+        "title": "DesignOps - Incrementando el valor"
+      },
+      {
+        "title": "Síndrome del impostor en DevSecOps"
+      },
+      {
+        "title": "How stuff works – Containers edition!"
+      },
+      {
+        "title": "Blue-green container deployment with docker"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://devopsdays.org/events/2019-montevideo/"
+      },
+      {
+        "label": "Programa",
+        "url": "https://devopsdays.org/events/2019-montevideo/program"
+      },
+      {
+        "label": "Fotos en Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/-Fue-un-exito-Llego-por-primera-vez-el-evento-DevOpsDays-a-Uruguay-uc727891"
+      }
+    ],
+    "sources": [
+      {
+        "label": "devopsdays.org: programa de Montevideo 2019",
+        "url": "https://devopsdays.org/events/2019-montevideo/program"
+      },
+      {
+        "label": "GitHub · devopsdays/devopsdays-web (datos del evento)",
+        "url": "https://github.com/devopsdays/devopsdays-web/tree/main/content/events/2019-montevideo"
+      },
+      {
+        "label": "CUTI: «Llega a Uruguay la primera edición de DevOpsDays» (mayo de 2019)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/llega-a-uruguay-la-primera-edicion-de-devopsdays/"
+      },
+      {
+        "label": "Montevideo Portal: «¡Fue un éxito! Llegó por primera vez el evento DevOpsDays a Uruguay»",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/-Fue-un-exito-Llego-por-primera-vez-el-evento-DevOpsDays-a-Uruguay-uc727891"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/201908/_W1200/702774.JPG",
+        "by": "Juan Manuel López",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Negocios-y-Tendencias/-Fue-un-exito-Llego-por-primera-vez-el-evento-DevOpsDays-a-Uruguay-uc727891"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/201908/_W1200/702771.JPG",
+        "by": "Juan Manuel López",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Negocios-y-Tendencias/-Fue-un-exito-Llego-por-primera-vez-el-evento-DevOpsDays-a-Uruguay-uc727891"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/201908/_W1200/702772.JPG",
+        "by": "Juan Manuel López",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Negocios-y-Tendencias/-Fue-un-exito-Llego-por-primera-vez-el-evento-DevOpsDays-a-Uruguay-uc727891"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/201908/_W1200/702775.JPG",
+        "by": "Juan Manuel López",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Negocios-y-Tendencias/-Fue-un-exito-Llego-por-primera-vez-el-evento-DevOpsDays-a-Uruguay-uc727891"
+      }
+    ]
+  },
+  "conf:elixirconf-uy:2022-11-11": {
+    "venue": "World Trade Center Montevideo",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://elixirconf.uy/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio oficial de ElixirConf UY 2022",
+        "url": "https://elixirconf.uy/"
+      },
+      {
+        "label": "Elixir School: calendario de conferencias",
+        "url": "https://elixirschool.com/en/conferences"
+      }
+    ]
+  },
+  "meetup:234348096": {
+    "rsvps": 17,
+    "venue": "CEI (Arturo Santana esq. San Carlos)",
+    "links": [
+      {
+        "label": "Grupo Maldonado Tech Meetup (archivado)",
+        "url": "https://web.archive.org/web/20211205094340/https://www.meetup.com/Maldonado-New-Technology-Meetup/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: Meetup Septiembre (datos del evento)",
+        "url": "https://www.meetup.com/70e2520e-3848-4bba-ba15-a85bf335264e/events/234348096/"
+      },
+      {
+        "label": "Grupo Maldonado Tech Meetup en Meetup (Wayback Machine)",
+        "url": "https://web.archive.org/web/20211205094340/https://www.meetup.com/Maldonado-New-Technology-Meetup/"
+      }
+    ]
+  },
+  "conf:mitconf:2023-04-29": {
+    "talks": [
+      {
+        "title": "Bienvenida y presentación de la conferencia",
+        "video": "https://www.youtube.com/watch?v=gef2WzDomGg"
+      },
+      {
+        "title": "¿Qué se viene? Nuevas tecnologías",
+        "video": "https://www.youtube.com/watch?v=SLJZBHAhtNo"
+      },
+      {
+        "title": "¿Cómo es trabajar en UX?",
+        "video": "https://www.youtube.com/watch?v=L8F-5vOW5Fo"
+      },
+      {
+        "title": "Liderazgo en IT",
+        "video": "https://www.youtube.com/watch?v=a3E538_vTh4"
+      },
+      {
+        "title": "Arquitectura de Software, Clouds e IA",
+        "video": "https://www.youtube.com/watch?v=RzRq4I69P1I"
+      },
+      {
+        "title": "Ciberseguridad",
+        "video": "https://www.youtube.com/watch?v=ZtOj6pYYMgw"
+      },
+      {
+        "title": "Data science",
+        "video": "https://www.youtube.com/watch?v=DXl95fZRfcA"
+      },
+      {
+        "title": "QA Automation",
+        "video": "https://www.youtube.com/watch?v=2m7Xx0Yfbn4"
+      },
+      {
+        "title": "Layoffs en la industria tecnológica: ¿de qué se trata y cómo impacta a mujeres y diversidades?",
+        "video": "https://www.youtube.com/watch?v=nYFR-xpT1RE"
+      },
+      {
+        "title": "Mujeres IT ¿y ahora?",
+        "video": "https://www.youtube.com/watch?v=Gmr5sIZViXY"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial de MITConf",
+        "url": "https://mujeresit.com/mitconf/"
+      },
+      {
+        "label": "Videos de las charlas en YouTube",
+        "url": "https://www.youtube.com/watch?v=gef2WzDomGg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mujeres IT: MITConf (agenda y contenido de la edición 2023)",
+        "url": "https://mujeresit.com/mitconf/"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2009-01": {
+    "attendance": "unas 70 personas",
+    "venue": "Una casa particular",
+    "city": "Punta del Este",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Un clásico esteño» (enero de 2014)",
+        "url": "https://www.elobservador.com.uy/nota/un-clasico-esteno-201411717110"
+      },
+      {
+        "label": "CUTI / El Observador: «Punta Tech Meetup reunió a 1.000 emprendedores» (enero de 2016)",
+        "url": "https://cuti.org.uy/noticias/de-socios/punta-tech-meetup-reunio-a-1-000-emprendedores/"
+      },
+      {
+        "label": "El Observador: «Tecnología de punta» (enero de 2012)",
+        "url": "https://www.elobservador.com.uy/nota/tecnologia-de-punta-20121911330"
+      },
+      {
+        "label": "CUTI / El Observador: «Diez años de Punta Tech Meetup» (enero de 2018)",
+        "url": "https://cuti.org.uy/noticias/de-interes/diez-anos-de-punta-tech-meetup/"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2010-01": {
+    "city": "Punta del Este",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Tecnología de punta» (enero de 2012)",
+        "url": "https://www.elobservador.com.uy/nota/tecnologia-de-punta-20121911330"
+      },
+      {
+        "label": "Sitio oficial 2017 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20170118000117/http://puntameetup.com/"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2011-01": {
+    "attendance": "unas 200 personas",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Tecnología de punta» (enero de 2012)",
+        "url": "https://www.elobservador.com.uy/nota/tecnologia-de-punta-20121911330"
+      },
+      {
+        "label": "El Observador: «Un clásico esteño» (enero de 2014)",
+        "url": "https://www.elobservador.com.uy/nota/un-clasico-esteno-201411717110"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2012-01": {
+    "attendance": "más de 300 personas",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Tecnología de punta» (enero de 2012)",
+        "url": "https://www.elobservador.com.uy/nota/tecnologia-de-punta-20121911330"
+      },
+      {
+        "label": "El Observador: «Esta es la década de Latinoamérica» (enero de 2013)",
+        "url": "https://www.elobservador.com.uy/nota/martin-sorrell-esta-es-la-decada-de-latinoamerica--201311411390"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://media.elobservador.com.uy/p/665b0b609c55345960a37c10b73315c9/adjuntos/362/imagenes/100/107/0100107789/1000x0/smart/el-socio-fundador-riverwoos-capitals-michel-marks-capto-la-atencion-los-emprendedores.webp",
+        "by": "El Observador",
+        "source": "El Observador",
+        "page": "https://www.elobservador.com.uy/nota/tecnologia-de-punta-20121911330"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2013-01-08": {
+    "attendance": "más de 400 personas",
+    "venue": "Fundación Pablo Atchugarry (Manantiales)",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos en Flickr",
+        "url": "https://www.flickr.com/photos/jikatu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Esta es la década de Latinoamérica» (enero de 2013)",
+        "url": "https://www.elobservador.com.uy/nota/martin-sorrell-esta-es-la-decada-de-latinoamerica--201311411390"
+      },
+      {
+        "label": "El Observador: «Un clásico esteño» (enero de 2014)",
+        "url": "https://www.elobservador.com.uy/nota/un-clasico-esteno-201411717110"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/8222/8366363914_50cf55afab_b.jpg",
+        "by": "jikatu",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/jikatu/8366363914/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8501/8366362840_5247eb8166_b.jpg",
+        "by": "jikatu",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/jikatu/8366362840/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8221/8366367784_462e2d3c22_b.jpg",
+        "by": "jikatu",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/jikatu/8366367784/",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://live.staticflickr.com/8503/8363529661_24dd1f0705_z.jpg",
+        "by": "nanoel",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/marianoburstein/8363529661/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2014-01-13": {
+    "attendance": "casi 700 personas",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/114575979@N08/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: «Un clásico esteño» (enero de 2014)",
+        "url": "https://www.elobservador.com.uy/nota/un-clasico-esteno-201411717110"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://media.elobservador.com.uy/p/1891f968b40b1f3499c69d727fa85950/adjuntos/362/imagenes/100/140/0100140467/1000x0/smart/los-organizadores-pablo-brenner-segio-fogel-y-ariel-pfeffer.webp",
+        "by": "El Observador",
+        "source": "El Observador",
+        "page": "https://www.elobservador.com.uy/nota/un-clasico-esteno-201411717110"
+      },
+      {
+        "src": "https://live.staticflickr.com/3725/11981539154_2c820c2bdd_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/11981539154/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3834/11968796273_84235e6b4b_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/11968796273/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7298/11968779953_30b73e2842_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/11968779953/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/3682/11965375814_3b7605ac46_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/11965375814/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/2836/11981221615_27d0e356b6_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/11981221615/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/5509/11964450685_a6bc859bdc_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/11964450685/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/7358/12091585474_1f4407fb0d_b.jpg",
+        "by": "PuntaTech meetup 2014",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/114575979@N08/12091585474/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2015-01": {
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/puntatech2015/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fotos oficiales de PuntaTech Meetup 2015 en Flickr",
+        "url": "https://www.flickr.com/photos/puntatech2015/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/7507/16106998829_85e0a77201_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16106998829/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7476/16132090577_425f4f233c_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16132090577/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7526/16318003555_1c444acbd1_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16318003555/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/8564/16317063282_f2f629f047_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16317063282/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7477/16316150741_b2919296d6_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16316150741/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7543/16291955696_3cb228b4da_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16291955696/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7495/16132048597_e10c987fcd_b.jpg",
+        "by": "PuntaTech Meetup 2015",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2015/16132048597/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2016-01-11": {
+    "attendance": "alrededor de 1.000 personas",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos de Uruguay XXI en Flickr",
+        "url": "https://www.flickr.com/photos/uruguayxxi/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI / El Observador: «Punta Tech Meetup reunió a 1.000 emprendedores» (enero de 2016)",
+        "url": "https://cuti.org.uy/noticias/de-socios/punta-tech-meetup-reunio-a-1-000-emprendedores/"
+      },
+      {
+        "label": "CUTI / Montevideo Portal: «Punta Tech 2017» (enero de 2017)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/punta-tech-2017/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/1673/24395542145_08bf70c304_b.jpg",
+        "by": "Uruguay XXI",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/uruguayxxi/24395542145/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1484/23767337894_77cb26c47f_b.jpg",
+        "by": "Uruguay XXI",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/uruguayxxi/23767337894/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1597/24369317846_4c8f822ce5_b.jpg",
+        "by": "Uruguay XXI",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/uruguayxxi/24369317846/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1561/24369316196_75d0d1e56a_b.jpg",
+        "by": "Uruguay XXI",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/uruguayxxi/24369316196/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/1637/24369318176_23caeaf853_b.jpg",
+        "by": "Uruguay XXI",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/uruguayxxi/24369318176/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2017-01-16": {
+    "attendance": "más de 1.200 personas",
+    "links": [
+      {
+        "label": "Sitio oficial 2017 (archivado)",
+        "url": "https://web.archive.org/web/20170118000117/http://puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/puntameetup2017/albums/72177720296111682"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio oficial 2017 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20170118000117/http://puntameetup.com/"
+      },
+      {
+        "label": "Montevideo Portal: «Ya están a la venta las entradas para el Punta Tech Meetup» (enero de 2017)",
+        "url": "https://www.montevideo.com.uy/Ciencia-y-Tecnologia/Ya-estan-a-la-venta-las-entradas-para-el-Punta-Tech-Meetup-uc331215"
+      },
+      {
+        "label": "CUTI / Montevideo Portal: «Punta Tech 2017» (enero de 2017)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/punta-tech-2017/"
+      },
+      {
+        "label": "CUTI / El Observador: «Diez años de Punta Tech Meetup» (enero de 2018)",
+        "url": "https://cuti.org.uy/noticias/de-interes/diez-anos-de-punta-tech-meetup/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/777/31592506613_c092eb16b5_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/31592506613/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/489/31592505203_9d96dec1eb_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/31592505203/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/606/31592506023_039394ee13_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/31592506023/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/473/31592507433_ec7e232a56_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/31592507433/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/434/31592510043_85fbcb49b8_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/31592510043/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/259/32026222640_7af8252e1a_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/32026222640/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/583/32283090561_153d88c5d4_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/32283090561/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/478/32364173336_69929b64d9_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/32364173336/in/album-72177720296111682/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2018-01-14": {
+    "attendance": "más de 1.000 personas (más de 1.200 según la organización)",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/puntatech2018/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI / El Observador: «Diez años de Punta Tech Meetup» (enero de 2018)",
+        "url": "https://cuti.org.uy/noticias/de-interes/diez-anos-de-punta-tech-meetup/"
+      },
+      {
+        "label": "CUTI / Montevideo Portal: «10 años de Punta Tech con foco en la innovación» (enero de 2018)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/10-anos-de-punta-tech-con-foco-en-la-innovacion/"
+      },
+      {
+        "label": "Presidencia de la República: Uruguay XXI en la décima edición (enero de 2018)",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-consolida-presencia-internacional-industria-tecnologia-informacion"
+      },
+      {
+        "label": "Sitio oficial 2019 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20181228035506/http://puntameetup.com/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/4667/28113237269_e7b468723a_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/28113237269/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4656/39894238851_16704e5627_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/39894238851/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4715/39746817232_aa208bd5a9_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/39746817232/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4711/39746813012_2b26f239c8_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/39746813012/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4716/38879774245_13fd80540d_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/38879774245/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4709/26020503298_9b4fa876aa_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/26020503298/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4768/38879782795_e87b946aa4_b.jpg",
+        "by": "Punta Tech 2018",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntatech2018/38879782795/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2019-01-14": {
+    "attendance": "más de 1.200 personas",
+    "venue": "Centro de Convenciones de Punta del Este",
+    "links": [
+      {
+        "label": "Sitio oficial 2019 (archivado)",
+        "url": "https://web.archive.org/web/20181228035506/http://puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/163399121@N05/albums/72157704383486911"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sitio oficial 2019 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20181228035506/http://puntameetup.com/"
+      },
+      {
+        "label": "Uruguay XXI: PuntaTech Meetup 2019",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/puntatech-meetup-2019/"
+      },
+      {
+        "label": "CUTI / Montevideo Portal: «Finalizó con éxito Punta Tech Meetup» (enero de 2019)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/finalizo-con-exito-punta-tech-meetup-evento-internacional-de-tecnologia-en-punta-del-este/"
+      },
+      {
+        "label": "Álbumes oficiales de PTM2019 en Flickr",
+        "url": "https://www.flickr.com/photos/163399121@N05/albums"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/7922/45852753575_cff4c90ba9_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/45852753575/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4823/31826355067_15a4146050_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/31826355067/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7890/45852752845_7f524b0673_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/45852752845/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4868/31826347877_3c33a22cca_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/31826347877/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7887/46715042062_1ab679d233_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/46715042062/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7866/46715041692_a42b68b681_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/46715041692/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4849/31826353967_24210c6891_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/31826353967/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4857/31826353307_b422160eac_b.jpg",
+        "by": "Punta Tech Meetup 2019",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/163399121@N05/31826353307/in/album-72157704383486911/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2020-01-13": {
+    "attendance": "más de 1.500 personas",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos del evento principal en Flickr",
+        "url": "https://www.flickr.com/photos/186463886@N02/albums/72157712682631633"
+      },
+      {
+        "label": "Fotos de la Welcoming Dinner en Flickr",
+        "url": "https://www.flickr.com/photos/186463886@N02/albums/72157712682754522"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Álbum oficial «Punta Tech Meetup 2020 | Main event» en Flickr",
+        "url": "https://www.flickr.com/photos/186463886@N02/albums/72157712682631633"
+      },
+      {
+        "label": "Álbum oficial «Punta Tech Meetup | Welcoming Dinner» en Flickr",
+        "url": "https://www.flickr.com/photos/186463886@N02/albums/72157712682754522"
+      },
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2020",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/101"
+      },
+      {
+        "label": "Sitio oficial 2020 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20191205160508/http://puntameetup.com/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/65535/49389742181_62deb0c5e2_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389742181/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389267768_12e6120612_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389267768/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389742696_6b07b1e797_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389742696/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389742836_35fdb81221_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389742836/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389935697_c2c0645ea0_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389935697/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389249138_1d61f95bbb_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389249138/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389743921_5639cd7679_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389743921/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389248918_bf01b72159_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389248918/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/49389940017_c8ac45f95e_b.jpg",
+        "by": "Punta Tech Meetup 2020",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/186463886@N02/49389940017/in/album-72157712682631633/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2022-01-10": {
+    "attendance": "600 personas, solo por invitación, más la transmisión en línea",
+    "venue": "Centro de Convenciones de Punta del Este",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/puntameetup2017/albums/72177720296116175"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2022",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/punta-tech-1"
+      },
+      {
+        "label": "Sitio oficial 2022 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20220107213733/http://puntameetup.com/"
+      },
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2021",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/punta-tech/"
+      },
+      {
+        "label": "Álbum oficial «Punta Tech Meetup 2022» en Flickr",
+        "url": "https://www.flickr.com/photos/puntameetup2017/albums/72177720296116175"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/65535/51834505600_d9fb8a142f_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51834505600/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/51832828782_dd7ae057d7_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51832828782/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/51833769236_36a3af93e5_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51833769236/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/51834504855_303b7e08d2_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51834504855/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/51833765691_bd01f73045_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51833765691/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/51834501620_df5642a7a0_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51834501620/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/51834501515_5b6338ce1f_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/51834501515/in/album-72177720296116175/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2023-01-09": {
+    "venue": "Centro de Convenciones de Punta del Este",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos oficiales en Flickr",
+        "url": "https://www.flickr.com/photos/puntameetup2017/albums/72177720305204933"
+      },
+      {
+        "label": "Fotos de la W Meetup 2023 en Flickr",
+        "url": "https://www.flickr.com/photos/puntameetup2017/albums/72177720305188462"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2023",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/punta-tech-meetup-2023"
+      },
+      {
+        "label": "Sitio oficial 2023 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20221126230512/http://puntameetup.com/"
+      },
+      {
+        "label": "LifeWatch ERIC: Punta Tech Meetup 2023",
+        "url": "https://lifewatch.eu/?p=29102"
+      },
+      {
+        "label": "Álbum oficial «Punta Tech Meetup 2023» en Flickr",
+        "url": "https://www.flickr.com/photos/puntameetup2017/albums/72177720305204933"
+      },
+      {
+        "label": "Montevideo Portal: «Punta Tech Meetup 2026: vuelve el evento de networking…» (noviembre de 2025)",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Punta-Tech-Meetup-2026-vuelve-el-evento-de-networking-mas-importante-de-America-Latina-uc942419"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/65535/52623695805_a94cf5283f_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623695805/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52623506374_b34336dd5a_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623506374/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52623261691_51458834d5_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623261691/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52622745787_100f67458b_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52622745787/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52623514249_7bac7b62ab_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623514249/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52623261311_75bfcae71e_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623261311/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52623739568_ef964a990c_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623739568/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/52623693855_2ab58c5513_b.jpg",
+        "by": "Punta Tech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/puntameetup2017/52623693855/in/album-72177720305204933/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2024-01-15": {
+    "venue": "Museo de Arte Contemporáneo Atchugarry (MACA), Manantiales",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos del evento principal en Flickr",
+        "url": "https://www.flickr.com/photos/199958519@N06/albums/72177720314297749"
+      },
+      {
+        "label": "Fotos de la W Meetup 2024 en Flickr",
+        "url": "https://www.flickr.com/photos/199958519@N06/albums/72177720314298469"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2024",
+        "url": "https://www.uruguayxxi.gub.uy/en/events/article/punta-tech-meetup-2024/"
+      },
+      {
+        "label": "Sitio oficial 2024 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20231204153756/http://puntameetup.com/"
+      },
+      {
+        "label": "Álbum oficial «Main Event PTM 2024» en Flickr",
+        "url": "https://www.flickr.com/photos/199958519@N06/albums/72177720314297749"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/65535/53479378062_3b3145840c_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53479378062/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/53479378052_2a51d787e1_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53479378052/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/53480683175_86f650d1f9_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53480683175/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/53480690825_d532f8b43c_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53480690825/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/53480690560_d2c8321352_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53480690560/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/53480276926_64df0616ac_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53480276926/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/53480589634_941b3477d3_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/53480589634/in/album-72177720314297749/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2025-01-13": {
+    "attendance": "más de 2.000 personas",
+    "venue": "Museo de Arte Contemporáneo Atchugarry (MACA), Manantiales",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Fotos del evento principal en Flickr",
+        "url": "https://www.flickr.com/photos/199958519@N06/albums/72177720323329945"
+      },
+      {
+        "label": "Fotos de la W Meetup 2025 en Flickr",
+        "url": "https://www.flickr.com/photos/199958519@N06/albums/72177720323347653"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay XXI: Punta Tech Meetup 2025",
+        "url": "https://uruguayxxi.gub.uy/en/events/article/punta-tech-meetup-2025"
+      },
+      {
+        "label": "Sitio oficial 2025 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20241222151235/http://puntameetup.com/"
+      },
+      {
+        "label": "Montevideo Portal: «Punta Tech Meetup 2026: vuelve el evento de networking…» (noviembre de 2025)",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Punta-Tech-Meetup-2026-vuelve-el-evento-de-networking-mas-importante-de-America-Latina-uc942419"
+      },
+      {
+        "label": "Sitio oficial de Punta Tech Meetup",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Álbum oficial «Main Event PTM 2025» en Flickr",
+        "url": "https://www.flickr.com/photos/199958519@N06/albums/72177720323329945"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/65535/54281421829_58d803b9ea_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281421829/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281421959_cc2bdb07c0_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281421959/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281178481_c08d2770e9_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281178481/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281178461_4ec159b84d_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281178461/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281609285_8e46bd94af_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281609285/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281422019_974191f1f5_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281422019/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281429753_8994b9fa77_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281429753/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/65535/54281180046_6e1bb56968_b.jpg",
+        "by": "PuntaTech Meetup",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/199958519@N06/54281180046/in/album-72177720323329945/",
+        "license": "Todos los derechos reservados"
+      }
+    ]
+  },
+  "conf:punta-tech-meetup:2026-01-12": {
+    "attendance": "más de 2.000 personas",
+    "venue": "Museo de Arte Contemporáneo Atchugarry (MACA), Manantiales",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.puntameetup.com/"
+      },
+      {
+        "label": "Galería de fotos en Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Forbes Argentina: «Punta Tech Meetup: la edición nº 18 reunió más de 2.000 emprendedores» (enero de 2026)",
+        "url": "https://www.forbesargentina.com/innovacion/punta-tech-meetup-edicion-n-18-reunio-mas-2000-emprendedores-una-experiencia-comunidad-global-n84785"
+      },
+      {
+        "label": "Uruguay XXI: Uruguay se posiciona a través de Punta Tech Meetup (enero de 2026)",
+        "url": "https://www.uruguayxxi.gub.uy/en/news/article/uruguay-positions-itself-globally-through-punta-tech-meetup-as-a-business-and-innovation-hub-in-latin-america/"
+      },
+      {
+        "label": "Montevideo Portal: «Así se vivió en imágenes el Punta Tech Meetup 2026»",
+        "url": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "label": "Montevideo Portal: «Punta Tech Meetup 2026: vuelve el evento de networking…» (noviembre de 2025)",
+        "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Punta-Tech-Meetup-2026-vuelve-el-evento-de-networking-mas-importante-de-America-Latina-uc942419"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://statics.forbesargentina.com/2026/01/crop/6968f25edf4a1__980x549.webp",
+        "by": "Gentileza Punta Tech Meetup",
+        "source": "Forbes Argentina",
+        "page": "https://www.forbesargentina.com/innovacion/punta-tech-meetup-edicion-n-18-reunio-mas-2000-emprendedores-una-experiencia-comunidad-global-n84785"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943448.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943457.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943452.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943459.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943461.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943467.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943473.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      },
+      {
+        "src": "https://imagenes.montevideo.com.uy/imgnoticias/202601/_W1200/943474.JPG",
+        "by": "Javier Noceti",
+        "source": "Montevideo Portal",
+        "page": "https://www.montevideo.com.uy/Tiempo-libre/Innovacion-tecnologia-y-networking-asi-se-vivio-en-imagenes-el-Punta-Tech-Meetup-2026-uc949499"
+      }
+    ]
+  },
+  "conf:rails-girls-montevideo:2014-05-21": {
+    "venue": "Oficinas de Neo, Bulevar España 2529",
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "http://railsgirls.com/montevideo"
+      },
+      {
+        "label": "Rails Girls Montevideo en Facebook",
+        "url": "https://www.facebook.com/railsgirlsmvd"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rails Girls Montevideo, 21-22 de mayo de 2014 (railsgirls.com)",
+        "url": "http://railsgirls.com/montevideo"
+      }
+    ]
+  },
+  "conf:sqlsaturday-montevideo:2017-12-02": {
+    "venue": "Auditorio Torre Antel (Guatemala 1075)",
+    "talks": [
+      {
+        "title": "Usando R y Python desde SQL Server"
+      },
+      {
+        "title": "Creación de un Sistema Recomendador basado en Grafos"
+      },
+      {
+        "title": "Cognitive Computing con Microsoft"
+      },
+      {
+        "title": "Data Analytics: Clustering, Regression and Machine Learning con Power BI"
+      },
+      {
+        "title": "SQL Server 2017 - Community-driven enhancements"
+      },
+      {
+        "title": "Tecnicas Avanzadas de Monitoreo"
+      },
+      {
+        "title": "Guy in a Cube unplugged"
+      },
+      {
+        "title": "Introduction to Azure Analysis Services"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en sqlsaturday.com",
+        "url": "https://sqlsaturday.com/2017-12-02-SQLSat-0691/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SQLSaturday #691 - Montevideo 2017 (datos históricos del evento)",
+        "url": "https://sqlsaturday.com/2017-12-02-SQLSat-0691/"
+      },
+      {
+        "label": "SQLSaturday: agenda de la edición #691",
+        "url": "https://sqlsaturday.com/events/2017-12-2-SQLSat-0691.html"
+      }
+    ]
+  },
+  "conf:testinguy:2021-08-02": {
+    "attendance": "participantes de 28 países; más de 5.000 conexiones a charlas y talleres",
+    "venue": "En línea",
+    "city": "En línea",
+    "talks": [
+      {
+        "title": "¿Qué aprendimos probando la agenda de vacunación contra el Covid-19 en Uruguay?"
+      },
+      {
+        "title": "Inteligencia Artificial Aplicada a Automatización de Software"
+      },
+      {
+        "title": "Calidad de código en el desarrollo y la integración continua"
+      },
+      {
+        "title": "Testing de accesibilidad web, lo que necesitas saber"
+      },
+      {
+        "title": "El testeo en los Sistemas de Conducción Asistida o Conducción Autónoma"
+      },
+      {
+        "title": "SmartSelectors: Machine Learning al Servicio del Testing"
+      },
+      {
+        "title": "Common Strategy to Test IoT for Different Industries"
+      },
+      {
+        "title": "Shift Left your Performance Tests"
+      },
+      {
+        "title": "8 Web Testing Automation Challenges That the Internet Never Told You"
+      },
+      {
+        "title": "Do Bugs Speak?"
+      },
+      {
+        "title": "¿Cómo mejorar la calidad de tus pruebas automatizadas?"
+      },
+      {
+        "title": "Testabilidad y Arquitectura de Pruebas"
+      },
+      {
+        "title": "Hablemos el mismo idioma: BDD para todos"
+      },
+      {
+        "title": "Fruitful Design Patterns in Test Automation"
+      },
+      {
+        "title": "Web Page Accessibility and How to Test it Manually and Through Test Automation"
+      },
+      {
+        "title": "Gaining Confidence with Cypress Tests"
+      },
+      {
+        "title": "Testing beyond your project"
+      },
+      {
+        "title": "API Testing en la Bancarización"
+      },
+      {
+        "title": "¡Tengamos criterio!"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2021",
+        "url": "https://testinguy.org/edicion-2021/"
+      },
+      {
+        "label": "Sitio de la edición 2021 (archivado)",
+        "url": "http://web.archive.org/web/20210422211911/https://testinguy.org/edicion-2021/"
+      },
+      {
+        "label": "Canal de YouTube de TestingUy",
+        "url": "https://www.youtube.com/@TestingChannelTV"
+      }
+    ],
+    "sources": [
+      {
+        "label": "TestingUy: Edición 2021",
+        "url": "https://testinguy.org/edicion-2021/"
+      },
+      {
+        "label": "CUTI: «Vuelve TestingUy»",
+        "url": "https://cuti.org.uy/en/destacados/vuelve-testinguy/"
+      }
+    ]
+  }
+}

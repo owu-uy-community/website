@@ -7,8 +7,6 @@ import { formatDate } from "lib/timeline/format";
 import { youtubeId } from "lib/timeline/image";
 import type { GivenTalk } from "lib/timeline/people";
 
-import { SpeakerNames } from "./Organizers";
-
 const LINK =
   "text-zinc-300 underline decoration-white/20 underline-offset-4 transition-colors hover:text-white hover:decoration-yellow-400";
 const BUTTON =
@@ -16,18 +14,9 @@ const BUTTON =
 
 /**
  * Talks with the event they were given at: the video's thumbnail when there's one (and when the
- * list has any), the speakers linked to their profiles, the video and the slides.
+ * list has any), the video and the slides. No speakers: the history names no one.
  */
-export default function Talks({
-  talks,
-  current,
-  className,
-}: {
-  talks: GivenTalk[];
-  /** The profile the list is on: its own name isn't a link */
-  current?: string;
-  className?: string;
-}) {
+export default function Talks({ talks, className }: { talks: GivenTalk[]; className?: string }) {
   const { community } = getTimeline();
   const thumbnails = talks.some(({ talk }) => talk.video);
 
@@ -35,8 +24,6 @@ export default function Talks({
     <ol className={cn("flex flex-col divide-y divide-white/[0.06]", className)}>
       {talks.map(({ event, talk }, i) => {
         const id = talk.video ? youtubeId(talk.video) : null;
-        // On a profile, the others who gave it with them
-        const others = (talk.speakers ?? []).filter((speaker) => !current || speaker.person !== current);
         const name = community.get(event.community)?.name;
         return (
           <li key={`${event.slug}-${i}`} className="flex gap-4 py-4 first:pt-0">
@@ -79,19 +66,13 @@ export default function Talks({
               )
             ) : null}
             <div className="min-w-0 flex-1">
-              {/* The talk, on its event's page: its program, the photos, who organized it */}
+              {/* The talk, on its event's page: its program and the photos */}
               <Link
                 className="text-zinc-100 transition-colors hover:text-yellow-200"
                 href={`/timeline/${event.slug}#charlas`}
               >
                 {talk.title}
               </Link>
-              {others.length ? (
-                <p className="mt-0.5 text-sm text-zinc-300">
-                  {current ? "Con " : null}
-                  <SpeakerNames speakers={others} />
-                </p>
-              ) : null}
               <p className="mt-0.5 text-sm text-zinc-400">
                 <Link className={LINK} href={`/timeline/${event.slug}`}>
                   {event.title}

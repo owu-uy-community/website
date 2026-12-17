@@ -1,0 +1,2539 @@
+{
+  "conf:juegarte-san-carlos:2010-08-26": {
+    "talks": [
+      {
+        "title": "Videojuegos y educación"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20130411085443im_/http://uruguaygamer.com/wp-content/uploads/2010/07/30493_396551708556_133319138556_4265762_6414604_n.jpg",
+        "by": "Mundo Uno",
+        "source": "Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=364",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20121015120411im_/http://uruguaygamer.com/wp-content/uploads/2010/07/juegarteTN.jpg",
+        "by": "Mundo Uno",
+        "source": "Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=364",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Anuncio en Uruguay Gamer (archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=364"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay Gamer: «2da Muestra Interactiva de Videojuegos en San Carlos» (31/7/2010, archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=364"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2012-01-27": {
+    "venue": "Sala Interactiva, Torre de las Telecomunicaciones (Antel)",
+    "city": "Montevideo",
+    "attendance": "cupo de 30 participantes",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20120221151201im_/http://uruguaygamer.com/wp-content/uploads/2012/01/430357_10150489246826056_519806055_8852067_1871633473_n.jpg",
+        "by": "Uruguay Gamer",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834"
+      },
+      {
+        "src": "https://web.archive.org/web/20120221151201im_/http://uruguaygamer.com/wp-content/uploads/2012/01/mzhfdjkl.png",
+        "by": "Equipo del juego, vía Uruguay Gamer",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834"
+      },
+      {
+        "src": "https://web.archive.org/web/20120221151201im_/http://uruguaygamer.com/wp-content/uploads/2012/01/Ouroboros-Rage-Rush-1_0.png",
+        "by": "Equipo del juego, vía Uruguay Gamer",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20120221151201im_/http://uruguaygamer.com/wp-content/uploads/2012/01/Screenshot_1.jpg",
+        "by": "Equipo del juego, vía Uruguay Gamer",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20120221151201im_/http://uruguaygamer.com/wp-content/uploads/2012/01/Press.png",
+        "by": "Equipo del juego, vía Uruguay Gamer",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Los juegos creados, en Uruguay Gamer (archivado)",
+        "url": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834"
+      },
+      {
+        "label": "Anuncio en Uruguay Gamer (archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=781"
+      },
+      {
+        "label": "Nota de la Universidad ORT",
+        "url": "https://www.ort.edu.uy/en/55821/32/-global-game-jam-uruguay-with-support-from-antel-and-the-university-of-the-republic-ort-in-uruguay.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay Gamer: Global Game Jam – Uruguay! (archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=781"
+      },
+      {
+        "label": "Uruguay Gamer: Hoy arranca la Global Game Jam Uruguay (archivado)",
+        "url": "https://web.archive.org/web/2013/http://uruguaygamer.com/?p=828"
+      },
+      {
+        "label": "Uruguay Gamer: Los juegos creados en 48hs (archivado)",
+        "url": "https://web.archive.org/web/20120221151201/http://uruguaygamer.com/?p=834"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam Uruguay con el apoyo de Antel",
+        "url": "https://www.ort.edu.uy/en/55821/32/-global-game-jam-uruguay-with-support-from-antel-and-the-university-of-the-republic-ort-in-uruguay.html"
+      }
+    ]
+  },
+  "conf:edujam:2012-05-11": {
+    "talks": [
+      {
+        "title": "Centro Ceibal (Uruguay)",
+        "slides": "https://drive.google.com/file/d/0B_OBnPx3j6dzdGhsNlBuNXYxSDA/view"
+      },
+      {
+        "title": "Fundación Quirós Tanzi (Costa Rica)",
+        "slides": "https://docs.google.com/presentation/d/1dn3iegmyZBHm4k1r1ZPV1X7mVq5sjfc3pK96CbJBQUQ/edit"
+      },
+      {
+        "title": "De la tortuga al robot Butiá: experiencias en el uso de TortugArte en la escuela primaria",
+        "slides": "https://drive.google.com/file/d/0B_OBnPx3j6dzVDlRcmk2TENHeVU/view"
+      },
+      {
+        "title": "Tortuga y sensores: cómo el hardware y software abierto potencia a los estudiantes y sus comunidades",
+        "slides": "https://drive.google.com/file/d/0B_OBnPx3j6dzVnlYNWdQdE93VjQ/view"
+      },
+      {
+        "title": "Entrega de los Premios Terrón 2012",
+        "video": "https://www.youtube.com/watch?v=noe4wdjFcdg"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/noe4wdjFcdg/hqdefault.jpg",
+        "by": "arandu",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=noe4wdjFcdg"
+      },
+      {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVVHnLmHDyyaJyAc5IcgYYD_W0JnylzlsFhbz6UKdXbGbfk8thqcOAPjxWb5lP3KiK7YgBXFWPPBZDgVwlA0JHpJ8YdQ0x94Ta51qzGRlzzA1PgFppGqscjDWQxPr5kWK_6UNPb6r4pdnl/s1600/Premios+Terron+2012+fdo+negro.jpg",
+        "by": "ceibalJAM!",
+        "source": "Sitio de eduJAM! 2012",
+        "page": "http://edujam2012.blogspot.com/p/premios-terron-2012.html",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio oficial (blog de eduJAM! 2012)",
+        "url": "http://edujam2012.blogspot.com/"
+      },
+      {
+        "label": "Presentaciones",
+        "url": "http://edujam2012.blogspot.com/p/presentaciones.html"
+      },
+      {
+        "label": "Premios Terrón: ganadores",
+        "url": "http://edujam2012.blogspot.com/p/nominados.html"
+      },
+      {
+        "label": "Video de la entrega de premios",
+        "url": "https://www.youtube.com/watch?v=noe4wdjFcdg"
+      },
+      {
+        "label": "Participantes internacionales (wiki de Sugar Labs)",
+        "url": "https://wiki.sugarlabs.org/go/EduJAM/2012"
+      },
+      {
+        "label": "Sugar Code Sprint (wiki de Sugar Labs)",
+        "url": "https://wiki.sugarlabs.org/go/EduJAM/CodeSprint"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eduJAM! 2012: objetivos del encuentro",
+        "url": "http://edujam2012.blogspot.com/2012/02/objetivos-del-edujam-2012.html"
+      },
+      {
+        "label": "eduJAM! 2012: presentaciones",
+        "url": "http://edujam2012.blogspot.com/p/presentaciones.html"
+      },
+      {
+        "label": "eduJAM! 2012: Premios Terrón 2012",
+        "url": "http://edujam2012.blogspot.com/p/premios-terron-2012.html"
+      },
+      {
+        "label": "eduJAM! 2012: ganadores de los Premios Terrón",
+        "url": "http://edujam2012.blogspot.com/p/nominados.html"
+      },
+      {
+        "label": "eduJAM! 2012: sponsors",
+        "url": "http://edujam2012.blogspot.com/p/sponsors.html"
+      },
+      {
+        "label": "Sugar Labs wiki: EduJAM/2012",
+        "url": "https://wiki.sugarlabs.org/go/EduJAM/2012"
+      },
+      {
+        "label": "Sugar Labs wiki: EduJAM/CodeSprint",
+        "url": "https://wiki.sugarlabs.org/go/EduJAM/CodeSprint"
+      }
+    ]
+  },
+  "conf:juegarte-san-carlos:2012-08-31": {
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20160530124740im_/http://uruguaygamer.com/wp-content/uploads/2012/08/AFICHES-PUBLICIDAD-723x1024.jpg",
+        "by": "Mundo Uno",
+        "source": "Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=1030",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Anuncio en Uruguay Gamer (archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=1030"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay Gamer: «JuegArte 2012 – Muestra Interactiva de Juegos en San Carlos» (2/8/2012, archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=1030"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2013-01-25": {
+    "venue": "Sala Interactiva, Torre de las Telecomunicaciones (Antel) y A+ Escuela de Artes Visuales (Bv. Artigas 1133)",
+    "city": "Montevideo",
+    "attendance": "49 participantes (El Observador)",
+    "photos": [
+      {
+        "src": "https://media.elobservador.com.uy/p/7509f507c10441f86bb4e9f0c896725e/adjuntos/362/imagenes/100/432/0100432401/1200x675/smart/0000343475webp.webp",
+        "by": "El Observador",
+        "source": "El Observador",
+        "page": "https://www.elobservador.com.uy/nota/el-latir-del-global-game-jam--2013129500"
+      },
+      {
+        "src": "https://web.archive.org/web/20130215191850im_/http://globalgamejam.org/sites/default/files/styles/large/public/screenshots/2013/press_49.jpg",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20130215191850/http://uruguaygamer.com/?p=1204",
+        "banner": true
+      },
+      {
+        "src": "https://web.archive.org/web/20130215191850im_/http://globalgamejam.org/sites/default/files/styles/large/public/screenshots/2013/title_14.png",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20130215191850/http://uruguaygamer.com/?p=1204"
+      },
+      {
+        "src": "https://web.archive.org/web/20130215191850im_/http://globalgamejam.org/sites/default/files/styles/large/public/screenshots/2013/TitleScreen_0.jpg",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20130215191850/http://uruguaygamer.com/?p=1204"
+      },
+      {
+        "src": "https://web.archive.org/web/20130215191850im_/http://globalgamejam.org/sites/default/files/styles/large/public/screenshots/2013/Latin_Lovers_001.jpg",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Sitio de Uruguay Gamer (archivado)",
+        "page": "https://web.archive.org/web/20130215191850/http://uruguaygamer.com/?p=1204",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Los juegos creados, en Uruguay Gamer (archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=1204"
+      },
+      {
+        "label": "El latir del Global Game Jam, en El Observador",
+        "url": "https://www.elobservador.com.uy/nota/el-latir-del-global-game-jam--2013129500"
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Observador: Uruguay jugará con el Global Game Jam",
+        "url": "https://www.elobservador.com.uy/nota/uruguay-jugara-con-el-global-game-jam-201312514300"
+      },
+      {
+        "label": "El Observador: El latir del Global Game Jam",
+        "url": "https://www.elobservador.com.uy/nota/el-latir-del-global-game-jam--2013129500"
+      },
+      {
+        "label": "Uruguay Gamer: Los juegos realizados en 48hs (archivado)",
+        "url": "https://web.archive.org/web/2016/http://uruguaygamer.com/?p=1204"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam 2013 en Uruguay",
+        "url": "https://www.ort.edu.uy/en/56636/32/-iglobal-game-jam-2013-in-uruguay-supported-by-ort-university-uruguay.html"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2014-01-24": {
+    "venue": "Torre de las Telecomunicaciones (Guatemala 1075) y A+ Escuela de Artes Visuales (Bv. Artigas 1133)",
+    "city": "Montevideo",
+    "attendance": "48 jammers anotados en la Torre y 20 en A+",
+    "links": [
+      {
+        "label": "Juegos de la sede ORT/Antel en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20211018072736/https://v3.globalgamejam.org/2014/jam-sites/ggjuy-universidad-ortantel/games"
+      },
+      {
+        "label": "Juegos de la sede A+ en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20211018075318/https://v3.globalgamejam.org/2014/jam-sites/escuela-de-artes-visuales/games"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam 2014 en Uruguay",
+        "url": "https://www.ort.edu.uy/en/57093/32/-iglobal-game-jam-2014-in-uruguay-organized-by-ort-university-uruguay.html"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Anuario 2014",
+        "url": "https://www.ort.edu.uy/anuario-2014/70/"
+      },
+      {
+        "label": "Global Game Jam: sede #GGJUY Universidad ORT/Antel (archivado)",
+        "url": "https://web.archive.org/web/20240625012449/https://v3.globalgamejam.org/2014/jam-sites/ggjuy-universidad-ortantel"
+      },
+      {
+        "label": "Global Game Jam: sede A+ Escuela de Artes Visuales (archivado)",
+        "url": "https://web.archive.org/web/20251129062815/https://v3.globalgamejam.org/2014/jam-sites/escuela-de-artes-visuales"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2015-01-23": {
+    "venue": "Torre de las Telecomunicaciones, sala Idea Vilariño (Guatemala 1075) y A+ Escuela de Artes Visuales (Bv. Artigas 1133)",
+    "city": "Montevideo",
+    "attendance": "73 participantes (El Observador)",
+    "links": [
+      {
+        "label": "Juegos de la sede ORT/Antel en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20210919231407/https://v3.globalgamejam.org/2015/jam-sites/ggjuy-universidad-ortantel/games"
+      },
+      {
+        "label": "Nota de 180: 48 horas para hacer un videojuego (PDF)",
+        "url": "https://www.ort.edu.uy/innovaportal/file/26361/1/global-game-jam-2015-ort-180.pdf"
+      },
+      {
+        "label": "Nota de El Observador: Videojuegos contra reloj (PDF)",
+        "url": "https://www.ort.edu.uy/innovaportal/file/26363/1/global-game-jam-2015-ort-elobservador.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam 2015 en Uruguay",
+        "url": "https://www.ort.edu.uy/en/57865/32/global-game-jam-2015-in-uruguay-organized-by-the-ort-university-of-uruguay.html"
+      },
+      {
+        "label": "180: 48 horas para hacer un videojuego (recorte en PDF)",
+        "url": "https://www.ort.edu.uy/innovaportal/file/26361/1/global-game-jam-2015-ort-180.pdf"
+      },
+      {
+        "label": "El Observador (Cromo): Videojuegos contra reloj (recorte en PDF)",
+        "url": "https://www.ort.edu.uy/innovaportal/file/26363/1/global-game-jam-2015-ort-elobservador.pdf"
+      },
+      {
+        "label": "Global Game Jam: sede #GGJUY Universidad ORT/ANTEL (archivado)",
+        "url": "https://web.archive.org/web/20240916001929/https://v3.globalgamejam.org/2015/jam-sites/ggjuy-universidad-ortantel"
+      }
+    ]
+  },
+  "conf:winterjam-uruguay:2015-07": {
+    "attendance": "entre 50 y 60 participantes, 8 equipos",
+    "venue": "Ingenio, incubadora del LATU (Av. Italia 6201)",
+    "links": [
+      {
+        "label": "Crónica de Ingenio (archivada)",
+        "url": "https://web.archive.org/web/20170728044335/http://www.ingenio.org.uy/index.php/761-winterjam-julio-2015"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ingenio: «WinterJam - Julio 2015» (23/7/2015, archivado)",
+        "url": "https://web.archive.org/web/20170728044335/http://www.ingenio.org.uy/index.php/761-winterjam-julio-2015"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Winter Jam 2016 (anuncio, menciona la primera edición)",
+        "url": "https://www.ort.edu.uy/novedades/winter-jam-2016"
+      },
+      {
+        "label": "Universidad ORT Uruguay: WinterJam 2017",
+        "url": "https://www.ort.edu.uy/novedades/winter-jam-2017"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2016-01-29": {
+    "venue": "Torre de las Telecomunicaciones, sala Idea Vilariño (Guatemala 1075) y A+ Escuela de Artes Visuales (Bv. Artigas 1133)",
+    "city": "Montevideo",
+    "attendance": "56 jammers anotados en la Torre y 32 en A+",
+    "photos": [
+      {
+        "src": "https://web.archive.org/web/20240717230217im_/https://v3.globalgamejam.org/sites/default/files/styles/game_listing__wide/public/game/featured_image/bg_home_0.png?itok=sHtJD6FF&timestamp=1454270558",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Global Game Jam (archivado)",
+        "page": "https://web.archive.org/web/20240717230217/https://v3.globalgamejam.org/2016/jam-sites/ggjuy-universidad-ortantel/games"
+      },
+      {
+        "src": "https://web.archive.org/web/20240717230217im_/https://v3.globalgamejam.org/sites/default/files/styles/game_listing__wide/public/game/featured_image/inicio_9.png?itok=gAaVBtL9&timestamp=1454271781",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Global Game Jam (archivado)",
+        "page": "https://web.archive.org/web/20240717230217/https://v3.globalgamejam.org/2016/jam-sites/ggjuy-universidad-ortantel/games"
+      },
+      {
+        "src": "https://web.archive.org/web/20240717230217im_/https://v3.globalgamejam.org/sites/default/files/styles/game_listing__wide/public/game/featured_image/maintitlepng.png?itok=bi1777Wo&timestamp=1454296608",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Global Game Jam (archivado)",
+        "page": "https://web.archive.org/web/20240717230217/https://v3.globalgamejam.org/2016/jam-sites/ggjuy-universidad-ortantel/games"
+      },
+      {
+        "src": "https://web.archive.org/web/20240717230217im_/https://v3.globalgamejam.org/sites/default/files/styles/game_listing__wide/public/game/featured_image/jesunicorn.png?itok=ebxTaej6&timestamp=1454268492",
+        "by": "Equipo del juego (globalgamejam.org)",
+        "source": "Global Game Jam (archivado)",
+        "page": "https://web.archive.org/web/20240717230217/https://v3.globalgamejam.org/2016/jam-sites/ggjuy-universidad-ortantel/games"
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos de la sede ORT/Antel en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20240717230217/https://v3.globalgamejam.org/2016/jam-sites/ggjuy-universidad-ortantel/games"
+      },
+      {
+        "label": "Juegos de la sede A+ en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20240422194154/https://v3.globalgamejam.org/2016/jam-sites/escuela-de-artes-visuales/games"
+      },
+      {
+        "label": "Global Game Jam 2016: videojuegos en 48 horas, en CUTI",
+        "url": "https://cuti.org.uy/noticias/de-socios/global-game-jam-2016-videojuegos-en-48-horas/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam Uruguay 2016",
+        "url": "https://www.ort.edu.uy/novedades/global-game-jam-uruguay-2016"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam 2016 en Uruguay",
+        "url": "https://www.ort.edu.uy/novedades/global-game-jam-2016-en-uruguay"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Anuario 2016",
+        "url": "https://www.ort.edu.uy/anuario-2016/78/"
+      },
+      {
+        "label": "CUTI (vía El País): Global Game Jam 2016, videojuegos en 48 horas",
+        "url": "https://cuti.org.uy/noticias/de-socios/global-game-jam-2016-videojuegos-en-48-horas/"
+      },
+      {
+        "label": "Global Game Jam: sede #GGJUY Universidad ORT/Antel (archivado)",
+        "url": "https://web.archive.org/web/20240913181005/https://v3.globalgamejam.org/2016/jam-sites/ggjuy-universidad-ortantel"
+      },
+      {
+        "label": "Global Game Jam: sede A+ Escuela de Artes Visuales (archivado)",
+        "url": "https://web.archive.org/web/20240424232011/https://v3.globalgamejam.org/2016/jam-sites/escuela-de-artes-visuales"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2016-04-23": {
+    "venue": "Torre de las Telecomunicaciones de Antel, Guatemala 1075",
+    "photos": [
+      {
+        "src": "https://s3.amazonaws.com/files.open.nasa.gov/spaceapps/media/e3c2bd47-25d0-483b-8a29-8763ba44d099.jpg",
+        "by": "NASA Space Apps Challenge",
+        "source": "Sitio de NASA Space Apps 2016",
+        "page": "https://2016.spaceappschallenge.org/locations/montevideo-uruguay"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página de la sede en spaceappschallenge.org",
+        "url": "https://2016.spaceappschallenge.org/locations/montevideo-uruguay"
+      },
+      {
+        "label": "Proyecto Hercules",
+        "url": "https://2016.spaceappschallenge.org/challenges/space-station/astrocize/projects/hercules"
+      },
+      {
+        "label": "Proyecto Pastora",
+        "url": "https://2016.spaceappschallenge.org/challenges/earth/emobile-pastoralism/projects/pastora"
+      },
+      {
+        "label": "Proyecto Olympus Mons",
+        "url": "https://2016.spaceappschallenge.org/challenges/mars/space-route-66/projects/olympus-mons"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Space Apps 2016: sede Torre de las Telecomunicaciones ANTEL, Montevideo",
+        "url": "https://2016.spaceappschallenge.org/locations/montevideo-uruguay"
+      }
+    ]
+  },
+  "conf:winterjam-uruguay:2016-08-06": {
+    "attendance": "más de 70 participantes",
+    "venue": "Ingenio, edificio Los Naranjos, LATU",
+    "photos": [
+      {
+        "src": "https://fd.ort.edu.uy/innovaportal/file/43057/1/winter_jam.jpg",
+        "by": "Universidad ORT Uruguay",
+        "source": "Sitio de la Universidad ORT Uruguay",
+        "page": "https://www.ort.edu.uy/novedades/winterjam-2016"
+      },
+      {
+        "src": "https://fi.ort.edu.uy/innovaportal/file/42644/1/winterjam16_tw.png",
+        "by": "Universidad ORT Uruguay e Ingenio",
+        "source": "Sitio de la Universidad ORT Uruguay",
+        "page": "https://www.ort.edu.uy/novedades/winter-jam-2016",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Crónica de ORT",
+        "url": "https://www.ort.edu.uy/novedades/winterjam-2016"
+      },
+      {
+        "label": "Anuncio de ORT",
+        "url": "https://www.ort.edu.uy/novedades/winter-jam-2016"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: «WinterJam 2016» (8/8/2016)",
+        "url": "https://www.ort.edu.uy/novedades/winterjam-2016"
+      },
+      {
+        "label": "Universidad ORT Uruguay: «Winter Jam 2016» (12/7/2016)",
+        "url": "https://www.ort.edu.uy/novedades/winter-jam-2016"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2017-01-20": {
+    "venue": "Sinergia Cowork Palermo (Gonzalo Ramírez 1676) y A+ Escuela de Artes Visuales (Bv. Artigas 1133)",
+    "city": "Montevideo",
+    "attendance": "83 participantes en la sede ORT/Sinergia; 28 jammers anotados en A+",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/668/32460620086_a7e94ea5eb_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32460620086/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/499/31657876244_9a2473a24a_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31657876244/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/351/32122538950_f88815d827_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32122538950/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/281/32501126135_2de44ea5cb_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32501126135/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/431/32460571556_e11df49ff1_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32460571556/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/685/32349154672_f12d1ffe64_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32349154672/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/546/32460573486_9b71b702c3_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32460573486/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/307/32460576356_24570c061b_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32460576356/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/722/32122527390_c76340c019_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32122527390/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/324/32349180722_7fccd158c0_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32349180722/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/701/32349160482_54874177a2_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32349160482/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/747/31689795123_b70af7ab30_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31689795123/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/680/32501129995_526f37de81_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32501129995/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/506/32349174632_e0acd206b2_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32349174632/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/660/31689791483_9dc5ea6d2e_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31689791483/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/385/32349186532_820dde7afd_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/32349186532/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/369/31657856164_2c3f254412_b.jpg",
+        "by": "Facultad de Comunicación y Diseño, Universidad ORT Uruguay",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31657856164/in/album-72157679535169715/",
+        "license": "Todos los derechos reservados"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr (Universidad ORT, Comunicación y Diseño)",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157679535169715"
+      },
+      {
+        "label": "Juegos de la sede en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20240921021111/https://v3.globalgamejam.org/2017/jam-sites/ggjuy-universidad-ortsinergia/games"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: Récord en Global Game Jam 2017",
+        "url": "https://www.ort.edu.uy/novedades/global-game-jam-2017"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam en Uruguay 2017",
+        "url": "https://www.ort.edu.uy/novedades/global-game-jam-uruguay-2017"
+      },
+      {
+        "label": "Global Game Jam: juegos de la sede GGJUY Universidad ORT/Sinergia (archivado)",
+        "url": "https://web.archive.org/web/20240921021111/https://v3.globalgamejam.org/2017/jam-sites/ggjuy-universidad-ortsinergia/games"
+      },
+      {
+        "label": "Álbum de Flickr de la Facultad de Comunicación y Diseño (ORT)",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157679535169715"
+      },
+      {
+        "label": "Global Game Jam: sede #GGJUY Universidad ORT/Sinergia (archivado)",
+        "url": "https://web.archive.org/web/20240917112658/https://v3.globalgamejam.org/2017/jam-sites/ggjuy-universidad-ortsinergia"
+      },
+      {
+        "label": "Global Game Jam: sede A+ Escuela de Artes Visuales (archivado)",
+        "url": "https://web.archive.org/web/20240907211414/https://v3.globalgamejam.org/2017/jam-sites/escuela-de-artes-visuales"
+      }
+    ]
+  },
+  "conf:winterjam-uruguay:2017-08-05": {
+    "attendance": "alrededor de 70 participantes",
+    "venue": "Ingenio, edificio Los Naranjos, LATU",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/4390/36110426970_8cc261d85e_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36110426970/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4392/36110426780_d97ec194af_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36110426780/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4406/36110426740_4179d698db_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36110426740/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4409/36369924121_20bf3cb935_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36369924121/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4379/36369924381_7ae041365d_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36369924381/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4383/36110427000_4f5798c811_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36110427000/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/4403/35698736923_69ea85129c_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/35698736923/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4396/36460971526_bda008516c_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36460971526/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/4384/36460971606_e54002fa31_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36460971606/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4376/36370141471_9359ee1f3d_c.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/36370141471/",
+        "license": "Todos los derechos reservados"
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/winterjam-uy-2017/entries"
+      },
+      {
+        "label": "Fotos en Flickr (ORT)",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157684955697183"
+      },
+      {
+        "label": "Capturas de los juegos en Flickr (ORT)",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157684866294084"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: «WinterJam 2017» (11/8/2017)",
+        "url": "https://www.ort.edu.uy/novedades/winter-jam-2017"
+      },
+      {
+        "label": "itch.io: WinterJam UY 2017",
+        "url": "https://itch.io/jam/winterjam-uy-2017"
+      },
+      {
+        "label": "Flickr: álbum «WinterJam-Tercera edición»",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157684955697183"
+      },
+      {
+        "label": "Flickr: álbum «WindJam-Videojuegos»",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157684866294084"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2018-01-26": {
+    "attendance": "52 jammers registrados en la sede ORT/Sinergia y 14 en Punta del Este",
+    "venue": "Sinergia Cowork Palermo, Av. Gonzalo Ramírez 1676 (sede ORT/Sinergia); Startup Cowork Cafe, Punta del Este",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/4673/40008931321_b4c654caa3_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008931321/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4670/39977475622_806b5b6cff_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39977475622/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4666/39111316125_53c8113d19_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39111316125/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4616/28230216279_9538d2065c_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/28230216279/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4609/39111316975_e3fd121da6_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39111316975/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4747/40008924751_49a05d61fa_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008924751/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4760/39111318385_f09ee87443_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39111318385/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4604/40008929581_57458fd29d_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008929581/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4632/39977472772_5a75ed9126_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39977472772/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/4661/40008932431_a40f4c7eda_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008932431/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/4762/40008928201_362a7b9063_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008928201/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4667/40008933441_3d7e226940_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008933441/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4707/39977475332_214d77eefa_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39977475332/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4723/39111321645_ce11f6841f_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39111321645/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4628/39111320605_0f3710b446_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/39111320605/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4658/40008925721_0ee6e9d85c_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/40008925721/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4628/28230214359_e95e95a427_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/28230214359/",
+        "license": "Todos los derechos reservados"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fotos en Flickr (Universidad ORT)",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157692125684514"
+      },
+      {
+        "label": "Sede ORT/Sinergia en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/2024/https://v3.globalgamejam.org/2018/jam-sites/ggjuy-ortsinergia-cowork"
+      },
+      {
+        "label": "Juegos de la sede ORT/Sinergia (archivado)",
+        "url": "https://web.archive.org/web/20251128212240/https://v3.globalgamejam.org/2018/jam-sites/ggjuy-ortsinergia-cowork/games"
+      },
+      {
+        "label": "Sede Punta del Este en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/2024/https://v3.globalgamejam.org/2018/jam-sites/punta-del-este"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: Global Game Jam 2018",
+        "url": "https://www.ort.edu.uy/novedades/global-game-jam-2018"
+      },
+      {
+        "label": "Anuario 2018 de la Universidad ORT Uruguay",
+        "url": "https://www.ort.edu.uy/anuario-2018/72/"
+      },
+      {
+        "label": "globalgamejam.org: sede GGJUY ORT/Sinergia Cowork (archivado)",
+        "url": "https://web.archive.org/web/20240713185931/https://v3.globalgamejam.org/2018/jam-sites/ggjuy-ortsinergia-cowork"
+      },
+      {
+        "label": "globalgamejam.org: juegos de la sede ORT/Sinergia (archivado)",
+        "url": "https://web.archive.org/web/20251128212240/https://v3.globalgamejam.org/2018/jam-sites/ggjuy-ortsinergia-cowork/games"
+      },
+      {
+        "label": "globalgamejam.org: sede Punta del Este (archivado)",
+        "url": "https://web.archive.org/web/20251125122350/https://v3.globalgamejam.org/2018/jam-sites/punta-del-este"
+      },
+      {
+        "label": "Álbum «Global Game Jam - enero 2018» en Flickr",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157692125684514"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2019-01-25": {
+    "attendance": "más de 100 personas en cuatro sedes (unas 50 en Jalea/ORT y 20 en Punta del Este)",
+    "photos": [
+      {
+        "src": "https://live.staticflickr.com/7916/46908833351_0cf16e26b2_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/46908833351/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7877/33033566158_95472888d6_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/33033566158/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7817/46908830281_5dd2d5a1c0_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/46908830281/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7887/31967800097_55de87cf48_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967800097/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7898/31967800517_41698412c5_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967800517/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7840/31967801137_bcdcfc8443_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967801137/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4856/31967801837_5c368c8e30_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967801837/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4905/31967802637_c21727f9e8_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967802637/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4890/31967803507_55632c745b_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967803507/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4819/31967804267_062943c7ff_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967804267/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4905/31967799457_f1bf82beb6_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967799457/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7920/46183899754_6a0529751a_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/46183899754/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4844/46908826801_b3c5a0b3c7_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/46908826801/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4823/46908828341_2294c7379e_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/46908828341/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7872/33033590038_08f548878f_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/33033590038/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/4888/46183898734_281533072b_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/46183898734/",
+        "license": "Todos los derechos reservados",
+        "banner": true
+      },
+      {
+        "src": "https://live.staticflickr.com/7879/31967798117_6161bccbb7_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967798117/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/7831/31967799807_bcbf2befd4_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967799807/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://live.staticflickr.com/4870/31967810567_7918ec285c_b.jpg",
+        "by": "Universidad ORT Uruguay – Facultad de Comunicación y Diseño",
+        "source": "Flickr",
+        "page": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/31967810567/",
+        "license": "Todos los derechos reservados"
+      },
+      {
+        "src": "https://media.elobservador.com.uy/p/0d4eb54132676c1225a2edc80ca648c8/adjuntos/362/imagenes/100/461/0100461476/1000x0/smart/1549027154001webp.webp",
+        "by": "El Observador",
+        "source": "El Observador",
+        "page": "https://www.elobservador.com.uy/nota/veintidos-juegos-uruguayos-creados-en-un-fin-de-semana-2019235051",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sede Punta del Este en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20191015115839/https://globalgamejam.org/2019/jam-sites/global-game-jam-punta-del-este-uruguay"
+      },
+      {
+        "label": "Fotos en Flickr (Universidad ORT)",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157704738227201"
+      },
+      {
+        "label": "Sede Jalea/Universidad ORT en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/2024/https://v3.globalgamejam.org/2019/jam-sites/ggjuy-jaleauniversidad-ort"
+      },
+      {
+        "label": "Juegos de la sede Jalea/ORT (archivado)",
+        "url": "https://web.archive.org/web/20240716085347/https://v3.globalgamejam.org/2019/jam-sites/ggjuy-jaleauniversidad-ort/games"
+      },
+      {
+        "label": "Nota en El Observador",
+        "url": "https://www.elobservador.com.uy/nota/veintidos-juegos-uruguayos-creados-en-un-fin-de-semana-2019235051"
+      }
+    ],
+    "sources": [
+      {
+        "label": "globalgamejam.org: sede Punta del Este 2019 (archivado)",
+        "url": "https://web.archive.org/web/20191015115839/https://globalgamejam.org/2019/jam-sites/global-game-jam-punta-del-este-uruguay"
+      },
+      {
+        "label": "globalgamejam.org: juegos de la sede Punta del Este 2019 (archivado)",
+        "url": "https://web.archive.org/web/20191015111421/https://globalgamejam.org/2019/jam-sites/global-game-jam-punta-del-este-uruguay/games"
+      },
+      {
+        "label": "El Observador: Veintidós juegos uruguayos creados en un fin de semana",
+        "url": "https://www.elobservador.com.uy/nota/veintidos-juegos-uruguayos-creados-en-un-fin-de-semana-2019235051"
+      },
+      {
+        "label": "Universidad ORT Uruguay: Los 10 años de GGJ",
+        "url": "https://www.ort.edu.uy/novedades/los-10-anios-de-ggj"
+      },
+      {
+        "label": "Anuario 2019 de la Universidad ORT Uruguay",
+        "url": "https://www.ort.edu.uy/anuario-2019/72/"
+      },
+      {
+        "label": "globalgamejam.org: sede #GGJUY Jalea/Universidad ORT (archivado)",
+        "url": "https://web.archive.org/web/20240718231321/https://v3.globalgamejam.org/2019/jam-sites/ggjuy-jaleauniversidad-ort"
+      },
+      {
+        "label": "globalgamejam.org: juegos de la sede Jalea/ORT (archivado)",
+        "url": "https://web.archive.org/web/20240716085347/https://v3.globalgamejam.org/2019/jam-sites/ggjuy-jaleauniversidad-ort/games"
+      },
+      {
+        "label": "Álbum «Global Game Jam - enero 2019» en Flickr",
+        "url": "https://www.flickr.com/photos/universidad-ort-uruguay-fcd/albums/72157704738227201"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2019-10-18": {
+    "attendance": "201 participantes y 23 equipos en 4 sedes (148 personas y 11 equipos en Montevideo)",
+    "venue": "Fundación Los Pinos, Av. San Martín 5654 (Casavalle); también UTEC ITR Centro-Sur (Durazno), ITR Suroeste (Fray Bentos) e ITR Norte (Rivera)",
+    "photos": [
+      {
+        "src": "https://2019.spaceappschallenge.org/assets/team-photos/CRFXYvW81pEOmeZHixbUqJJUHbg=/11679/fill-618x348.jpeg",
+        "by": "Equipo Kepler",
+        "source": "Sitio de NASA Space Apps 2019",
+        "page": "https://2019.spaceappschallenge.org/challenges/earths-oceans/internet-ocean/teams/kepler-2"
+      },
+      {
+        "src": "https://2019.spaceappschallenge.org/assets/team-photos/gJ-plgcN8QEgEATf7YvCi_GMr_c=/8908/fill-618x348.jpeg",
+        "by": "Equipo LiveCommunityProject",
+        "source": "Sitio de NASA Space Apps 2019",
+        "page": "https://2019.spaceappschallenge.org/challenges/our-moon/dust-yourself-and-try-again/teams/livecommunityproject"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sede Montevideo en spaceappschallenge.org",
+        "url": "https://2019.spaceappschallenge.org/locations/montevideo/"
+      },
+      {
+        "label": "Proyecto Feeling the Data (finalista global)",
+        "url": "https://2019.spaceappschallenge.org/challenges/planets-near-and-far/raiders-lost-data/teams/feeling-the-data/project"
+      },
+      {
+        "label": "Edición 2019 en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2019"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Space Apps 2019: sede Montevideo",
+        "url": "https://2019.spaceappschallenge.org/locations/montevideo/"
+      },
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2019",
+        "url": "https://www.spaceuruguay.org/spaceapps/2019"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2020-01-31": {
+    "attendance": "44 jammers registrados en la sede Etermax Montevideo (cupo de 50) y 17 en Punta del Este",
+    "venue": "Sinergia Palermo, Av. Gonzalo Ramírez 1676 (sede Etermax Montevideo); Startup Cowork Cafe, Punta del Este",
+    "links": [
+      {
+        "label": "Sede Punta del Este en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20210225192904/https://globalgamejam.org/2020/jam-sites/global-game-jam-punta-del-este-2020"
+      },
+      {
+        "label": "Juegos de la sede Etermax Montevideo (archivado)",
+        "url": "https://web.archive.org/web/20210303082450/https://globalgamejam.org/2020/jam-sites/etermax-montevideo/games"
+      },
+      {
+        "label": "Sede Etermax Montevideo en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/2024/https://v3.globalgamejam.org/2020/jam-sites/etermax-montevideo"
+      }
+    ],
+    "sources": [
+      {
+        "label": "globalgamejam.org: sede Punta del Este 2020 (archivado)",
+        "url": "https://web.archive.org/web/20210225192904/https://globalgamejam.org/2020/jam-sites/global-game-jam-punta-del-este-2020"
+      },
+      {
+        "label": "globalgamejam.org: juegos de la sede Punta del Este 2020 (archivado)",
+        "url": "https://web.archive.org/web/20210225201011/https://globalgamejam.org/2020/jam-sites/global-game-jam-punta-del-este-2020/games"
+      },
+      {
+        "label": "globalgamejam.org: juegos de la sede Etermax Montevideo (archivado)",
+        "url": "https://web.archive.org/web/20210303082450/https://globalgamejam.org/2020/jam-sites/etermax-montevideo/games"
+      },
+      {
+        "label": "globalgamejam.org: sede Etermax Montevideo (archivado)",
+        "url": "https://web.archive.org/web/20240716051904/https://v3.globalgamejam.org/2020/jam-sites/etermax-montevideo"
+      },
+      {
+        "label": "Infobae: Global Game Jam 20 en Argentina, o cómo hacer un videojuego en 48 horas",
+        "url": "https://www.infobae.com/gaming/2020/02/02/global-game-jam-20-en-argentina-o-como-hacer-un-videojuego-en-48-horas/"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2020-10-02": {
+    "attendance": "441 participantes, 62 equipos",
+    "talks": [
+      {
+        "title": "Introducción a la ciencia de datos (taller previo)"
+      },
+      {
+        "title": "Cómo leer los datos de la NASA: herramientas para resolver los desafíos"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://2020.spaceappschallenge.org/assets/team-photos/c8C3VijxhWLeIY9BzXhDMYL4q1M=/21492/fill-618x348.jpeg",
+        "by": "Equipo «Prueba», sede Montevideo",
+        "source": "Sitio de NASA Space Apps 2020",
+        "page": "https://2020.spaceappschallenge.org/challenges/observe/one-health-approach/teams/prueba-1",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sede Montevideo en spaceappschallenge.org",
+        "url": "https://2020.spaceappschallenge.org/locations/montevideo"
+      },
+      {
+        "label": "Equipos de la sede",
+        "url": "https://2020.spaceappschallenge.org/locations/montevideo/teams"
+      },
+      {
+        "label": "Edición 2020 en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2020"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Space Apps 2020: sede Montevideo",
+        "url": "https://2020.spaceappschallenge.org/locations/montevideo"
+      },
+      {
+        "label": "NASA Space Apps 2020: información y agenda de la sede Montevideo",
+        "url": "https://2020.spaceappschallenge.org/locations/montevideo/event"
+      },
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2020",
+        "url": "https://www.spaceuruguay.org/spaceapps/2020"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2021-01-29": {
+    "attendance": "62 jammers en la sede GGJUY, según la organización",
+    "venue": "En línea (Discord y YouTube)",
+    "city": "Montevideo (en línea)",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/GfG9IOoH6jQ/maxresdefault.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=GfG9IOoH6jQ",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/H7wm1Eb166s/maxresdefault.jpg",
+        "by": "Ro",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=H7wm1Eb166s",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/fn9a59rw3QE/maxresdefault.jpg",
+        "by": "Sebastian Leonardi",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=fn9a59rw3QE",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/WNuhf0HgG50/maxresdefault.jpg",
+        "by": "Alan Rubinoff",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=WNuhf0HgG50",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/sr3dEi0w0MA/maxresdefault.jpg",
+        "by": "Juan Carlos Mariño",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=sr3dEi0w0MA",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/0HtdtFk7zxY/maxresdefault.jpg",
+        "by": "Ignacio Fernández",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=0HtdtFk7zxY",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/Z0sx0uGAzH4/maxresdefault.jpg",
+        "by": "Bybo Universe",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=Z0sx0uGAzH4",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/4A5y4EgJAfQ/maxresdefault.jpg",
+        "by": "MErmolli",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=4A5y4EgJAfQ"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/HiN07EOdBpE/maxresdefault.jpg",
+        "by": "Just DanCold",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=HiN07EOdBpE"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/8klWAfNauPo/maxresdefault.jpg",
+        "by": "Juan Rodriguez",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=8klWAfNauPo",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos de la sede en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20220808221702/https://globalgamejam.org/2021/jam-sites/ggjuy/games"
+      },
+      {
+        "label": "Resumen del evento en el sitio de GGJUY",
+        "url": "http://ggjuy.wikidot.com/resumen"
+      },
+      {
+        "label": "Equipos y juegos",
+        "url": "http://ggjuy.wikidot.com/equipos"
+      },
+      {
+        "label": "Transmisiones del evento en YouTube",
+        "url": "https://www.youtube.com/playlist?list=PL1HbfHls5PqyHSnSVj3UInK6517DSmjZD"
+      },
+      {
+        "label": "Videos de los juegos en YouTube",
+        "url": "https://www.youtube.com/playlist?list=PL1HbfHls5PqxpiXmGHRuzkgG9PDfjCGzO"
+      },
+      {
+        "label": "Sede GGJUY en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/2024/https://v3.globalgamejam.org/2021/jam-sites/ggjuy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GGJUY: Resumen del evento",
+        "url": "http://ggjuy.wikidot.com/resumen"
+      },
+      {
+        "label": "GGJUY: Plan del evento",
+        "url": "http://ggjuy.wikidot.com/plan"
+      },
+      {
+        "label": "GGJUY: Equipos",
+        "url": "http://ggjuy.wikidot.com/equipos"
+      },
+      {
+        "label": "GGJUY: Inicio",
+        "url": "http://ggjuy.wikidot.com/home"
+      },
+      {
+        "label": "globalgamejam.org: sede GGJUY (archivado)",
+        "url": "https://web.archive.org/web/20240619072213/https://v3.globalgamejam.org/2021/jam-sites/ggjuy"
+      },
+      {
+        "label": "Game Developer: Global Game Jam Online (2021) Impact Report",
+        "url": "https://www.gamedeveloper.com/business/global-game-jam-online-2021-impact-report"
+      }
+    ]
+  },
+  "conf:jam2jam-winter-jam:2021-08-06": {
+    "attendance": "46 jammers en 10 equipos, según el resumen oficial (la página de la jam habla de unas 60 personas)",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/8KbWHVovWwg/maxres1.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=8KbWHVovWwg",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/8KbWHVovWwg/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=8KbWHVovWwg",
+        "banner": true
+      },
+      {
+        "src": "https://img.itch.zone/aW1nLzY2NzQ3MTgucG5n/original/OHRpmX.png",
+        "by": "Jam2Jam",
+        "source": "itch.io",
+        "page": "https://itch.io/jam/winter-jam-2021",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/winter-jam-2021/entries"
+      },
+      {
+        "label": "Resumen en la wiki de Jam2Jam",
+        "url": "http://ggjuy.wikidot.com/resumen-wj21"
+      },
+      {
+        "label": "Equipos e integrantes",
+        "url": "http://ggjuy.wikidot.com/equipos-wj21"
+      },
+      {
+        "label": "Transmisiones en YouTube (lista)",
+        "url": "https://www.youtube.com/playlist?list=PL1HbfHls5PqxVC91Lr2fNZSO1Lm6xZpmF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jam2Jam: resumen de la WinterJam 21",
+        "url": "http://ggjuy.wikidot.com/resumen-wj21"
+      },
+      {
+        "label": "Jam2Jam: plan de la WinterJam 21",
+        "url": "http://ggjuy.wikidot.com/plan-wj21"
+      },
+      {
+        "label": "Jam2Jam: temática de la WinterJam 21",
+        "url": "http://ggjuy.wikidot.com/tematica-wj21"
+      },
+      {
+        "label": "Jam2Jam: equipos de la WinterJam 21",
+        "url": "http://ggjuy.wikidot.com/equipos-wj21"
+      },
+      {
+        "label": "itch.io: Winter Jam 2021",
+        "url": "https://itch.io/jam/winter-jam-2021"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2021-10-02": {
+    "attendance": "261 personas y 22 equipos en la sede Montevideo; 40 equipos en las 5 sedes",
+    "venue": "Virtual (sedes Montevideo, Ciudad de la Costa, Durazno, Rocha y Salto)",
+    "links": [
+      {
+        "label": "Sede Montevideo en spaceappschallenge.org",
+        "url": "https://2021.spaceappschallenge.org/locations/montevideo-uruguay/"
+      },
+      {
+        "label": "Equipos de la sede Montevideo",
+        "url": "https://2021.spaceappschallenge.org/locations/montevideo-uruguay/teams"
+      },
+      {
+        "label": "Edición 2021 en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2021"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Space Apps 2021: sede Montevideo",
+        "url": "https://2021.spaceappschallenge.org/locations/montevideo-uruguay/"
+      },
+      {
+        "label": "NASA Space Apps 2021: información de la sede Montevideo",
+        "url": "https://2021.spaceappschallenge.org/locations/montevideo-uruguay/event"
+      },
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2021",
+        "url": "https://www.spaceuruguay.org/spaceapps/2021"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2022-01-28": {
+    "attendance": "45 jammers registrados",
+    "venue": "En línea (Discord y YouTube)",
+    "city": "Montevideo (en línea)",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/JOsdfC-XcZI/maxresdefault.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=JOsdfC-XcZI",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos de la sede en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20220816041705/https://globalgamejam.org/2022/jam-sites/jam2jam/games"
+      },
+      {
+        "label": "Apertura en YouTube",
+        "url": "https://www.youtube.com/watch?v=JOsdfC-XcZI"
+      },
+      {
+        "label": "Ronda de pitches en YouTube",
+        "url": "https://www.youtube.com/watch?v=rp6L2mhkobk"
+      },
+      {
+        "label": "Cierre y presentación de juegos en YouTube",
+        "url": "https://www.youtube.com/watch?v=wOBD7qb4dEc"
+      },
+      {
+        "label": "Plan del evento en el sitio de Jam2Jam",
+        "url": "http://ggjuy.wikidot.com/plan-ggj22"
+      },
+      {
+        "label": "Sede Jam2Jam en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/2024/https://v3.globalgamejam.org/2022/jam-sites/jam2jam"
+      }
+    ],
+    "sources": [
+      {
+        "label": "globalgamejam.org: juegos de la sede Jam2Jam (archivado)",
+        "url": "https://web.archive.org/web/20220816041705/https://globalgamejam.org/2022/jam-sites/jam2jam/games"
+      },
+      {
+        "label": "Jam2Jam: Plan GGJ 2022",
+        "url": "http://ggjuy.wikidot.com/plan-ggj22"
+      },
+      {
+        "label": "Jam2Jam: Temática GGJ 22",
+        "url": "http://ggjuy.wikidot.com/tematica-ggj22"
+      },
+      {
+        "label": "globalgamejam.org: sede Jam2Jam (archivado)",
+        "url": "https://web.archive.org/web/20240714223942/https://v3.globalgamejam.org/2022/jam-sites/jam2jam"
+      },
+      {
+        "label": "YouTube: Global Game Jam 2022 cierre de evento",
+        "url": "https://www.youtube.com/watch?v=wOBD7qb4dEc"
+      }
+    ]
+  },
+  "conf:jam2jam-winter-jam:2022-08-12": {
+    "attendance": "unos 70 jammers en 9 equipos (94 participantes según Jam2Jam)",
+    "venue": "En línea (Discord y transmisiones en YouTube)",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/hMefdi8VbdE/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=hMefdi8VbdE",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/XoTT8ZneIV0/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=XoTT8ZneIV0",
+        "banner": true
+      },
+      {
+        "src": "https://img.itch.zone/aW1nLzk3NzY3NDUucG5n/original/TQGmFr.png",
+        "by": "Jam2Jam",
+        "source": "itch.io",
+        "page": "https://itch.io/jam/winterjam-uy-2022",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/winterjam-uy-2022/entries"
+      },
+      {
+        "label": "Plan del evento en la wiki de Jam2Jam",
+        "url": "http://ggjuy.wikidot.com/plan-wj22"
+      }
+    ],
+    "sources": [
+      {
+        "label": "itch.io: Winter Jam 2022",
+        "url": "https://itch.io/jam/winterjam-uy-2022"
+      },
+      {
+        "label": "Jam2Jam: plan de la WinterJam 22",
+        "url": "http://ggjuy.wikidot.com/plan-wj22"
+      },
+      {
+        "label": "YouTube: «Winter Jam 2022 apertura»",
+        "url": "https://www.youtube.com/watch?v=hMefdi8VbdE"
+      },
+      {
+        "label": "Women in Games Uruguay: kit de la Charrúa Game Jam, con participantes por edición de Jam2Jam",
+        "url": "https://wig.uy/cgj"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2022-10-01": {
+    "attendance": "61 equipos en 5 sedes (29 en Montevideo)",
+    "venue": "Fundación Los Pinos (Montevideo) y North Schools (Ciudad de la Costa); Salto, Durazno y Rocha en línea",
+    "talks": [
+      {
+        "title": "Lanzamiento de prensa de NASA Space Apps Uruguay 2022"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/20221029_144615.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/Nasa10.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/Nasa15.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/Nasa14.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/Nasa25.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/20221029_141520.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/20221029_141313.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/Nasa28.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2022/Nasa4.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2022"
+      }
+    ],
+    "links": [
+      {
+        "label": "Edición 2022 y galería en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "label": "Sede Montevideo en spaceappschallenge.org",
+        "url": "https://2022.spaceappschallenge.org/locations/montevideo"
+      },
+      {
+        "label": "Equipos de la sede Montevideo",
+        "url": "https://2022.spaceappschallenge.org/locations/montevideo/teams"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2022",
+        "url": "https://www.spaceuruguay.org/spaceapps/2022"
+      },
+      {
+        "label": "NASA Space Apps 2022: información y agenda de la sede Montevideo",
+        "url": "https://2022.spaceappschallenge.org/locations/montevideo/event"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2023-02-03": {
+    "attendance": "51 jammers registrados en la sede (92 participantes según Jam2Jam)",
+    "venue": "Club del Emprendedor, Parque Tecnológico del LATU (Av. Italia 6201)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/RMzjSZYjjLk/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=RMzjSZYjjLk",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/RMzjSZYjjLk/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=RMzjSZYjjLk",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos de la sede en globalgamejam.org (archivado)",
+        "url": "https://web.archive.org/web/20240422224729/https://v3.globalgamejam.org/2023/jam-sites/sinergia-cowork-palermo-ort-ggj-2023/games"
+      },
+      {
+        "label": "Back to the Arcades en itch.io",
+        "url": "https://dancold.itch.io/back-to-the-arcades-mokey-edition-reject-modernity-return-to-the-arcade"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página de la sede GGJ-Uruguay 2023 en globalgamejam.org (archivada)",
+        "url": "https://web.archive.org/web/20240229204933/https://v3.globalgamejam.org/2023/jam-sites/sinergia-cowork-palermo-ort-ggj-2023"
+      },
+      {
+        "label": "Juegos de la sede (archivado)",
+        "url": "https://web.archive.org/web/20240422224729/https://v3.globalgamejam.org/2023/jam-sites/sinergia-cowork-palermo-ort-ggj-2023/games"
+      },
+      {
+        "label": "Jammers de la sede (archivado)",
+        "url": "https://web.archive.org/web/20240422214512/https://v3.globalgamejam.org/2023/jam-sites/sinergia-cowork-palermo-ort-ggj-2023/members"
+      },
+      {
+        "label": "Jam2Jam en YouTube: «Global Game Jam 2023 - Apertura»",
+        "url": "https://www.youtube.com/watch?v=36AKoyCGdok"
+      },
+      {
+        "label": "WIG.UY: Charrúa Game Jam, kit para sponsors (participantes por edición de Jam2Jam)",
+        "url": "https://wig.uy/cgj"
+      },
+      {
+        "label": "Milenio: temas de la Global Game Jam 2023–2025",
+        "url": "https://www.milenio.com/cultura/global-game-jam-espacio-creacion-colectiva-videojuegos"
+      }
+    ]
+  },
+  "conf:jam2jam-winter-jam:2023-08-18": {
+    "attendance": "88 participantes, según Jam2Jam",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/zL4BOV_fYMs/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=zL4BOV_fYMs",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/PmFOrFdGxo8/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=PmFOrFdGxo8",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/PmFOrFdGxo8/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=PmFOrFdGxo8",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/winterjam2023/entries"
+      }
+    ],
+    "sources": [
+      {
+        "label": "itch.io: WinterJam 2023",
+        "url": "https://itch.io/jam/winterjam2023"
+      },
+      {
+        "label": "YouTube: «WinterJam 2023 - Apertura»",
+        "url": "https://www.youtube.com/watch?v=PmFOrFdGxo8"
+      },
+      {
+        "label": "Women in Games Uruguay: kit de la Charrúa Game Jam, con participantes por edición de Jam2Jam",
+        "url": "https://wig.uy/cgj"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2023-10-07": {
+    "attendance": "77 equipos en 4 sedes",
+    "venue": "Torre Antel, Los Rosales y Fundación Los Pinos (Montevideo); North Schools (Ciudad de la Costa)",
+    "links": [
+      {
+        "label": "Edición 2023 en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2023"
+      },
+      {
+        "label": "Desafíos 2023 en spaceappschallenge.org",
+        "url": "https://www.spaceappschallenge.org/2023/challenges/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2023",
+        "url": "https://www.spaceuruguay.org/spaceapps/2023"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2024-01-26": {
+    "attendance": "90 participantes según Jam2Jam",
+    "venue": "Club del Emprendedor, Parque Tecnológico del LATU (Av. Italia 6201), sede híbrida; Game Dojo UY online",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/qABuCQtmMNQ/maxres1.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=qABuCQtmMNQ",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/qABuCQtmMNQ/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=qABuCQtmMNQ",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos de la sede en globalgamejam.org",
+        "url": "https://globalgamejam.org/group/260/games"
+      },
+      {
+        "label": "Juegos de la sede online Game Dojo UY",
+        "url": "https://globalgamejam.org/group/343/games"
+      },
+      {
+        "label": "Make Me Laugh en globalgamejam.org",
+        "url": "https://globalgamejam.org/games/2024/make-me-laugh-8-2"
+      },
+      {
+        "label": "Let 'em Eat Cake en globalgamejam.org",
+        "url": "https://globalgamejam.org/games/2024/let-em-eat-cake-3"
+      },
+      {
+        "label": "Dios salve al Bufón en globalgamejam.org",
+        "url": "https://globalgamejam.org/games/2024/dios-salve-al-bufon-6"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página de la sede Jam2Jam + ORT + Nimble Giant + Ingenio en globalgamejam.org (archivada)",
+        "url": "https://web.archive.org/web/20240807194556/https://globalgamejam.org/jam-sites/2024/jam2jam-ort-ingenio"
+      },
+      {
+        "label": "Juegos de la sede (archivado)",
+        "url": "https://web.archive.org/web/20240911222832/https://globalgamejam.org/group/260/games"
+      },
+      {
+        "label": "Sede online Game Dojo UY en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2024/game-dojo-uy"
+      },
+      {
+        "label": "Jam2Jam en YouTube: «Global Game Jam 2024 - Cierre y presentacion de juegos»",
+        "url": "https://www.youtube.com/watch?v=qABuCQtmMNQ"
+      },
+      {
+        "label": "WIG.UY: Charrúa Game Jam, kit para sponsors (participantes por edición de Jam2Jam)",
+        "url": "https://wig.uy/cgj"
+      },
+      {
+        "label": "Milenio: temas de la Global Game Jam 2023–2025",
+        "url": "https://www.milenio.com/cultura/global-game-jam-espacio-creacion-colectiva-videojuegos"
+      }
+    ]
+  },
+  "conf:jam2jam-winter-jam:2024-08-23": {
+    "attendance": "89 participantes, según Jam2Jam",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/_kp7HbVn6NE/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=_kp7HbVn6NE",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/_kp7HbVn6NE/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=_kp7HbVn6NE",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/o6qyx7chs-U/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=o6qyx7chs-U",
+        "banner": true
+      },
+      {
+        "src": "https://img.itch.zone/aW1nLzE3NTIyOTk5LnBuZw==/original/SejTRc.png",
+        "by": "Jam2Jam",
+        "source": "itch.io",
+        "page": "https://itch.io/jam/winter-jam-2024",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/winter-jam-2024/entries"
+      }
+    ],
+    "sources": [
+      {
+        "label": "itch.io: Winter Jam 2024",
+        "url": "https://itch.io/jam/winter-jam-2024"
+      },
+      {
+        "label": "petiSOS en itch.io (menciona el tema «Exploration»)",
+        "url": "https://jvolonte.itch.io/petisos"
+      },
+      {
+        "label": "YouTube: «Winter Jam 2024 - Cierre y presentación de los juegos»",
+        "url": "https://www.youtube.com/watch?v=eigdOC3jwfQ"
+      },
+      {
+        "label": "Women in Games Uruguay: kit de la Charrúa Game Jam, con participantes por edición de Jam2Jam",
+        "url": "https://wig.uy/cgj"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2024-10-05": {
+    "attendance": "613 participantes, 122 equipos, 119 proyectos, 43 voluntarios",
+    "venue": "Elbio Fernández, Los Rosales y Holberton School (Montevideo); North Schools (Ciudad de la Costa); Portal del Bosque (Punta del Este)",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8439.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8239.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8742.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8110.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8449.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8510.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8542.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8594.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8647.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8780.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8796.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8808.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8858.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_8952.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2024/IMG_9102.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2024"
+      }
+    ],
+    "links": [
+      {
+        "label": "Edición 2024, ganadores y galería en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2024"
+      },
+      {
+        "label": "Desafíos 2024 en spaceappschallenge.org",
+        "url": "https://www.spaceappschallenge.org/nasa-space-apps-2024/challenges/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2024",
+        "url": "https://www.spaceuruguay.org/spaceapps/2024"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2025-01-24": {
+    "attendance": "68 personas en 11 equipos (sede del LATU)",
+    "venue": "Club del Emprendedor, Parque Tecnológico del LATU (Av. Italia 6201); también Globant (WTC Montevideo) y Game Dojo UY online",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://www.ort.edu.uy/innovaportal/file/155309/1/-una-nueva-edicion-de-global-game-jam-llega-al-latu.jpg",
+        "by": "Universidad ORT Uruguay",
+        "source": "Sitio de Universidad ORT Uruguay",
+        "page": "https://www.ort.edu.uy/novedades/una-nueva-edicion-de-global-game-jam-llega-al-latu"
+      },
+      {
+        "src": "https://i.ytimg.com/vi/8V6ZvbS5btg/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=8V6ZvbS5btg",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/8V6ZvbS5btg/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=8V6ZvbS5btg",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/hf7kG7lx4Ec/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=hf7kG7lx4Ec",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/3jdoXbZ2q34/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=3jdoXbZ2q34",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Nota de Universidad ORT Uruguay",
+        "url": "https://www.ort.edu.uy/novedades/una-nueva-edicion-de-global-game-jam-llega-al-latu"
+      },
+      {
+        "label": "Juegos de la sede LATU en globalgamejam.org",
+        "url": "https://globalgamejam.org/group/11743/games"
+      },
+      {
+        "label": "Juegos de la sede Globant Montevideo",
+        "url": "https://globalgamejam.org/group/11984/games"
+      },
+      {
+        "label": "Juegos de la sede online Game Dojo UY",
+        "url": "https://globalgamejam.org/group/12035/games"
+      },
+      {
+        "label": "Pelotero en globalgamejam.org",
+        "url": "https://globalgamejam.org/games/2025/pelotero-7"
+      },
+      {
+        "label": "Our Sheep Laundry en globalgamejam.org",
+        "url": "https://globalgamejam.org/games/2025/our-sheep-laundry-5"
+      },
+      {
+        "label": "Bubbly Abyss en globalgamejam.org",
+        "url": "https://globalgamejam.org/games/2025/bubbly-abyss-6"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universidad ORT Uruguay: «Una nueva edición de Global Game Jam llega al LATU» (30/01/2025)",
+        "url": "https://www.ort.edu.uy/novedades/una-nueva-edicion-de-global-game-jam-llega-al-latu"
+      },
+      {
+        "label": "Página de la sede Jam2Jam - ORT - Ingenio en globalgamejam.org (archivada)",
+        "url": "https://web.archive.org/web/20251124234703/https://globalgamejam.org/jam-sites/2025/jam2jam-ort-ingenio"
+      },
+      {
+        "label": "Sede Globant - Montevideo en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2025/globant-montevideo"
+      },
+      {
+        "label": "Sede online Game Dojo UY en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2025/game-dojo-uy"
+      },
+      {
+        "label": "Jam2Jam en YouTube: «Global Game Jam 2025 - Cierre»",
+        "url": "https://www.youtube.com/watch?v=3jdoXbZ2q34"
+      }
+    ]
+  },
+  "conf:jam2jam-winter-jam:2025-07-25": {
+    "attendance": "102 participantes, según Jam2Jam",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/2hEtVzcerjE/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=2hEtVzcerjE",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/7Rxvs5B0wms/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=7Rxvs5B0wms",
+        "banner": true
+      },
+      {
+        "src": "https://img.itch.zone/aW1nLzIyMzUwOTE5LnBuZw==/original/82WsC2.png",
+        "by": "Jam2Jam",
+        "source": "itch.io",
+        "page": "https://itch.io/jam/winter-jam-2025",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/winter-jam-2025/entries"
+      }
+    ],
+    "sources": [
+      {
+        "label": "itch.io: Winter Jam 2025",
+        "url": "https://itch.io/jam/winter-jam-2025"
+      },
+      {
+        "label": "YouTube: «Winter Jam 2025 - Cierre y presentación de los juegos»",
+        "url": "https://www.youtube.com/watch?v=7Rxvs5B0wms"
+      },
+      {
+        "label": "Women in Games Uruguay: kit de la Charrúa Game Jam, con participantes por edición de Jam2Jam",
+        "url": "https://wig.uy/cgj"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2025-10-04": {
+    "attendance": "482 participantes, 110 equipos, 75 proyectos, 56 voluntarios",
+    "venue": "Elbio Fernández, Los Rosales, Holberton School y Saint George's (Montevideo); North Schools (Ciudad de la Costa y Punta del Este); UTEC Durazno, Rivera y Fray Bentos",
+    "photos": [
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/A7302680.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025",
+        "banner": true
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/A7302694.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/A7302733.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/DSC09906.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/DSC09889.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/DSC09931.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/DSC00125.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_0415.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_0428.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_0446.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_0459.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_8612.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_8652.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/IMG_8686.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/North_Schools_CDLC_%252825%2529.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/North_Schools_CDLC_%252828%2529.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025",
+        "banner": true
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/North_Schools_CDLC_%25283%2529.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025",
+        "banner": true
+      },
+      {
+        "src": "https://res.cloudinary.com/ybeon0td/image/upload/f_auto,q_auto/space-front/assets/images/spaceapps/editions-optimized/2025/North_Schools_CDLC_%252819%2529.jpg",
+        "by": "Space Uruguay",
+        "source": "Sitio de Space Uruguay",
+        "page": "https://www.spaceuruguay.org/spaceapps/2025"
+      }
+    ],
+    "links": [
+      {
+        "label": "Edición 2025, ganadores y galería en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "label": "Anuncio de la Universidad ORT Uruguay",
+        "url": "https://www.ort.edu.uy/novedades/nasa-space-apps-challenge-uruguay-2025"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2025",
+        "url": "https://www.spaceuruguay.org/spaceapps/2025"
+      },
+      {
+        "label": "Universidad ORT Uruguay: NASA Space Apps Challenge Uruguay 2025 (18/9/2025)",
+        "url": "https://www.ort.edu.uy/novedades/nasa-space-apps-challenge-uruguay-2025"
+      }
+    ]
+  },
+  "conf:global-game-jam-uruguay:2026-01-30": {
+    "attendance": "74 participantes en la sede del LATU, según Jam2Jam",
+    "venue": "Club del Emprendedor, Parque Tecnológico del LATU (Av. Italia 6201); también Globant (WTC Montevideo), Game Dojo UY online y UTEC Minas (GGJ Next)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/sPwpfVNYfCQ/maxres1.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=sPwpfVNYfCQ",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/sPwpfVNYfCQ/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=sPwpfVNYfCQ",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/2I7eK1nl_uM/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=2I7eK1nl_uM",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sede Jam2Jam - ORT - Ingenio en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2026/jam2jam-ort-ingenio"
+      },
+      {
+        "label": "Juegos de la sede LATU en globalgamejam.org",
+        "url": "https://globalgamejam.org/group/31395/games"
+      },
+      {
+        "label": "Juegos de la sede Globant Montevideo",
+        "url": "https://globalgamejam.org/group/31277/games"
+      },
+      {
+        "label": "Juegos de la sede online Game Dojo UY",
+        "url": "https://globalgamejam.org/group/31510/games"
+      },
+      {
+        "label": "Sede TRAMA (GGJ Next) en UTEC Minas",
+        "url": "https://globalgamejam.org/jam-sites/2026/trama-ggj-2026"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Página de la sede |GGJ2026| Jam2Jam - ORT - Ingenio en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2026/jam2jam-ort-ingenio"
+      },
+      {
+        "label": "Sede GGJ2026 Globant - Montevideo en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2026/globant-montevideo"
+      },
+      {
+        "label": "Sede Game Dojo GGJ26 en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2026/game-dojo-uy"
+      },
+      {
+        "label": "Sede TRAMA GGJN 2026 en globalgamejam.org",
+        "url": "https://globalgamejam.org/jam-sites/2026/trama-ggj-2026"
+      },
+      {
+        "label": "Jam2Jam en YouTube: «Global Game Jam 2026 - Apertura»",
+        "url": "https://www.youtube.com/watch?v=s7-VCu8ZEI4"
+      },
+      {
+        "label": "Goldsmiths: el tema de la GGJ 2026 fue «Mask»",
+        "url": "https://www.gold.ac.uk/news/2026/global-game-jam-2026/"
+      },
+      {
+        "label": "WIG.UY: Charrúa Game Jam, kit para sponsors (participantes por edición de Jam2Jam)",
+        "url": "https://wig.uy/cgj"
+      }
+    ]
+  },
+  "conf:charrua-game-jam:2026-07-31": {
+    "venue": "Virtual (31 de julio al 2 de agosto) y presencial en Ingenio, LATU (7 al 9 de agosto)",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/5HgEiUDPOuQ/maxres1.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=5HgEiUDPOuQ",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/ugxwYlZYHjc/maxres3.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=ugxwYlZYHjc",
+        "banner": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/OeIhk5r8DLo/maxres2.jpg",
+        "by": "Jam2Jam uy",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=OeIhk5r8DLo",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Juegos en itch.io",
+        "url": "https://itch.io/jam/charrua-game-jam-2026/entries"
+      },
+      {
+        "label": "Página de la jam en itch.io",
+        "url": "https://itch.io/jam/charrua-game-jam-2026"
+      },
+      {
+        "label": "Sitio de Women in Games Uruguay",
+        "url": "https://wig.uy/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Charrua Game Jam 2026 en itch.io (fechas, temas y 13 entregas)",
+        "url": "https://itch.io/jam/charrua-game-jam-2026"
+      },
+      {
+        "label": "WIG.UY: anuncio y kit para sponsors de la Charrúa Game Jam",
+        "url": "https://wig.uy/cgj"
+      },
+      {
+        "label": "Jam2Jam en YouTube: «Charrua Game Jam 2026 - Apertura jam virtual»",
+        "url": "https://www.youtube.com/watch?v=OeIhk5r8DLo"
+      },
+      {
+        "label": "Jam2Jam en YouTube: «Charrua Game Jam 2026 - Apertura jam presencial»",
+        "url": "https://www.youtube.com/watch?v=5HgEiUDPOuQ"
+      }
+    ]
+  },
+  "conf:space-apps-uruguay:2026-11-14": {
+    "venue": "Montevideo, Punta del Este, Rivera, Salto y Ciudad de la Costa (con participación en línea)",
+    "links": [
+      {
+        "label": "Edición 2026 en Space Uruguay",
+        "url": "https://www.spaceuruguay.org/spaceapps/2026"
+      },
+      {
+        "label": "Eventos locales 2026 en spaceappschallenge.org",
+        "url": "https://www.spaceappschallenge.org/2026/local-events/"
+      },
+      {
+        "label": "Desafíos 2026",
+        "url": "https://www.spaceappschallenge.org/2026/challenges/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Space Uruguay: NASA Space Apps Uruguay 2026",
+        "url": "https://www.spaceuruguay.org/spaceapps/2026"
+      }
+    ]
+  }
+}

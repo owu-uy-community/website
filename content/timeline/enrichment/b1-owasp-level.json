@@ -1,0 +1,1852 @@
+{
+  "conf:owasp-day-uruguay:2011-07-26": {
+    "talks": [
+      {
+        "title": "¿Para qué me sirven las OWASP Tools?"
+      },
+      {
+        "title": "OWASP WebGoat Project",
+        "slides": "https://wiki.owasp.org/images/5/55/OWASP_WebGoat.ppt"
+      },
+      {
+        "title": "OWASP WebScarab Project",
+        "slides": "https://wiki.owasp.org/images/d/d8/Owasp-training-2010-webscarab-slides.pdf"
+      },
+      {
+        "title": "OWASP PCI"
+      },
+      {
+        "title": "OWASP ESAPI Swingset"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/OWASP_Day_Uruguay_2011"
+      },
+      {
+        "label": "Agenda del OWASP Latam Tour 2011",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2011"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: OWASP Day Uruguay 2011",
+        "url": "https://wiki.owasp.org/index.php/OWASP_Day_Uruguay_2011"
+      },
+      {
+        "label": "Wiki de OWASP: OWASP Latam Tour 2011 (Montevideo)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2011"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-latamtour-montevideo:2012-05-16": {
+    "talks": [
+      {
+        "title": "Presentación de OWASP y de OWASP Uruguay"
+      },
+      {
+        "title": "OWASP Top 10"
+      },
+      {
+        "title": "Seguridad en el ciclo de vida de desarrollo de software"
+      },
+      {
+        "title": "80/20 in Web Application Security"
+      }
+    ],
+    "venue": "2.º piso del módulo A del Aulario, Facultad de Ingeniería (UdelaR)",
+    "links": [
+      {
+        "label": "Agenda de Montevideo en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2012_URU_Agenda"
+      },
+      {
+        "label": "OWASP Latam Tour 2012 (todas las ciudades)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: agenda del Latam Tour 2012 en Uruguay",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2012_URU_Agenda"
+      },
+      {
+        "label": "Wiki de OWASP: OWASP Latam Tour 2012",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2012"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-appsec-montevideo:2012-11-18": {
+    "talks": [
+      {
+        "title": "Apertura"
+      },
+      {
+        "title": "OWASP Board Kickoff"
+      },
+      {
+        "title": "Building Security Into Frameworks: Who is doing it right (keynote)"
+      },
+      {
+        "title": "Assessing Application Security Risk"
+      },
+      {
+        "title": "Reducing Web Application Attack Surface with a HMAC based protocol"
+      },
+      {
+        "title": "Your Website: a weapon for cybercrime"
+      },
+      {
+        "title": "Don't try to block out the sun with your fingers! Information harvesting with test-driven development tools and understanding how to avoid it"
+      },
+      {
+        "title": "Tainted variables to find Potentially Vulnerable Functions (PVF) (keynote)"
+      },
+      {
+        "title": "Using PASTA as a core ingredient to web application threat modeling"
+      },
+      {
+        "title": "Malware on Mobile Devices"
+      },
+      {
+        "title": "Password Security Policies: Lessons Learned from Recent Password Leaks"
+      },
+      {
+        "title": "How dynamic have been static checking?"
+      },
+      {
+        "title": "From FUN to CRIME (keynote)"
+      },
+      {
+        "title": "Criteria for Institutionalizing Security in Software Development Processes"
+      },
+      {
+        "title": "Understanding HTML5 Security"
+      },
+      {
+        "title": "A real ZAP Story"
+      },
+      {
+        "title": "Resource Certification: Implementation Challenges"
+      },
+      {
+        "title": "The security of your company will be compromised (keynote)"
+      },
+      {
+        "title": "OWASP Mobile Top 10"
+      },
+      {
+        "title": "DNSSEC: Securing the Web Starting with the Foundations"
+      },
+      {
+        "title": "Developing Secure Apps with ESAPI"
+      },
+      {
+        "title": "OWASP O2 Case Study"
+      }
+    ],
+    "attendance": "casi 200 asistentes de seis países",
+    "venue": "Auditorio y sala interactiva del complejo de ANTEL, junto a la Torre de las Telecomunicaciones (Guatemala 1075)",
+    "links": [
+      {
+        "label": "Sitio del evento en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/AppSecLatam2012"
+      },
+      {
+        "label": "Agenda del martes 20",
+        "url": "https://wiki.owasp.org/index.php/AppSecLatam2012/Schedule_Tuesday_Nov_20,_2012"
+      },
+      {
+        "label": "Agenda del miércoles 21",
+        "url": "https://wiki.owasp.org/index.php/AppSecLatam2012/Schedule_Wednesday_Nov_21,_2012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: AppSec Latam 2012",
+        "url": "https://wiki.owasp.org/index.php/AppSecLatam2012"
+      },
+      {
+        "label": "Wiki de OWASP: agenda del 20 de noviembre",
+        "url": "https://wiki.owasp.org/index.php/AppSecLatam2012/Schedule_Tuesday_Nov_20,_2012"
+      },
+      {
+        "label": "Wiki de OWASP: agenda del 21 de noviembre",
+        "url": "https://wiki.owasp.org/index.php/AppSecLatam2012/Schedule_Wednesday_Nov_21,_2012"
+      },
+      {
+        "label": "OWASP: AppSec Latam 2013 Sponsorship (balance de la edición 2012)",
+        "url": "https://wiki.owasp.org/images/c/cc/AppSec_LATAM_2013_Sponsorship.pdf"
+      }
+    ]
+  },
+  "conf:owasp-latamtour-montevideo:2013-04-02": {
+    "talks": [
+      {
+        "title": "PCI para desarrolladores",
+        "slides": "https://prezi.com/bstoidp9nanx/pci-para-desarrolladores/"
+      },
+      {
+        "title": "Hacking the Cloud"
+      },
+      {
+        "title": "OWASP Testing Guide",
+        "slides": "https://docs.google.com/presentation/d/1o2c1BGTQnxcO0caiO27pBDPbJreaHgH3/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true"
+      },
+      {
+        "title": "Zed Attack Proxy (ZAP)"
+      },
+      {
+        "title": "Trucos para jugar con la criptografía en los desarrollos",
+        "slides": "https://drive.google.com/file/d/1-TlWuhk4Rgcgp9nAt5C1vr8Ez_TiP-72/view?usp=sharing"
+      },
+      {
+        "title": "Secure infrastructure as code: How I built w3af.org"
+      },
+      {
+        "title": "Rainbow tables para revisiones de seguridad",
+        "slides": "https://drive.google.com/file/d/1k8e9o68S7HhLi6BUdEMpNHb10_SvBVkR/view?usp=sharing"
+      },
+      {
+        "title": "Lecciones aprendidas: llevando la seguridad al siguiente nivel en una software house",
+        "slides": "https://docs.google.com/presentation/d/1-nzCiMwIpssUnFRP160e4C4_-kqfxe-F/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true"
+      }
+    ],
+    "links": [
+      {
+        "label": "Agenda de Montevideo en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2013_URU_Agenda"
+      },
+      {
+        "label": "OWASP Latam Tour 2013 (todas las ciudades)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2013"
+      },
+      {
+        "label": "El evento en el sitio de OWASP Uruguay",
+        "url": "https://owasp-uruguay.github.io/eventos/2013-04-04-latam-tour-2013/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: agenda del Latam Tour 2013 en Montevideo",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2013_URU_Agenda"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io (charlas y presentaciones)",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2013-04-04-latam-tour-2013/index.mdx"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2013-04-04:owasp-latam-tour-2013": {
+    "talks": [
+      {
+        "title": "PCI para desarrolladores",
+        "slides": "https://prezi.com/bstoidp9nanx/pci-para-desarrolladores/"
+      },
+      {
+        "title": "Hacking the Cloud"
+      },
+      {
+        "title": "OWASP Testing Guide",
+        "slides": "https://docs.google.com/presentation/d/1o2c1BGTQnxcO0caiO27pBDPbJreaHgH3/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true"
+      },
+      {
+        "title": "Zed Attack Proxy (ZAP)"
+      },
+      {
+        "title": "Trucos para jugar con la criptografía en los desarrollos",
+        "slides": "https://drive.google.com/file/d/1-TlWuhk4Rgcgp9nAt5C1vr8Ez_TiP-72/view?usp=sharing"
+      },
+      {
+        "title": "Secure infrastructure as code: How I built w3af.org"
+      },
+      {
+        "title": "Rainbow tables para revisiones de seguridad",
+        "slides": "https://drive.google.com/file/d/1k8e9o68S7HhLi6BUdEMpNHb10_SvBVkR/view?usp=sharing"
+      },
+      {
+        "title": "Lecciones aprendidas: llevando la seguridad al siguiente nivel en una software house",
+        "slides": "https://docs.google.com/presentation/d/1-nzCiMwIpssUnFRP160e4C4_-kqfxe-F/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true"
+      }
+    ],
+    "venue": "Universidad Católica del Uruguay (talleres: edificio Anexo; conferencia: Aula Magna, Av. 8 de Octubre 2738)",
+    "links": [
+      {
+        "label": "Agenda de Montevideo en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2013_URU_Agenda"
+      },
+      {
+        "label": "El evento en el sitio de OWASP Uruguay",
+        "url": "https://owasp-uruguay.github.io/eventos/2013-04-04-latam-tour-2013/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2013-04-04-latam-tour-2013/index.mdx"
+      },
+      {
+        "label": "Wiki de OWASP: agenda del Latam Tour 2013 en Montevideo",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2013_URU_Agenda"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-day-uruguay:2013-07-09": {
+    "talks": [
+      {
+        "title": "OWASP Top 10 2013",
+        "slides": "https://wiki.owasp.org/images/0/0a/OWASP_Top_Ten_2013_-_Uruguay.odp"
+      },
+      {
+        "title": "OWASP Mobile Top 10"
+      },
+      {
+        "title": "¿Cómo explotar aplicaciones seguras?"
+      }
+    ],
+    "links": [
+      {
+        "label": "Página del evento en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/OWASP_Day_Uruguay_2013_ORT"
+      },
+      {
+        "label": "El evento en el sitio de OWASP Uruguay",
+        "url": "https://owasp-uruguay.github.io/eventos/2013-07-09-owasp-day-ort/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: OWASP Day Uruguay 2013 ORT",
+        "url": "https://wiki.owasp.org/index.php/OWASP_Day_Uruguay_2013_ORT"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-latamtour-montevideo:2014-04-29": {
+    "talks": [
+      {
+        "title": "Conferencia de bienvenida"
+      },
+      {
+        "title": "DevOps, continuous deployment, PaaS y... ¿seguridad? (keynote)"
+      },
+      {
+        "title": "Mitigando vulnerabilidades del OWASP Top 10 con GeneXus"
+      },
+      {
+        "title": "Open Cyber Security Framework Project",
+        "slides": "https://wiki.owasp.org/images/e/e8/Ciberseguridad_-_OWASP_2014_v2.pdf"
+      },
+      {
+        "title": "Seguridad en aplicaciones: ¡al infinito… y más allá!",
+        "slides": "https://wiki.owasp.org/images/d/dd/Cycubix_latam_tour.pdf"
+      },
+      {
+        "title": "Presentación de (ISC)²"
+      },
+      {
+        "title": "Testing de WebSockets con OWASP ZAP (keynote)",
+        "slides": "https://wiki.owasp.org/images/e/ed/OWASPLatamTour-WebSocket.pdf"
+      },
+      {
+        "title": "HTExploit Revenge, ahora con Shodan y GitHub"
+      },
+      {
+        "title": "Ciberseguridad"
+      }
+    ],
+    "links": [
+      {
+        "label": "Agenda de Montevideo en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2014_URU_Agenda"
+      },
+      {
+        "label": "OWASP Latam Tour 2014 (todas las ciudades)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2014"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: agenda del Latam Tour 2014 en Uruguay",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2014_URU_Agenda"
+      },
+      {
+        "label": "Wiki de OWASP: OWASP Latam Tour 2014",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2014"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2014-04-29-latam-tour-2014/index.mdx"
+      }
+    ]
+  },
+  "conf:owasp-latamtour-montevideo:2015-04-15": {
+    "talks": [
+      {
+        "title": "Seguridad en certificados digitales: certificate pinning",
+        "slides": "https://drive.google.com/file/d/1gCKjKJT1lV6pc_B1sqN-2AzCOaSh78Tq/view?usp=sharing"
+      },
+      {
+        "title": "Inseguridad en aplicaciones móviles"
+      },
+      {
+        "title": "(IN)secure Development"
+      },
+      {
+        "title": "Hacking efectivo"
+      },
+      {
+        "title": "¿Por qué la seguridad en software es tan importante?"
+      }
+    ],
+    "venue": "Sala Bauzá, Universidad Católica del Uruguay (Av. 8 de Octubre 2738)",
+    "links": [
+      {
+        "label": "Agenda de Uruguay en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2015#URUGUAY"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: OWASP Latam Tour 2015 (pestaña Uruguay)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2015"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-appsec-montevideo:2015-12-01": {
+    "talks": [
+      {
+        "title": "Welcome and Introduction to OWASP"
+      },
+      {
+        "title": "Attacking the Attackers (keynote)"
+      },
+      {
+        "title": "Mercado negro de registros médicos"
+      },
+      {
+        "title": "Webapp pentesting"
+      },
+      {
+        "title": "Root the Enemy"
+      },
+      {
+        "title": "We are all Ashley Madison (keynote)"
+      },
+      {
+        "title": "¿Has cometido algún delito informático?"
+      },
+      {
+        "title": "Cloud Security"
+      },
+      {
+        "title": "Creating Fake GSM Radio Bases with BTS Attacks"
+      },
+      {
+        "title": "Where is my money? Real crime stories"
+      },
+      {
+        "title": "Information Security Survey 2015"
+      },
+      {
+        "title": "Threat Not Found"
+      },
+      {
+        "title": "Mobile Apps and how to pentest them"
+      },
+      {
+        "title": "Javascript Static Code Analyzer"
+      },
+      {
+        "title": "El pasaje gratis de los desarrolladores, la seguridad en aplicaciones y otros cuentos cortos"
+      },
+      {
+        "title": "SSL & TLS... a long horror story"
+      },
+      {
+        "title": "NLTK Syntax Analysis"
+      },
+      {
+        "title": "Nuts & Bolts of Function Level Access Control with GeneXus"
+      },
+      {
+        "title": "XSS: from alert to pwnage"
+      },
+      {
+        "title": "Hacking Windows Networks"
+      },
+      {
+        "title": "Vamonos Pest"
+      },
+      {
+        "title": "Continuous Security Testing"
+      },
+      {
+        "title": "OWASP Top 10"
+      }
+    ],
+    "venue": "Auditorio de la Torre de las Comunicaciones de ANTEL (Guatemala 1075)",
+    "links": [
+      {
+        "label": "Sitio original (archivado)",
+        "url": "https://web.archive.org/web/20160109143720/http://appsecriodelaplata.org/"
+      },
+      {
+        "label": "Página del evento en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/AppSecRiodelaPlata"
+      }
+    ],
+    "sources": [
+      {
+        "label": "appsecriodelaplata.org (Wayback Machine, enero de 2016)",
+        "url": "https://web.archive.org/web/20160109143720/http://appsecriodelaplata.org/"
+      },
+      {
+        "label": "Wiki de OWASP: AppSec Río de la Plata 2015",
+        "url": "https://wiki.owasp.org/index.php/AppSecRiodelaPlata"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-latamtour-montevideo:2016-04-21": {
+    "talks": [
+      {
+        "title": "¿Cuánto quiere pagar?"
+      },
+      {
+        "title": "Seguridad de hoy en día"
+      },
+      {
+        "title": "catch on Android: en búsqueda de logs"
+      }
+    ],
+    "links": [
+      {
+        "label": "Agenda de Uruguay en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2016#tab=URUGUAY"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: OWASP Latam Tour 2016 (pestaña Uruguay)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2016"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-uruguay-other:2016-09-22": {
+    "venue": "Oficinas de AGESIC, Andes y 18 de Julio, piso 7",
+    "links": [
+      {
+        "label": "Registro en Eventbrite (ya no está)",
+        "url": "https://www.eventbrite.com/e/builders-defenders-101-bd101-tickets-27423701028"
+      },
+      {
+        "label": "El evento en el sitio de OWASP Uruguay",
+        "url": "https://owasp-uruguay.github.io/eventos/2016-09-22-builders-defenders-101/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos 2016",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2016-09-22-builders-defenders-101/index.mdx"
+      }
+    ]
+  },
+  "conf:owasp-appsec-montevideo:2016-12-01": {
+    "talks": [
+      {
+        "title": "Welcome and Introduction to OWASP"
+      },
+      {
+        "title": "Talking about security in Node applications"
+      },
+      {
+        "title": "Seguridad en el SDLC, el último orejón del tarro"
+      },
+      {
+        "title": "Web app little mistakes, big problems"
+      },
+      {
+        "title": "Improving your Penetration Testing with Threat Intelligence"
+      },
+      {
+        "title": "Struts: anatomía de un ataque"
+      },
+      {
+        "title": "Conditions of Binary search algorithm for being an optimization of sequential inference algorithms to audit the risk of SQL injections in web environments"
+      },
+      {
+        "title": "Mobile Security Warnings!"
+      },
+      {
+        "title": "Regular expression Denial of Service (ReDoS): An overlooked Application Security Problem"
+      },
+      {
+        "title": "No negociamos con secuestradores"
+      },
+      {
+        "title": "Las buenas prácticas del SDLC basado en OWASP"
+      },
+      {
+        "title": "Biohacking y no morir en el intento"
+      },
+      {
+        "title": "¿Por qué exponemos nuestra información privada tan fácilmente?"
+      },
+      {
+        "title": "Privacy Beyond Security: Keeping the Personally Identifiable Information private after the security has been breached"
+      },
+      {
+        "title": "Secure Release Management"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio original (archivado)",
+        "url": "https://web.archive.org/web/20170416172855/http://appsecriodelaplata.org/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "appsecriodelaplata.org (Wayback Machine, abril de 2017)",
+        "url": "https://web.archive.org/web/20170416172855/http://appsecriodelaplata.org/"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos 2016",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-latamtour-montevideo:2017-04-05": {
+    "talks": [
+      {
+        "title": "Presentación de OWASP y proyectos"
+      },
+      {
+        "title": "Esoteric Web Application Vulnerabilities",
+        "slides": "https://speakerdeck.com/andresriancho/esoteric-web-application-vulnerabilities-1"
+      },
+      {
+        "title": "OWASP Security Knowledge Framework"
+      },
+      {
+        "title": "Hacking con ZAP"
+      },
+      {
+        "title": "Hacking and Bitcoins (not hacking BITCOINS)"
+      },
+      {
+        "title": "(fr)Agile Security Testing"
+      },
+      {
+        "title": "OWASP ASVS: cómo me puede servir"
+      }
+    ],
+    "links": [
+      {
+        "label": "Agenda de Uruguay en la wiki de OWASP",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2017#tab=URUGUAY"
+      },
+      {
+        "label": "Material del training OWASP Top 10 Hands On",
+        "url": "https://drive.google.com/drive/folders/0B6zv033D1iK9eTJId2RhZkJFTlk?usp=sharing"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiki de OWASP: OWASP Latam Tour 2017 (pestaña Uruguay)",
+        "url": "https://wiki.owasp.org/index.php/LatamTour2017"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos 2017",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:owasp-day-uruguay:2017-08-29": {
+    "venue": "Facultad de Ingeniería, Universidad de Montevideo",
+    "links": [
+      {
+        "label": "Registro en Eventbrite (archivado)",
+        "url": "https://web.archive.org/web/20190723085303/https://www.eventbrite.com/e/owasp-day-tickets-37112982931"
+      },
+      {
+        "label": "El evento en el sitio de OWASP Uruguay",
+        "url": "https://owasp-uruguay.github.io/eventos/2017-08-29-owasp-day-um/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eventbrite: OWASP DAY, 29 de agosto de 2017 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190723085303/https://www.eventbrite.com/e/owasp-day-tickets-37112982931"
+      },
+      {
+        "label": "Wiki de OWASP: capítulo Uruguay, eventos 2017",
+        "url": "https://wiki.owasp.org/index.php/Uruguay"
+      }
+    ]
+  },
+  "conf:level-uy:2017-12-06": {
+    "talks": [
+      {
+        "title": "What is the best multiplatform strategy for launching your indie game (panel)",
+        "video": "https://www.youtube.com/watch?v=zVR0fpaGgdk"
+      },
+      {
+        "title": "Desafíos haciendo arte para videojuegos",
+        "video": "https://www.youtube.com/watch?v=miaKhv_2dkg"
+      },
+      {
+        "title": "LEVEL UY Honor Award 2017: Iron Byte, creadores de Narco Police",
+        "video": "https://www.youtube.com/watch?v=poVrKjCSnGo"
+      },
+      {
+        "title": "Taller: Iteración, feedback y cultura: mejorando la experiencia de usuario en tu estudio"
+      },
+      {
+        "title": "Taller de diseño: hoja de ruta para un juego F2P"
+      },
+      {
+        "title": "Taller: Marketing 101: cómo promocionar un juego correctamente"
+      },
+      {
+        "title": "Taller: Creando y descubriendo tus IPs originales"
+      }
+    ],
+    "attendance": "más de 400 personas",
+    "venue": "Torre de las Telecomunicaciones de ANTEL (auditorio Mario Benedetti)",
+    "photos": [
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/noticia/b299dd7d2a1ad63aa9a59cd926c8e85ce590db61.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-el-mayor-encuentro-local-sobre-videojuegos-vuelve-a-reunir-a-referentes-del-sector/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/25188745_1800135913622130_2080513723403951374_o.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-el-mayor-encuentro-local-sobre-videojuegos-vuelve-a-reunir-a-referentes-del-sector/"
+      },
+      {
+        "src": "https://pressover.news/wp-content/uploads/2017/12/leveluy2017.jpg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/level-uy-2017-imagenes/"
+      },
+      {
+        "src": "https://pressover.news/wp-content/uploads/2017/12/DQewW8EWkAI_np_.jpg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/los-premios-de-level-uy-2017/"
+      },
+      {
+        "src": "https://pressover.news/wp-content/uploads/2018/12/25188833_1800115666957488_6164930735154258579_o.jpg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/se-viene-level-uy-2018/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2017 (archivado)",
+        "url": "https://web.archive.org/web/20190627074824/http://leveluy.com:80/2017.php/"
+      },
+      {
+        "label": "Videos de las charlas en YouTube",
+        "url": "https://www.youtube.com/@level_uygamedevsummit7260"
+      },
+      {
+        "label": "Cobertura en video de Press Over",
+        "url": "https://www.youtube.com/watch?v=SYbjoOxr3OQ"
+      },
+      {
+        "label": "Fotos de Press Over",
+        "url": "https://pressover.news/noticias/level-uy-2017-imagenes/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CUTI: El evento de los videojuegos (7/12/2017)",
+        "url": "https://cuti.org.uy/en/noticias/de-interes/el-evento-de-los-videojuegos/"
+      },
+      {
+        "label": "leveluy.com, edición 2017 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20190627074824/http://leveluy.com:80/2017.php/"
+      },
+      {
+        "label": "Press Over: Los premios de LEVEL UY 2017",
+        "url": "https://pressover.news/noticias/los-premios-de-level-uy-2017/"
+      },
+      {
+        "label": "Press Over: Cronograma de LEVEL UY 2017",
+        "url": "https://pressover.news/noticias/cronograma-level-uy-2017/"
+      },
+      {
+        "label": "Universidad ORT Uruguay: ganadores del Concurso Nacional de Videojuegos",
+        "url": "https://www.ort.edu.uy/en/news/graduados-y-estudiantes-avanzados-fueron-premiados-en-el-concurso-nacional-de-videojuegos-66899"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY Summit 2018 (balance de la edición anterior)",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-summit-2018/"
+      },
+      {
+        "label": "YouTube: LEVEL UY Honor Award 2017",
+        "url": "https://www.youtube.com/watch?v=poVrKjCSnGo"
+      },
+      {
+        "label": "Press Over: Level UY 2017, imágenes",
+        "url": "https://pressover.news/noticias/level-uy-2017-imagenes/"
+      }
+    ]
+  },
+  "conf:level-uy:2018-12-10": {
+    "talks": [
+      {
+        "title": "Videojuegos en educación: una mirada desde Plan Ceibal"
+      },
+      {
+        "title": "Mecánicas del personaje principal en Planet Alpha"
+      },
+      {
+        "title": "Del hobby al negocio: cosas que nadie te dice sobre llevar adelante un estudio"
+      },
+      {
+        "title": "Lo que aprendimos a las piñas del mundo free-to-play"
+      },
+      {
+        "title": "¿Cómo se cocina un juego mobile?"
+      },
+      {
+        "title": "The Finji Way: How Past Projects Create the Framework for Healthy Production Practices"
+      },
+      {
+        "title": "Building the Banner Saga"
+      },
+      {
+        "title": "Deciding what to make: A Greenlight Process for Commercial Indies"
+      },
+      {
+        "title": "Ripple Effect: How Diversity Initiatives Make a Difference"
+      },
+      {
+        "title": "Aquiris: 12 years and counting"
+      },
+      {
+        "title": "5 años de HyperBeard, un postmortem"
+      },
+      {
+        "title": "Charla de Unity (Universidad ORT)"
+      },
+      {
+        "title": "Mesa redonda de diversidad y comunidad LGBT+ en videojuegos"
+      },
+      {
+        "title": "Taller: Diseño de juegos de puzzles"
+      },
+      {
+        "title": "Taller: The Indie Publishing Workshop"
+      },
+      {
+        "title": "Taller: Fuerte y claro: arte para videojuegos"
+      }
+    ],
+    "venue": "Charlas: auditorio Mario Benedetti, Torre de las Telecomunicaciones de ANTEL (12/12); talleres: LATU (10, 11 y 13/12)",
+    "photos": [
+      {
+        "src": "https://pressover.news/wp-content/uploads/2018/12/48376361_2085975688371483_6984969579080450048_n.jpg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/ganadores-de-level-uy-2018/"
+      },
+      {
+        "src": "https://pressover.news/wp-content/uploads/2022/10/48962098_2085972435038475_4939166726307708928_n.jpg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/level-uy-2022-que-esperar-expo-videojuegos-uruguaya/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2018 (archivado)",
+        "url": "https://web.archive.org/web/20191009055642/http://leveluy.com/2018/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "leveluy.com, edición 2018 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20191009055642/http://leveluy.com/2018/"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY Summit 2018",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-summit-2018/"
+      },
+      {
+        "label": "Uruguay XXI: Level UY vuelve a reunir a referentes del sector",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-el-mayor-encuentro-local-sobre-videojuegos-vuelve-a-reunir-a-referentes-del-sector/"
+      },
+      {
+        "label": "Press Over: Ganadores de Level UY 2018",
+        "url": "https://pressover.news/noticias/ganadores-de-level-uy-2018/"
+      },
+      {
+        "label": "Press Over: Se viene Level UY 2018",
+        "url": "https://pressover.news/noticias/se-viene-level-uy-2018/"
+      }
+    ]
+  },
+  "conf:level-uy:2019-12-02": {
+    "talks": [
+      {
+        "title": "Disciplinas orientadas al producto"
+      },
+      {
+        "title": "De la idea al negocio"
+      },
+      {
+        "title": "De browsers al Golazo de consolas"
+      },
+      {
+        "title": "Pixelart para todos"
+      },
+      {
+        "title": "Relaciones públicas en videojuegos"
+      },
+      {
+        "title": "Postmortem Dandara"
+      },
+      {
+        "title": "When to Give a F*CK: A Blushbox Collective Manifesto"
+      },
+      {
+        "title": "Taller: Building Your Marketing Roadmap"
+      },
+      {
+        "title": "Taller: Comercialización, primeros pasos"
+      },
+      {
+        "title": "Taller: Herramientas y metodologías para una buena gestión de proyecto"
+      },
+      {
+        "title": "Taller: Choose Your Own Adventure: Studio Management"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.gub.uy/presidencia/sites/presidencia/files/imagenes/noticias/de19b1f53c9486c7c6b4478e3bfbc7d3.jpg",
+        "by": "Presidencia de la República",
+        "source": "Presidencia (gub.uy)",
+        "page": "https://www.gub.uy/presidencia/comunicacion/noticias/montevideo-sera-sede-del-evento-nacional-relevante-industria-del-videojuego",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Sitio de la edición 2019 (archivado)",
+        "url": "https://web.archive.org/web/20191208134424/http://leveluy.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "leveluy.com, edición 2019 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20191208134424/http://leveluy.com/"
+      },
+      {
+        "label": "Presidencia: Montevideo será sede del evento nacional más relevante de la industria del videojuego",
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/montevideo-sera-sede-del-evento-nacional-relevante-industria-del-videojuego"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY (evento 2019)",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy/"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2020-08-15:owasp-latam-home-2020": {
+    "links": [
+      {
+        "label": "Sitio del evento (archivado)",
+        "url": "https://web.archive.org/web/20260903091014/https://owasp.org/www-event-2020-latam-at-home/"
+      },
+      {
+        "label": "Charlas en YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLiooNakZQW8qrTERT0oq7n_4zmq79Y8WU"
+      },
+      {
+        "label": "El evento en Meetup (OWASP Uruguay)",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/270416887/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub · OWASP/www-event-2020-latam-at-home (portada y equipo)",
+        "url": "https://github.com/OWASP/www-event-2020-latam-at-home"
+      },
+      {
+        "label": "Meetup: OWASP LATAM at Home (OWASP Uruguay)",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/270416887/"
+      },
+      {
+        "label": "YouTube: lista OWASP LATAM HOME 2020",
+        "url": "https://www.youtube.com/playlist?list=PLiooNakZQW8qrTERT0oq7n_4zmq79Y8WU"
+      }
+    ]
+  },
+  "conf:level-uy:2020-12-09": {
+    "talks": [
+      {
+        "title": "Taller: CV Gamedev: cómo potenciar tu perfil"
+      },
+      {
+        "title": "Taller: Introducción a TileMaps: ventajas y buenas prácticas"
+      },
+      {
+        "title": "Taller: Diseño de personajes para videojuegos: ilustrando emociones"
+      },
+      {
+        "title": "Taller: Starter pack para idear y crear la música de tu videojuego"
+      }
+    ],
+    "attendance": "135 participantes de siete países",
+    "photos": [
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/noticia/e711aeda47509549a5c106bf8fe39a953501e769.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-celebro-una-nueva-edicion-de-capacitacion-virtual/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Video resumen de la edición",
+        "url": "https://www.youtube.com/watch?v=G151T_TCW-8"
+      },
+      {
+        "label": "Sitio de la edición 2020 (archivado)",
+        "url": "https://web.archive.org/web/20201215170828/http://leveluy.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MIEM: Se realizó Level Uy (2020)",
+        "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos"
+      },
+      {
+        "label": "Uruguay XXI: Level UY celebró una nueva edición de capacitación virtual",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-celebro-una-nueva-edicion-de-capacitacion-virtual/"
+      },
+      {
+        "label": "leveluy.com, edición 2020 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20201215170828/http://leveluy.com/"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2020-12-15:jornada-de-colaboracion-owasp-antisamy": {
+    "links": [
+      {
+        "label": "Branch del pull request en GitHub",
+        "url": "https://github.com/OWASP-Uruguay/antisamy/tree/1.6.0"
+      },
+      {
+        "label": "OWASP AntiSamy",
+        "url": "https://owasp.org/www-project-antisamy/"
+      },
+      {
+        "label": "La jornada en Meetup",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/275106769/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: Evento especial: Jornada de Colaboración",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/275106769/"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2020-12-15-jornada-antisamy/index.mdx"
+      },
+      {
+        "label": "OWASP Uruguay: eventos (tab_eventos.md)",
+        "url": "https://github.com/OWASP/www-chapter-uruguay/blob/master/tab_eventos.md"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2021-04-15:jornada-de-colaboracion-traduccion-de-ow": {
+    "talks": [
+      {
+        "title": "Introducción a SAMM, el proceso de traducción y Crowdin",
+        "slides": "https://docs.google.com/presentation/d/1Fh7ocdC8_SnFk2HrVyP88JaIcvkPMFDKNc9qjqmod60/edit?usp=sharing",
+        "video": "https://www.youtube.com/watch?v=zIxhgMO6IY4"
+      }
+    ],
+    "links": [
+      {
+        "label": "Grabación en YouTube",
+        "url": "https://www.youtube.com/watch?v=zIxhgMO6IY4"
+      },
+      {
+        "label": "Glosario de la traducción",
+        "url": "https://docs.google.com/document/d/1d-XjUCz-SLRKmjRjipP9O3IIFl7uY8PYoOvc8U_gE3Q/edit?usp=sharing"
+      },
+      {
+        "label": "OWASP SAMM en español, en Crowdin",
+        "url": "https://crowdin.com/project/owasp-samm/es-ES"
+      }
+    ],
+    "sources": [
+      {
+        "label": "YouTube: Jornada de Colaboración OWASP SAMM i18n y explicación Crowdin",
+        "url": "https://www.youtube.com/watch?v=zIxhgMO6IY4"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2021-04-15-jornada-samm-i18n/index.mdx"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2021-07-15:owasp-latam-home-2021": {
+    "links": [
+      {
+        "label": "Sitio del evento (archivado)",
+        "url": "https://web.archive.org/web/20260903091008/https://owasp.org/www-event-2021-latam-at-home/"
+      },
+      {
+        "label": "Charlas en YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLiooNakZQW8pgLea7Ke7byyuKDH8AfFp1"
+      },
+      {
+        "label": "El evento en Meetup (OWASP Uruguay)",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/279826619/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub · OWASP/www-event-2021-latam-at-home",
+        "url": "https://github.com/OWASP/www-event-2021-latam-at-home"
+      },
+      {
+        "label": "Meetup: OWASP LATAM@Home 2021 (OWASP Uruguay)",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/279826619/"
+      },
+      {
+        "label": "YouTube: lista OWASP LATAM@Home 2021",
+        "url": "https://www.youtube.com/playlist?list=PLiooNakZQW8pgLea7Ke7byyuKDH8AfFp1"
+      }
+    ]
+  },
+  "conf:level-uy:2021-11-22": {
+    "talks": [
+      {
+        "title": "Taller: Introducción a C++ en Unreal Engine"
+      },
+      {
+        "title": "Entrevista: acceso a financiación, tendencias y futuro"
+      },
+      {
+        "title": "Unreal en Latinoamérica"
+      },
+      {
+        "title": "Taller: How to create a marketing analysis of your game in one day"
+      },
+      {
+        "title": "The Slow-Motion Car Wreck: The 5 Things You Need To Know About Leading Game Development Teams"
+      },
+      {
+        "title": "Experimentar, arriesgar y aprender en la industria de videojuegos",
+        "video": "https://www.youtube.com/watch?v=Etg8eIYnLvY"
+      },
+      {
+        "title": "Taller: Do's and don'ts when working with a Publisher"
+      },
+      {
+        "title": "Panel: Buenas prácticas para equipos felices de desarrollo de videojuegos"
+      },
+      {
+        "title": "No alcanza con poder hacer «música buena»: decisiones estéticas en la música de Fight'N Rage"
+      },
+      {
+        "title": "Taller: Cómo mejorar tu portfolio de ArtStation"
+      },
+      {
+        "title": "Panel: Crecimiento y desarrollo profesional de un programador"
+      },
+      {
+        "title": "LEVEL UY Showcase",
+        "video": "https://www.youtube.com/watch?v=zdi_kJP6oxQ"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://pressover.news/wp-content/uploads/2021/11/LEVEL-UY-2021.png",
+        "by": "LEVEL UY",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/level-uy-2021-evento-uruguayo-desarrollo-videojuegos/",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "LEVEL UY Showcase (transmisión completa)",
+        "url": "https://www.youtube.com/watch?v=zdi_kJP6oxQ"
+      },
+      {
+        "label": "Sitio de la edición 2021 (archivado)",
+        "url": "https://web.archive.org/web/20211210081829/http://leveluy.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "leveluy.com, edición 2021 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20211210081829/http://leveluy.com/"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY 2021",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy-2/"
+      },
+      {
+        "label": "El Observador: Level Uy, un evento para mostrar que se puede vivir de esta industria",
+        "url": "https://www.elobservador.com.uy/nota/level-uy-un-evento-de-videojuegos-para-mostrar-que-se-puede-vivir-de-esta-industria-en-uruguay-2021112217232"
+      },
+      {
+        "label": "Press Over: Level UY 2021",
+        "url": "https://pressover.news/noticias/level-uy-2021-evento-uruguayo-desarrollo-videojuegos/"
+      }
+    ]
+  },
+  "conf:owasp-day-uruguay:2022-06": {
+    "talks": [
+      {
+        "title": "Introducción a OWASP y al capítulo Uruguay",
+        "slides": "https://docs.google.com/presentation/d/1hewyySSf84gfYu2HoM3IkXDviXqRwZxvIVP5hCLlkAI/edit?usp=sharing",
+        "video": "https://www.youtube.com/watch?v=fBmVoGkJ40M"
+      },
+      {
+        "title": "OWASP Top 10 2021",
+        "slides": "https://docs.google.com/presentation/d/15ezSTDBnptGUskhFZmTrJ-9EtgaE-okH/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true",
+        "video": "https://www.youtube.com/watch?v=fBmVoGkJ40M&t=416s"
+      },
+      {
+        "title": "SDLC con OWASP: requerimientos y laboratorio SKF",
+        "slides": "https://docs.google.com/presentation/d/1-8DRib2D8cfThOvTduMM2OtFOb4CZX7w/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true",
+        "video": "https://www.youtube.com/watch?v=fBmVoGkJ40M&t=3648s"
+      }
+    ],
+    "rsvps": 58,
+    "venue": "Sinergia Faro (Víctor Soliño 349), con transmisión en vivo",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Grabación en YouTube",
+        "url": "https://www.youtube.com/watch?v=fBmVoGkJ40M"
+      },
+      {
+        "label": "El evento en Meetup",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/287126677/"
+      },
+      {
+        "label": "El evento en el sitio de OWASP Uruguay",
+        "url": "https://owasp-uruguay.github.io/eventos/2022-06-15-owasp-day-top-10-2021/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: OWASP Day! OWASP Top 10 2021 y continuación SDLC con OWASP",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/287126677/"
+      },
+      {
+        "label": "YouTube: grabación del OWASP Day (28 de julio de 2022)",
+        "url": "https://www.youtube.com/watch?v=fBmVoGkJ40M"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2022-06-15-owasp-day-top-10-2021/index.mdx"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2022-06-15:owasp-day-2022-owasp-top-10-2021-y-sdlc-": {
+    "talks": [
+      {
+        "title": "Introducción a OWASP y al capítulo Uruguay",
+        "slides": "https://docs.google.com/presentation/d/1hewyySSf84gfYu2HoM3IkXDviXqRwZxvIVP5hCLlkAI/edit?usp=sharing",
+        "video": "https://www.youtube.com/watch?v=fBmVoGkJ40M"
+      },
+      {
+        "title": "OWASP Top 10 2021",
+        "slides": "https://docs.google.com/presentation/d/15ezSTDBnptGUskhFZmTrJ-9EtgaE-okH/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true",
+        "video": "https://www.youtube.com/watch?v=fBmVoGkJ40M&t=416s"
+      },
+      {
+        "title": "SDLC con OWASP: requerimientos y laboratorio SKF",
+        "slides": "https://docs.google.com/presentation/d/1-8DRib2D8cfThOvTduMM2OtFOb4CZX7w/edit?usp=sharing&ouid=115130829364614950585&rtpof=true&sd=true",
+        "video": "https://www.youtube.com/watch?v=fBmVoGkJ40M&t=3648s"
+      }
+    ],
+    "rsvps": 58,
+    "venue": "Sinergia Faro (Víctor Soliño 349), con transmisión en vivo",
+    "city": "Montevideo",
+    "links": [
+      {
+        "label": "Grabación en YouTube",
+        "url": "https://www.youtube.com/watch?v=fBmVoGkJ40M"
+      },
+      {
+        "label": "El evento en Meetup",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/287126677/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Meetup: OWASP Day! OWASP Top 10 2021 y continuación SDLC con OWASP",
+        "url": "https://www.meetup.com/owasp-uruguay-chapter/events/287126677/"
+      },
+      {
+        "label": "YouTube: grabación del OWASP Day (28 de julio de 2022)",
+        "url": "https://www.youtube.com/watch?v=fBmVoGkJ40M"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2022-06-15-owasp-day-top-10-2021/index.mdx"
+      }
+    ]
+  },
+  "conf:level-uy:2022-10-28": {
+    "talks": [
+      {
+        "title": "Taller: Testear para validar"
+      },
+      {
+        "title": "Taller: UX y UI, desde el diseño al videojuego"
+      },
+      {
+        "title": "Taller de escritura para narrativa de videojuegos"
+      },
+      {
+        "title": "Taller: Sustentabilidad y crecimiento de equipos indies"
+      },
+      {
+        "title": "Finding The Footing for Your Indie Team"
+      },
+      {
+        "title": "8 años de Everguild: creación, desarrollo y venta de una empresa de videojuegos"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://pbs.twimg.com/media/FgLhcy3X0AAbLHE.jpg?name=large",
+        "by": "Press Over (@PressOverNews)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/PressOverNews/status/1586077919008493573"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/FgLhcy_WAAEnbzu.jpg?name=large",
+        "by": "Press Over (@PressOverNews)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/PressOverNews/status/1586077919008493573"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/FgLhczBWAAMubV_.jpg?name=large",
+        "by": "Press Over (@PressOverNews)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/PressOverNews/status/1586077919008493573"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/FgMEnTvXoAAcEeS.jpg?name=large",
+        "by": "Gonzalo Frasca (@frascafrasca)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/frascafrasca/status/1586116578831368194",
+        "banner": true
+      },
+      {
+        "src": "https://pbs.twimg.com/media/FgMKFmJWQAI0lAz.jpg?name=large",
+        "by": "Press Over (@PressOverNews)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/PressOverNews/status/1586122599306002434"
+      },
+      {
+        "src": "https://pressover.news/wp-content/uploads/2022/11/Ff3hZMhWIAAMgON.jpg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/level-uy-2022-videojuegos-ganadores-y-cronica-del-evento-uruguayo/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Video resumen de la edición",
+        "url": "https://www.youtube.com/watch?v=Vavjz8-Hnpo"
+      },
+      {
+        "label": "Nota de TV Ciudad en el evento",
+        "url": "https://www.youtube.com/watch?v=4YaDHk5AkAA"
+      },
+      {
+        "label": "Sitio de la edición 2022 (archivado)",
+        "url": "https://web.archive.org/web/20221010211035/http://leveluy.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Press Over: Level UY 2022, ganadores y crónica",
+        "url": "https://pressover.news/noticias/level-uy-2022-videojuegos-ganadores-y-cronica-del-evento-uruguayo/"
+      },
+      {
+        "label": "leveluy.com, edición 2022 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20221010211035/http://leveluy.com/"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY 2022",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy-2022/"
+      }
+    ]
+  },
+  "conf:level-uy:2023-10-26": {
+    "talks": [
+      {
+        "title": "Postmortem de videojuegos nacionales (panel)"
+      },
+      {
+        "title": "Ecosistema de Epic y su nueva plataforma de distribución: Fortnite"
+      },
+      {
+        "title": "Algunas certezas e incógnitas sobre videojuegos en contextos educativos"
+      },
+      {
+        "title": "La intersección entre animación, cine y videojuegos (panel)"
+      },
+      {
+        "title": "Serious games: los videojuegos como herramienta de cambio"
+      },
+      {
+        "title": "Cooperativas: una forma más equitativa de trabajar en equipo"
+      },
+      {
+        "title": "Discoverability by Design: Turning Your Game Into a Contagious Commercial Success"
+      }
+    ],
+    "venue": "Workshops: LATU (26/10); charlas y expo: Alianza Francesa de Montevideo, Bv. Gral. Artigas 1271 (27/10)",
+    "photos": [
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1730_0.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1753.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1738.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1763.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1707.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1715.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1773.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1817.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0",
+        "banner": true
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1822.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://www.gub.uy/ministerio-industria-energia-mineria/sites/ministerio-industria-energia-mineria/files/imagenes/noticias/DSC_1831.jpg",
+        "by": "MIEM",
+        "source": "Sitio del MIEM (gub.uy)",
+        "page": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/F9dMCV4XoAAObYv.jpg?name=large",
+        "by": "Laia Bee (@Laiabee)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/Laiabee/status/1717925402771902843"
+      },
+      {
+        "src": "https://pbs.twimg.com/media/F9eLtPlWwAAGjhm.jpg?name=large",
+        "by": "Press Over (@PressOverNews)",
+        "source": "X (Twitter)",
+        "page": "https://x.com/PressOverNews/status/1717995409639960955"
+      },
+      {
+        "src": "https://pressover.news/wp-content/uploads/2024/11/F90KPh5WMAARQmx.jpeg",
+        "by": "Press Over",
+        "source": "Press Over",
+        "page": "https://pressover.news/noticias/todo-sobre-level-uy-2024-el-encuentro-de-videojuegos-uruguayos/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/noticia/234b4ffbb9841fc4b2d2cf12cddff2264977f495.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/jason-della-roca-estoy-impresionado-con-la-alta-calidad-de-los-videojuegos-uruguayos/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/LEVEL%20UY/LEVELUY_20%20%281%29.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/jason-della-roca-estoy-impresionado-con-la-alta-calidad-de-los-videojuegos-uruguayos/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Video resumen de la edición",
+        "url": "https://www.youtube.com/watch?v=Dkco7zDFK_4"
+      },
+      {
+        "label": "Cobertura en video de Press Over",
+        "url": "https://www.youtube.com/watch?v=5pL8wM7UIjc"
+      },
+      {
+        "label": "Premio Sofía 2023 (video)",
+        "url": "https://www.youtube.com/watch?v=hbkMKm64AGo"
+      },
+      {
+        "label": "Cronograma de la edición (archivado)",
+        "url": "https://web.archive.org/web/20231202122237/https://www.leveluy.com/cronograma2023"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MIEM: Se realizó Level Uy (2023)",
+        "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/se-realizo-level-evento-nacional-relevante-industria-videojuegos-0"
+      },
+      {
+        "label": "Uruguay XXI: entrevista en Level UY",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/jason-della-roca-estoy-impresionado-con-la-alta-calidad-de-los-videojuegos-uruguayos/"
+      },
+      {
+        "label": "Press Over: Level UY 2023, ganadores",
+        "url": "https://pressover.news/noticias/level-uy-2023-ganadores-y-la-importancia-de-las-mujeres-en-los-videojuegos-uruguayos/"
+      },
+      {
+        "label": "leveluy.com, cronograma 2023 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20231202122237/https://www.leveluy.com/cronograma2023"
+      }
+    ]
+  },
+  "github:OWASP-Uruguay/owasp-uruguay.github.io:2024-05-25:it-builders-live-2024": {
+    "talks": [
+      {
+        "title": "Potenciales problemas de seguridad en LLMs",
+        "slides": "https://docs.google.com/presentation/d/1jSAoBNPg668e4JuxKnJm93vBDVQkb9DGc_dM1BEws6w/",
+        "video": "https://www.youtube.com/watch?v=xDTzXccq9QY"
+      }
+    ],
+    "venue": "Antel Arena",
+    "city": "Montevideo",
+    "photos": [
+      {
+        "src": "https://i.ytimg.com/vi/xDTzXccq9QY/maxresdefault.jpg",
+        "by": "IT Builders",
+        "source": "YouTube",
+        "page": "https://www.youtube.com/watch?v=xDTzXccq9QY",
+        "banner": true
+      }
+    ],
+    "links": [
+      {
+        "label": "Video de la charla",
+        "url": "https://www.youtube.com/watch?v=xDTzXccq9QY"
+      },
+      {
+        "label": "Presentación de la charla",
+        "url": "https://docs.google.com/presentation/d/1jSAoBNPg668e4JuxKnJm93vBDVQkb9DGc_dM1BEws6w/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "YouTube: Potenciales problemas de seguridad en LLMs (IT Builders)",
+        "url": "https://www.youtube.com/watch?v=xDTzXccq9QY"
+      },
+      {
+        "label": "OWASP Uruguay: eventos (tab_eventos.md)",
+        "url": "https://github.com/OWASP/www-chapter-uruguay/blob/master/tab_eventos.md"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/events/2024-05-25-it-builders-live/index.mdx"
+      }
+    ]
+  },
+  "conf:level-uy:2024-11-14": {
+    "talks": [
+      {
+        "title": "Presentación de Maquinitas en Ventana Sur: un nuevo mercado de videojuegos en Uruguay"
+      },
+      {
+        "title": "Análisis de mercados: cómo preparar tu juego para una audiencia internacional"
+      },
+      {
+        "title": "Derribando barreras: herramientas para impulsar la diversidad en la comunidad de los videojuegos"
+      },
+      {
+        "title": "Los 7 pecados capitales del desarrollo indie"
+      },
+      {
+        "title": "From dev to deal: navigating the publisher greenlight process"
+      },
+      {
+        "title": "Publicando Outlanders en Steam: review de éxitos y fracasos"
+      },
+      {
+        "title": "The secret power of simple games"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.xn--lamaana-7za.uy/wp-content/uploads/2025/09/level_uy_2024.jpg",
+        "by": "La Mañana",
+        "source": "La Mañana",
+        "page": "https://www.xn--lamaana-7za.uy/opinion/del-joystick-al-empleo-como-los-videojuegos-estan-redefiniendo-el-futuro-laboral/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/noticia/54a0875db0b1fd8fae5ccde3300328d175416f32.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/wings-of-endless-el-mejor-juego-indie-del-ano-en-level-uy-viajara-a-la-gdc-de-la-mano-de-uruguay-xxi/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/Level%20UY%202024.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/wings-of-endless-el-mejor-juego-indie-del-ano-en-level-uy-viajara-a-la-gdc-de-la-mano-de-uruguay-xxi/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/Level%20UY%202024%202.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/wings-of-endless-el-mejor-juego-indie-del-ano-en-level-uy-viajara-a-la-gdc-de-la-mano-de-uruguay-xxi/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/Level%20UY%202024%203.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/wings-of-endless-el-mejor-juego-indie-del-ano-en-level-uy-viajara-a-la-gdc-de-la-mano-de-uruguay-xxi/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Video resumen de la edición",
+        "url": "https://www.youtube.com/watch?v=NxpNDSUju0o"
+      },
+      {
+        "label": "Premio Sofía 2024 (video)",
+        "url": "https://www.youtube.com/watch?v=97K50HllaDM"
+      },
+      {
+        "label": "Nota de Canal 4 antes del evento",
+        "url": "https://www.youtube.com/watch?v=yjojJp5rhAE"
+      },
+      {
+        "label": "Cronograma de la edición (archivado)",
+        "url": "https://web.archive.org/web/20241206034836/https://www.leveluy.com/cronograma"
+      }
+    ],
+    "sources": [
+      {
+        "label": "leveluy.com, cronograma 2024 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20241206034836/https://www.leveluy.com/cronograma"
+      },
+      {
+        "label": "Uruguay XXI: Wings of Endless, el mejor juego indie del año en Level UY",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/wings-of-endless-el-mejor-juego-indie-del-ano-en-level-uy-viajara-a-la-gdc-de-la-mano-de-uruguay-xxi/"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY Gamedev Summit 2024",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy-gamedev-summit-2024/"
+      },
+      {
+        "label": "Press Over: Todo sobre Level UY 2024",
+        "url": "https://pressover.news/noticias/todo-sobre-level-uy-2024-el-encuentro-de-videojuegos-uruguayos/"
+      }
+    ]
+  },
+  "conf:level-uy:2025-11-27": {
+    "talks": [
+      {
+        "title": "Despelote: cómo capturamos el sentimiento de un país"
+      },
+      {
+        "title": "Taller: A Playful Production Process: The Power of Preproduction"
+      },
+      {
+        "title": "Mesa sobre game design"
+      }
+    ],
+    "photos": [
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/noticia/ea73502677b82f7d8078a85b34b89713115812f3.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-2025-confirma-el-dinamismo-del-sector-de-videojuegos-en-uruguay/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/LEVEL%20UY/2025/Im%C3%A1genes%20noticia%20WB%20%281000%20x%20500%20px%29%20%2833%29.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-2025-confirma-el-dinamismo-del-sector-de-videojuegos-en-uruguay/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/LEVEL%20UY/2025/Im%C3%A1genes%20noticia%20WB%20%281000%20x%20500%20px%29%20%2832%29.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-2025-confirma-el-dinamismo-del-sector-de-videojuegos-en-uruguay/"
+      },
+      {
+        "src": "https://www.uruguayxxi.gub.uy/uploads/estatico/LEVEL%20UY/2025/Im%C3%A1genes%20noticia%20WB%20%281000%20x%20500%20px%29%20%2839%29.jpg",
+        "by": "Uruguay XXI",
+        "source": "Sitio de Uruguay XXI",
+        "page": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/lo-local-como-ventaja-global-las-lecciones-de-despelote-para-los-videojuegos-uruguayos/"
+      }
+    ],
+    "links": [
+      {
+        "label": "Video resumen de la edición",
+        "url": "https://www.youtube.com/watch?v=oPIUIWcGOFo"
+      },
+      {
+        "label": "Finalistas del Concurso Nacional de Videojuegos 2025 (video)",
+        "url": "https://www.youtube.com/watch?v=Vhp1MVhGsS8"
+      },
+      {
+        "label": "Premio Sofía 2025 (video)",
+        "url": "https://www.youtube.com/watch?v=wKx8W_4hG2s"
+      },
+      {
+        "label": "Nota de TV Ciudad",
+        "url": "https://www.youtube.com/watch?v=VJdXBFP55Ss"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Uruguay XXI: Level UY 2025 confirma el dinamismo del sector",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/level-uy-2025-confirma-el-dinamismo-del-sector-de-videojuegos-en-uruguay/"
+      },
+      {
+        "label": "Uruguay XXI: Lo local como ventaja global, las lecciones de Despelote",
+        "url": "https://www.uruguayxxi.gub.uy/es/noticias/articulo/lo-local-como-ventaja-global-las-lecciones-de-despelote-para-los-videojuegos-uruguayos/"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY Gamedev Summit 2025",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy-gamedev-summit-2025/"
+      },
+      {
+        "label": "leveluy.com, edición 2025 (Wayback Machine)",
+        "url": "https://web.archive.org/web/20251205000000/https://www.leveluy.com/"
+      },
+      {
+        "label": "Prensa Mercosur: Expertos internacionales llegan a Uruguay",
+        "url": "https://prensamercosur.org/2025/11/26/expertos-internacionales-llegan-a-uruguay-para-fortalecer-el-ecosistema-de-videojuegos/"
+      }
+    ]
+  },
+  "conf:level-uy:2026-11-20": {
+    "links": [
+      {
+        "label": "Sitio oficial",
+        "url": "https://www.leveluy.com"
+      },
+      {
+        "label": "LEVEL UY Gamedev Summit 2026 en Uruguay XXI",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy-gamedev-summit-2026/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "leveluy.com",
+        "url": "https://www.leveluy.com"
+      },
+      {
+        "label": "Uruguay XXI: LEVEL UY Gamedev Summit 2026",
+        "url": "https://www.uruguayxxi.gub.uy/es/eventos/articulo/level-uy-gamedev-summit-2026/"
+      }
+    ]
+  },
+  "conf:owasp-day-uruguay:2026-11-30": {
+    "venue": "Auditorio Mario Benedetti, Torre de las Telecomunicaciones de ANTEL (Guatemala 1075)",
+    "links": [
+      {
+        "label": "Sitio del evento",
+        "url": "https://owasp-uruguay.github.io/owasp-meetup-plus-2026/"
+      },
+      {
+        "label": "Registro en Eventbrite",
+        "url": "https://www.eventbrite.com/e/owasp-uruguay-meetup-2026-tickets-2003456388991"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OWASP Uruguay: OWASP Meetup+ Uruguay 2026",
+        "url": "https://owasp-uruguay.github.io/owasp-meetup-plus-2026/"
+      },
+      {
+        "label": "GitHub · OWASP-Uruguay/owasp-uruguay.github.io (datos del evento)",
+        "url": "https://github.com/OWASP-Uruguay/owasp-uruguay.github.io/blob/HEAD/src/content/owasp-day-2026/event.yaml"
+      },
+      {
+        "label": "Eventbrite: OWASP Uruguay Meetup+ 2026",
+        "url": "https://www.eventbrite.com/e/owasp-uruguay-meetup-2026-tickets-2003456388991"
+      }
+    ]
+  }
+}
