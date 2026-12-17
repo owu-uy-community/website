@@ -183,7 +183,8 @@ named by its URL exactly as in `content/timeline/events/<year>.json` (`photos[].
 ```json
 "people": {
   "hide": ["juan-perez", "https://www.meetup.com/members/12345/"],
-  "noPhoto": ["ana-gomez", "https://www.meetup.com/members/67890/"]
+  "noPhoto": ["ana-gomez", "https://www.meetup.com/members/67890/"],
+  "redact": [{ "names": ["Juan Pérez", "juanperez"], "firstName": "Juan" }]
 },
 "hidePhotos": ["https://secure.meetupstatic.com/photos/event/…/highres_123.jpeg"],
 "hide": ["meetup:301234567"]
@@ -191,16 +192,26 @@ named by its URL exactly as in `content/timeline/events/<year>.json` (`photos[].
 
 | They ask to remove  | Key               | What's left                                                           |
 | :------------------ | :---------------- | :-------------------------------------------------------------------- |
-| Their profile       | `people.hide`     | Nothing: the page goes and their name leaves every event              |
+| Their profile       | `people.hide`     | Nothing: the page goes and their name leaves every event and talk     |
 | Their profile photo | `people.noPhoto`  | The page, with their initials; it still links to their Meetup profile |
 | A photo they're in  | `hidePhotos`      | The event, without that photo                                         |
 | An event            | `hide` (event id) | Nothing                                                               |
+
+A hidden profile takes them off every organizer list and every talk (the talk stays, without
+them). The announcements copied from Meetup still name them in their own words, so for a profile
+also add `people.redact`: every way the text writes their name (accents and case don't matter; a
+handle like `juanperez` also catches their links), and their first name for bios ("Juan trabaja
+en…", only in a text that names them in full). The build takes them out line by line
+(`src/lib/timeline/redact.ts`): a talk credited to them keeps its title, their item leaves a list
+of names, and any other line that names them goes. Grep the dataset for their name, handle and
+links before and after, and read what's left of each announcement.
 
 Add the entry even when the photo already doesn't show (listed in `broken-photos.json`): a broken
 photo comes back when it loads again, and the sync refreshes everyone's Meetup photo.
 
 **3. Build and check.** The build warns about any entry that matches no one; the check fails on a
-takedown that isn't in effect and prints "Takedowns in effect: …". A hidden profile or event that
+takedown that isn't in effect (including any text that still names someone in `people.redact`)
+and prints "Takedowns in effect: …". A hidden profile or event that
 was published shows as a warning ("hidden in overrides.json"): expected.
 
 **4. Ship it alone**: a branch from `main` with only `overrides.json` and the dataset the build
