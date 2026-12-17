@@ -127,16 +127,13 @@ export type ArchiveRow = {
   n?: number;
   /** first milestone that happened there */
   h?: string;
-  /*
-   * What the reading panel needs to hold the exact shape of an event while it loads: its
-   * description's length, how many talks, its organizers' line length, the attendance when there's
-   * no RSVP count, and a date's confidence when it isn't firm
-   */
-  l?: number;
   /** Its first real photo (not a flyer, a banner or a logo), for the deck that only shows those */
   f?: string;
+  /*
+   * What the reading panel needs to hold the exact shape of an event while it loads: how many
+   * talks, the attendance when there's no RSVP count, and a date's confidence when it isn't firm
+   */
   tk?: number;
-  g?: number;
   a?: string;
   q?: TimelineEvent["confidence"];
 };
@@ -171,9 +168,7 @@ export function getArchiveRows(): ArchiveRow[] {
       ...(n ? { n } : {}),
       ...(event.highlights?.length ? { h: event.highlights[0] } : {}),
       ...(firstPhoto(event) ? { f: firstPhoto(event) } : {}),
-      ...((event.summary ?? event.description) ? { l: (event.summary ?? event.description)!.length } : {}),
       ...(event.talks?.length ? { tk: event.talks.length } : {}),
-      ...(event.organizers?.length ? { g: event.organizers.map((organizer) => organizer.name).join(", ").length } : {}),
       ...(event.attendance && !event.rsvps ? { a: event.attendance } : {}),
       ...(event.confidence ? { q: event.confidence } : {}),
     };

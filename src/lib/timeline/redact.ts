@@ -5,7 +5,7 @@
  * - in a list of names ("Organizan: A \| B \| C") their item goes;
  * - a talk credited to them ("Charla by X", "Charla - X", "Charla por X") keeps its title;
  * - any other line that names them goes, and so does a line with their first name alone (a bio:
- *   "Damián es Developer en…") in a text that names them in full. Empty labels left in the same
+ *   "Juan es Developer en…") in a text that names them in full. Empty labels left in the same
  *   paragraph go with it ("GitHub: -"), and so does a short line left between two paragraphs that
  *   were only about them (their title: "Google Developer Expert").
  * A text that doesn't name them comes back untouched.
@@ -66,7 +66,7 @@ export function redactor(rules: Redaction[]) {
   const people = rules.map((rule) => ({
     names: new RegExp(`(?<!\\p{L})(?:${rule.names.map(pattern).join("|")})`, "u"),
     every: new RegExp(`(?<!\\p{L})(?:${rule.names.map(pattern).join("|")})`, "gu"),
-    // Their first name alone: not followed by another surname ("Damián Pérez" is someone else)
+    // Their first name alone: not followed by another surname ("Juan Gómez" is someone else)
     first: rule.firstName ? new RegExp(`(?<!\\p{L})${pattern(rule.firstName)}(?!\\p{L})(?!\\s+\\p{Lu})`, "u") : null,
   }));
 

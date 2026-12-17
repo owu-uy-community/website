@@ -1,9 +1,11 @@
 /* eslint-disable no-console */
 /**
  * Brings the timeline's Meetup sources (scripts/timeline/sources/meetup) up to date. For every live
- * group: its new and recent events (with their album photos and hosts), whether it's still alive
- * (or renamed, or gone), its team, its size and rating. Then every host's and team member's name,
- * profile and photo, as Meetup shows them today. Groups that are gone keep what was harvested.
+ * group: its new and recent events (with their album photos), whether it's still alive (or renamed,
+ * or gone), its size and rating. Groups that are gone keep what was harvested.
+ * The history names no one: no announcements (they name people), and no hosts or team members
+ * except the ones content/timeline/overrides.json `people.keep` lists by Meetup profile URL; their
+ * name, profile and photo are refreshed as Meetup shows them today.
  * Read-only on Meetup's side: its public GraphQL (api.meetup.com/gql-ext and, for albums,
  * www.meetup.com/gql2), no login, one request at a time.
  *
@@ -55,7 +57,6 @@ type SourceEvent = {
   displayPhoto?: Photo;
   photoAlbum?: { photoCount: number; photos: string[] };
   hosts?: { id: string; name: string }[];
-  description?: string;
 };
 type SourceGroup = {
   id?: string;
@@ -79,6 +80,15 @@ type People = {
 type Stats = Record<string, { members: number | null; rating: number | null; ratings: number }>;
 
 const read = <T>(file: string) => JSON.parse(readFileSync(path.join(DIR, file), "utf8")) as T;
+const overrides = JSON.parse(
+  readFileSync(path.join(import.meta.dirname, "../../content/timeline/overrides.json"), "utf8")
+) as { fix?: Record<string, { title?: string }>; people?: { keep?: string[] } };
+// The only Meetup members kept: the ones with a profile (people.keep's Meetup profile URLs)
+const KEPT = new Set(
+  (overrides.people?.keep ?? []).flatMap((entry) => entry.match(/meetup\.com\/members\/(\d+)/)?.[1] ?? [])
+);
+/** Titles that named someone, as fixed in overrides.json: the sources keep the fixed one too */
+const fixedTitle = (id: string) => overrides.fix?.[`meetup:${id}`]?.title;
 // One record per line: a sync's diff shows what changed, event by event
 const lines = (rows: unknown[]) => `[\n${rows.map((row) => JSON.stringify(row)).join(",\n")}\n]\n`;
 const entries = (record: Record<string, unknown>) =>
@@ -131,7 +141,7 @@ async function post<T>(url: string, query: string, variables: Record<string, unk
 const gql = <T>(query: string, variables?: Record<string, unknown>) =>
   post<T>("https://api.meetup.com/gql-ext", query, variables);
 
-const EVENT = `id title dateTime endTime eventUrl status eventType description
+const EVENT = `id title dateTime endTime eventUrl status eventType
   rsvps{ totalCount } featuredEventPhoto{ id highResUrl } displayPhoto{ id highResUrl }
   photoAlbum{ photoCount } venues{ name city country lat lon } eventHosts{ name member{ id } }`;
 const MEMBER = "id name memberUrl memberPhoto{ highResUrl }";
@@ -143,7 +153,6 @@ type EventNode = {
   eventUrl: string;
   status: string;
   eventType: string;
-  description?: string;
   rsvps?: { totalCount: number };
   featuredEventPhoto?: { id: string; highResUrl: string };
   displayPhoto?: { id: string; highResUrl: string };
@@ -195,11 +204,12 @@ const hostNames = new Map<string, string>();
 for (const event of events.values()) for (const host of event.hosts ?? []) hostNames.set(host.id, host.name);
 
 const photoOf = (photo?: { highResUrl: string }) => (photo?.highResUrl ? { highResUrl: photo.highResUrl } : undefined);
-/** A host whose name came back empty has it on another event */
+/** The kept hosts only (people.keep); one whose name came back empty has it on another event */
 function hostsOf(node: EventNode) {
   const hosts = (node.eventHosts ?? [])
     .flatMap((host) => {
       const id = host.member?.id;
+      if (!id || !KEPT.has(id)) return [];
       const name = host.name || (id ? hostNames.get(id) : undefined);
       return id && name ? [{ id, name }] : [];
     })
@@ -218,7 +228,7 @@ function toEvent(node: EventNode, group: string): SourceEvent {
   return compact({
     id: node.id,
     group,
-    title: node.title,
+    title: fixedTitle(node.id) ?? node.title,
     dateTime: node.dateTime,
     endTime: node.endTime,
     status: node.status,
@@ -236,7 +246,6 @@ function toEvent(node: EventNode, group: string): SourceEvent {
       ? { photoCount: node.photoAlbum.photoCount, photos: previous?.photoAlbum?.photos ?? [] }
       : undefined,
     hosts: hostsOf(node),
-    description: node.description,
   });
 }
 
@@ -353,16 +362,17 @@ async function syncGroup(group: SourceGroup, full: boolean) {
     rating: ratings?.totalRatings ? Math.round(ratings.average * 100) / 100 : null,
     ratings: ratings?.totalRatings ?? 0,
   };
-  const team = node.memberships?.edges ?? [];
+  // Its team today, only the people kept
+  const team = (node.memberships?.edges ?? []).filter(({ node: member }) => KEPT.has(member.id));
   for (const { node: member } of team) keepMember(member);
-  people.leaders[group.urlname] = team.map(({ node: member, metadata }) => ({ id: member.id, role: metadata.role }));
-  console.log(
-    `  ${group.urlname}: ${fetched.length} events since ${since?.slice(0, 10) ?? "the start"}, ${team.length} in its team`
-  );
+  if (team.length)
+    people.leaders[group.urlname] = team.map(({ node: member, metadata }) => ({ id: member.id, role: metadata.role }));
+  else delete people.leaders[group.urlname];
+  console.log(`  ${group.urlname}: ${fetched.length} events since ${since?.slice(0, 10) ?? "the start"}`);
 }
 
 function keepMember(member: MemberNode | null | undefined) {
-  if (!member?.id || !member.name) return;
+  if (!member?.id || !member.name || !KEPT.has(member.id)) return;
   people.members[member.id] = compact({
     name: member.name,
     url: member.memberUrl,
@@ -451,8 +461,8 @@ for (let i = 0; i < albums.length; i += ALBUMS_PER_REQUEST) {
   }
 }
 
-// Every host's name, profile and photo as Meetup shows them today (people change their photo, and
-// the old file goes away), asked through the latest event they hosted: gql-ext has no member(id)
+// Every kept host's name, profile and photo as Meetup shows them today (people change their photo,
+// and the old file goes away), asked through the latest event they hosted: gql-ext has no member(id)
 const latestHosted = new Map<string, string>();
 for (const event of [...events.values()].sort((a, b) => a.dateTime.localeCompare(b.dateTime)))
   for (const host of event.hosts ?? []) latestHosted.set(host.id, event.id);

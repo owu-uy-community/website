@@ -24,15 +24,15 @@ export type TimelinePhoto = {
 
 export type TimelineLink = { label: string; url: string };
 
-/** Someone who gave a talk, as the event names them, and their profile when the name is a person's */
+/** Someone who gave a talk, with a profile (only people.keep's are named) */
 export type TimelineSpeaker = { name: string; person?: string };
 
 export type TimelineTalk = { title: string; speakers?: TimelineSpeaker[]; slides?: string; video?: string };
 
-/** Someone who organized an event, as that event names them, and their profile (people.json) */
+/** Someone who organized an event, with a profile (only people.keep's are named) */
 export type TimelineOrganizer = { name: string; person: string };
 
-/** A profile at /timeline/personas/<slug>: someone who organized events or gave talks (a person, or an organization) */
+/** A profile at /timeline/personas/<slug>: only the ones overrides.json people.keep lists */
 export type TimelinePerson = {
   slug: string;
   name: string;
@@ -51,9 +51,6 @@ export type TimelinePerson = {
   /** Their role in a group's team on Meetup today */
   roles?: { community: string; role: "organizer" | "coorganizer" | "assistant" | "events" }[];
 };
-
-/** Someone as a link shows them: an event's name for them, their profile and their photo */
-export type TimelinePersonChip = Pick<TimelinePerson, "slug" | "name" | "photo">;
 
 export type TimelineEvent = {
   /** Stable source id: meetup:<id>, conf:<series>:<date>, github:<repo>:…, hito:… */
@@ -80,10 +77,6 @@ export type TimelineEvent = {
   url?: string;
   /** An archived copy, for groups and sites that are gone */
   wayback?: string;
-  /** As its source announced it (Meetup's are Markdown) */
-  description?: string;
-  /** What it was, written for the timeline from the sources listed (Markdown) */
-  summary?: string;
   talks?: TimelineTalk[];
   talkCount?: number;
   organizers?: TimelineOrganizer[];

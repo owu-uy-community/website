@@ -16,8 +16,6 @@ import type { TimelineEvent, TimelineKind } from "lib/timeline/types";
 import type { GalleryPhoto } from "./[slug]/Gallery";
 import { rememberReturn } from "./archive-data";
 import type { EventDetail } from "./[slug]/datos.json/route";
-import Markdown from "./Markdown";
-import Organizers, { SpeakerNames } from "./Organizers";
 import { pageLine, takedownHref } from "./Provenance";
 import { Line } from "./Skeletons";
 
@@ -251,65 +249,19 @@ const More = ({ count }: { count: number }) => (
   </span>
 );
 
-function Talks({ talks, slug }: { talks: NonNullable<EventDetail["event"]["talks"]>; slug: string }) {
+function Talks({ talks }: { talks: NonNullable<EventDetail["event"]["talks"]> }) {
   return (
     <section aria-label="Charlas">
       <h4 className="mb-2 text-[12px] font-medium tracking-wide text-zinc-400 uppercase">Charlas</h4>
       <ol className="flex flex-col gap-2">
         {talks.slice(0, 8).map((talk) => (
-          <li key={talk.title} className="text-[14px]">
-            <span className="text-zinc-100">{talk.title}</span>
-            {talk.speakers?.length ? (
-              <span className="text-zinc-400">
-                {" · "}
-                <SpeakerNames onNavigate={() => rememberReturn(slug)} speakers={talk.speakers} />
-              </span>
-            ) : null}
+          <li key={talk.title} className="text-[14px] text-zinc-100">
+            {talk.title}
           </li>
         ))}
         {talks.length > 8 ? <li className="text-[13px] text-zinc-400">y {talks.length - 8} más</li> : null}
       </ol>
     </section>
-  );
-}
-
-function Organized({ detail }: { detail: EventDetail }) {
-  return (
-    <section aria-label="Organizaron">
-      <h4 className="mb-2 text-[12px] font-medium tracking-wide text-zinc-400 uppercase">Organizaron</h4>
-      {/* Leaving the archive for a profile: back here, the row it was on is centered again */}
-      <Organizers onNavigate={() => rememberReturn(detail.event.slug)} people={detail.organizers} />
-    </section>
-  );
-}
-
-// Past this length the description folds to 6 lines with a "Leer más"
-const FOLD = 360;
-
-function Description({ text }: { text: string }) {
-  const [open, setOpen] = useState(false);
-  const long = text.length > FOLD;
-  return (
-    <div>
-      {/* Folded to exactly 6 lines (what its skeleton holds), fading out at the fold */}
-      <div
-        className={cn(
-          "text-[14px] leading-relaxed text-zinc-300",
-          !open && long && "max-h-[6lh] overflow-hidden [mask-image:linear-gradient(to_bottom,#000_60%,transparent)]"
-        )}
-      >
-        <Markdown className="space-y-2" text={text} />
-      </div>
-      {long ? (
-        <button
-          className="mt-1 text-[13px] text-yellow-300 hover:underline"
-          onClick={() => setOpen((value) => !value)}
-          type="button"
-        >
-          {open ? "Leer menos" : "Leer más"}
-        </button>
-      ) : null}
-    </div>
   );
 }
 
@@ -340,14 +292,11 @@ function Buttons({ view, source }: { view: View; source: string | null | undefin
   );
 }
 
-/** What the row can't tell yet, drawn at the size it will take: tiles, talks, the description */
+/** What the row can't tell yet, drawn at the size it will take: tiles and talks */
 function Pending({ row }: { row: ArchiveRow }) {
   const tiles = Math.min(row.n ?? 0, 6);
   const more = (row.n ?? 0) - tiles;
   const talks = Math.min(row.tk ?? 0, 8);
-  // Folded descriptions take 6 lines; shorter ones (and organizers) about one line per 48 characters of the panel
-  const lines = row.l ? (row.l > FOLD ? 6 : Math.max(1, Math.ceil(row.l / 48))) : 0;
-  const organizers = Math.ceil((row.g ?? 0) / 48);
 
   return (
     <>
@@ -373,31 +322,6 @@ function Pending({ row }: { row: ArchiveRow }) {
           </div>
         </div>
       ) : null}
-      {organizers ? (
-        <div aria-hidden className="animate-pulse">
-          <Line className="mb-2 text-[12px] font-medium uppercase" w="6.5rem" />
-          <div className="flex h-8 items-center">
-            {[0, 1, 2].map((i) => (
-              <span key={i} className={cn("size-8 rounded-full bg-white/[0.07]", i > 0 && "-ml-2")} />
-            ))}
-          </div>
-          <div className="mt-2 text-[14px]">
-            {Array.from({ length: organizers }, (_, i) => (
-              <Line key={i} w={i < organizers - 1 ? "94%" : `${Math.min(94, (row.g! % 48 || 48) * 2)}%`} />
-            ))}
-          </div>
-        </div>
-      ) : null}
-      {lines ? (
-        <div aria-hidden className="animate-pulse">
-          <div className="text-[14px] leading-relaxed">
-            {Array.from({ length: lines }, (_, i) => (
-              <Line key={i} w={i === lines - 1 && lines > 1 ? "58%" : ["96%", "91%", "98%", "88%", "94%"][i % 5]} />
-            ))}
-          </div>
-          {row.l && row.l > FOLD ? <Line className="mt-1 text-[13px]" w="3.8rem" /> : null}
-        </div>
-      ) : null}
     </>
   );
 }
@@ -410,9 +334,7 @@ function Body({ view, detail, row }: { view: View; detail: EventDetail | null; r
       {detail && event ? (
         <>
           <Photos detail={detail} />
-          {event.talks?.length ? <Talks slug={event.slug} talks={event.talks} /> : null}
-          {detail.organizers.length ? <Organized detail={detail} /> : null}
-          {(event.summary ?? event.description) ? <Description text={(event.summary ?? event.description)!} /> : null}
+          {event.talks?.length ? <Talks talks={event.talks} /> : null}
         </>
       ) : (
         <Pending row={row} />

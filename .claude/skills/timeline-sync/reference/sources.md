@@ -45,12 +45,13 @@ by hand (the scripts rewrite their own files in that format).
 **meetup/events.json** — every event of every group: `{ id, group, title, dateTime, endTime,
 status (PAST|ACTIVE…), eventType (PHYSICAL|ONLINE|HYBRID), eventUrl, waybackUrl?, venue{ name, city,
 country, lat, lon }, rsvps, featuredPhoto, displayPhoto, photoAlbum{ photoCount, photos[] }, hosts[{ id,
-name }], description }`. Only `PAST` events reach the site. `displayPhoto.isGroupDefault` marks the
-group's image reused on 3+ events (not the event's own).
+name }] }`. Only `PAST` events reach the site. `displayPhoto.isGroupDefault` marks the group's image
+reused on 3+ events (not the event's own). No announcements, and `hosts` only lists people.keep's.
 
 **meetup/people.json** — `{ members: { <member id>: { name, url, photo } }, leaders: { <urlname>:
-[{ id, role }] } }`: every host's and team member's name, profile and photo as of the last sync, and
-each live group's team (`ORGANIZER`, `COORGANIZER`, `ASST_ORGANIZER`, `EVENT_ORGANIZER`).
+[{ id, role }] } }`: the kept people's (people.keep) name, profile and photo as of the last sync, and
+their role in a live group's team (`ORGANIZER`, `COORGANIZER`, `ASST_ORGANIZER`, `EVENT_ORGANIZER`).
+No one else.
 
 **meetup/group-stats.json** — `{ <urlname>: { members, rating, ratings } }`: size, and the average of
 its events' ratings over how many.
@@ -66,20 +67,22 @@ Delete a file to refetch that album.
 
 ## Curated files (content/timeline)
 
-| File                 | What it is                                                                                                                                                                                                                                                                                                                                                                                                       |
-| :------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `overrides.json`     | Corrections: `hide` (event ids that never render), `fix` (id → corrected `start`/`end`/`title`), `groupCommunity` (Meetup urlname → community slug), `layer` (community slug → layer), `photos` (id → extra photos), `spanish` (catalog notes in English → Spanish), `people.hide` / `people.noPhoto` (profile slugs), `people.redact` (how the text names someone hidden), `hidePhotos` (photo URLs taken down) |
-| `hitos.json`         | Milestones, in Spanish: firsts, foundings, endings, renames (curation.md)                                                                                                                                                                                                                                                                                                                                        |
-| `story.json`         | The year-by-year rail on /timeline: lines with links to events, photos, badges (curation.md)                                                                                                                                                                                                                                                                                                                     |
-| `enrichment/*.json`  | Research per event id: a summary written from sources, talks, photos, organizers, venue, attendance, links, sources (curation.md)                                                                                                                                                                                                                                                                                |
-| `not-photos.json`    | `{ src: [...] }`: pictures that aren't photos of the event (flyers, logos, slides). Still shown in galleries, never as an event's cover                                                                                                                                                                                                                                                                          |
-| `broken-photos.json` | Written by `pnpm timeline:photos`: pictures that stopped loading. Don't edit by hand                                                                                                                                                                                                                                                                                                                             |
-| `map.json`           | Map outlines, written by `pnpm timeline:map`                                                                                                                                                                                                                                                                                                                                                                     |
+| File                 | What it is                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| :------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `overrides.json`     | Corrections: `hide` (event ids that never render), `fix` (id → corrected `start`/`end`/`title`), `groupCommunity` (Meetup urlname → community slug), `layer` (community slug → layer), `photos` (id → extra photos), `spanish` (catalog notes in English → Spanish), `people.keep` (the only profiles: slug and Meetup profile URL), `people.hide` / `people.noPhoto` (profile slugs), `people.redact` (how a title names someone hidden), `hidePhotos` (photo URLs taken down) |
+| `hitos.json`         | Milestones, in Spanish: firsts, foundings, endings, renames; a title each, no description (curation.md)                                                                                                                                                                                                                                                                                                                                                                         |
+| `story.json`         | The year-by-year rail on /timeline: lines with links to events, photos, badges (curation.md)                                                                                                                                                                                                                                                                                                                                                                                    |
+| `enrichment/*.json`  | Research per event id: talks (titles, slides, videos), photos, venue, attendance, links, sources; no summaries, organizers, speakers or alt text (curation.md)                                                                                                                                                                                                                                                                                                                  |
+| `not-photos.json`    | `{ src: [...] }`: pictures that aren't photos of the event (flyers, logos, slides). Still shown in galleries, never as an event's cover                                                                                                                                                                                                                                                                                                                                         |
+| `broken-photos.json` | Written by `pnpm timeline:photos`: pictures that stopped loading. Don't edit by hand                                                                                                                                                                                                                                                                                                                                                                                            |
+| `map.json`           | Map outlines, written by `pnpm timeline:map`                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 ## The dataset
 
 `events/<year>.json` (`TimelineEvent`), `communities.json` (`TimelineCommunity`), `people.json`
-(`TimelinePerson`): all in `src/lib/timeline/types.ts`. Written only by the build.
+(`TimelinePerson`, only people.keep's): all in `src/lib/timeline/types.ts`. Written only by the
+build. `src/lib/timeline/people.test.ts` fails if it names anyone else, or carries an announcement,
+a summary or alt text.
 
 ## How the build joins everything
 
@@ -98,27 +101,28 @@ In order (`scripts/timeline/build.ts`, sections marked with `// ----`):
    an event's day becomes its highlight.
 5. **Photos**: `overrides.photos`, enrichment photos; then `not-photos.json` marks banners and
    `broken-photos.json` + `overrides.hidePhotos` remove pictures (and dead talk videos).
-6. **Enrichment** fills gaps (summary, talks, photos, links); researched venue, city, attendance and
-   organizers replace the source's.
+6. **Enrichment** fills gaps (talks, photos, links); researched venue, city and attendance replace
+   the source's. Summaries and alt text are dropped.
 7. **People** (below), then **slugs**: an event keeps the slug it was published with (read from the
    current `events/`); new events get `<date>-<title>`.
 
 ## People
 
-A profile (`/timeline/personas/<slug>`) is anyone who organized an event (Meetup hosts, researched
-or catalog organizer lists), is on a live group's team, or gave a talk. One person, by these rules:
+A profile (`/timeline/personas/<slug>`) is published only for someone `overrides.json` `people.keep`
+lists (curation.md "People"). Their events and talks come from the kept Meetup hosts
+and the speakers left in the sources; every other organizer, host and speaker is dropped, and events
+don't show anyone. Names still join into one person by these rules:
 
-- A full name is one person across accounts and sources ("Martin Loy" = "Martín Loy"; the spelling
+- A full name is one person across accounts and sources ("Tomas Ibarra" = "Tomás Ibarra"; the spelling
   with more accents wins).
 - A single-word name is one person per Meetup account, unless the same event lists exactly one
-  full name it starts ("Alfonso" next to "Alfonso Frachelle" is him, everywhere).
+  full name it starts ("Lucía" next to "Lucía Méndez" is her, everywhere).
 - "Name (note)" and "Name - Company" are Name. "A & B" is two speakers.
 - Not people: the community's own Meetup account, deleted accounts (`user 12345`), groups ("Alumnos
   de…"), and lone handles or companies as speakers (shown as plain text).
 - Slugs come from the name; the busiest person gets the bare slug, namesakes `-2`, `-3`.
 
-A wrong merge or split is fixed at the source of the name: an `enrichment` organizers list, a
-`fix`, or hiding the profile. Check `pnpm timeline:check` afterwards: profile URLs are published.
+A kept profile's URL is published: check `pnpm timeline:check` after touching it.
 
 ## Places
 

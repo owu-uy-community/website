@@ -64,7 +64,7 @@
   {
     "year": 2014,
     "lines": [
-      ["La ", ["primera JSConf Uruguay", "2014-03-14-jsconf-uruguay-2014"], ": Douglas Crockford, Guillermo Rauch y Jeremy Ashkenas en la Torre Antel."],
+      ["La ", ["primera JSConf Uruguay", "2014-03-14-jsconf-uruguay-2014"], ": referentes internacionales de JavaScript en la Torre Antel."],
       ["La ", ["última RubyConf", "2014-05-23-rubyconf-uruguay-2014"], ", la ", ["primera TestingUy", "2014-04-03-testinguy-2014"], " y el ", ["primer Rails Girls", "2014-05-21-rails-girls-montevideo-2014"], "."],
       ["Según la historia de OWU, ", ["nace su Slack", "2014-nace-el-slack-de-owu"], " para organizar la JSConfUY."]
     ],
@@ -136,7 +136,7 @@
     "year": 2022,
     "lines": [
       ["La vuelta: 74 eventos presenciales. Nacen AWS User Group Montevideo y MLOps Uruguay."],
-      ["José Valim abre la ", ["primera ElixirConf UY", "2022-11-11-elixirconf-uy-2022"], "."]
+      ["La ", ["primera ElixirConf UY", "2022-11-11-elixirconf-uy-2022"], ": la primera conferencia de Elixir en Uruguay."]
     ],
     "photos": [{ "event": "2022-11-23-owasp-day-uruguay-2022", "n": 0 }],
     "badges": ["aws-ug-montevideo", "mlops-uruguay"]

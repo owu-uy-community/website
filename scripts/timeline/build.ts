@@ -12,6 +12,9 @@
  * Re-runnable: the output only depends on the inputs, content/timeline/overrides.json,
  * broken-photos.json and the community directory, plus the slugs already published (an event
  * keeps its URL when its title changes).
+ *
+ * The history names no one: no announcements or summaries, which name people, and no organizers,
+ * speakers or profiles, except the profiles overrides.json `people.keep` lists.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -57,9 +60,8 @@ type MeetupEvent = {
   featuredPhoto: MeetupPhoto;
   displayPhoto: MeetupPhoto;
   photoAlbum?: { photoCount?: number; photos?: string[] } | null;
-  /** The event's hosts on Meetup: member id and display name */
+  /** The event's hosts on Meetup: member id and display name (only the people kept, see `people.keep`) */
   hosts?: MeetupHost[];
-  description?: string | null;
 };
 type MeetupGroup = {
   urlname: string;
@@ -122,7 +124,6 @@ type Milestone = {
   /** A timeline community slug, or "hitos" for the scene at large */
   community: string;
   title: string;
-  description?: string;
   layer: "community" | "ecosystem";
   source?: string;
   confidence?: "medium" | "low";
@@ -140,15 +141,18 @@ type Overrides = {
    * Event id → what research corrected: the date it really happened (a source announced another,
    * or only gave the month) and the title that goes with it. Applied before events merge, so a
    * corrected date can land on the same event from another source and join it.
+   * `newSlug`: the published URL named someone (its title did), so the event moves to its fixed title's.
    */
-  fix?: Record<string, Partial<Pick<TimelineEvent, "start" | "end" | "title">>>;
+  fix?: Record<string, Partial<Pick<TimelineEvent, "start" | "end" | "title">> & { newSlug?: true }>;
   /** The conference catalog's notes in English (attendance, venues, organizers) → how the page says them */
   spanish?: Record<string, string>;
   /**
+   * `keep`: the only profiles published (slug or Meetup profile URL).
+   * Everyone else is left out: no profile, and no name as organizer or speaker.
    * Profile slugs taken down on request: off every event (hide), or without their photo (noPhoto).
-   * `redact`: how the text names someone hidden, so announcements and summaries leave them too.
+   * `redact`: how a title names someone hidden, so it leaves them too.
    */
-  people?: { hide?: string[]; noPhoto?: string[]; redact?: Redaction[] };
+  people?: { keep?: string[]; hide?: string[]; noPhoto?: string[]; redact?: Redaction[] };
   /** Photo URLs taken down on request (someone in it asked): off every event */
   hidePhotos?: string[];
 };
@@ -168,13 +172,6 @@ const slugify = (value: string) =>
     .replace(/^-+|-+$/g, "");
 
 const dayOf = (value: string) => value.slice(0, 10);
-
-// A description whole, as Markdown: the site renders it (escapes included), so it's only tidied
-const clean = (value: string | null | undefined) =>
-  value
-    ?.replace(/\r/g, "")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim() || undefined;
 
 const tokens = (value: string) =>
   new Set(
@@ -608,7 +605,6 @@ for (const event of readJson<MeetupEvent[]>("meetup/events.json")) {
     rsvps: event.rsvps || undefined,
     url: event.waybackUrl ? undefined : event.eventUrl,
     wayback: event.waybackUrl,
-    description: clean(event.description),
     photos: dedupePhotos(photos),
     photoCount: event.photoAlbum?.photoCount || undefined,
     hosts: event.hosts?.length ? event.hosts : undefined,
@@ -755,7 +751,6 @@ for (const milestone of JSON.parse(readFileSync(path.join(OUT, "hitos.json"), "u
     milestoneType: milestone.type,
     layer: milestone.layer,
     community,
-    description: milestone.description,
     sources: sourceLinks("Fuente", milestone.source),
     confidence: milestone.confidence,
   });
@@ -839,15 +834,14 @@ function merge(base: Candidate, other: Candidate) {
   if (base.venue === other.venue) base.geo ??= other.geo;
   base.url ??= other.url;
   base.wayback ??= other.wayback;
-  base.description ??= other.description;
   base.photoCount = Math.max(base.photoCount ?? 0, other.photoCount ?? 0) || undefined;
   if (other.hosts) base.hosts = [...(base.hosts ?? []), ...other.hosts];
   base.mergedIds = [...(base.mergedIds ?? []), other.id, ...(other.mergedIds ?? [])];
 }
 
 for (const candidate of candidates) {
-  const fix = overrides.fix?.[candidate.id];
-  if (!fix) continue;
+  const { newSlug: _newSlug, ...fix } = overrides.fix?.[candidate.id] ?? {};
+  if (!Object.keys(fix).length) continue;
   Object.assign(candidate, fix);
   if (fix.start && !fix.end) delete candidate.end;
   // A corrected date is a day
@@ -902,10 +896,11 @@ for (const [id, photos] of Object.entries(overrides.photos ?? {})) {
 
 // Research done event by event (content/timeline/enrichment/*.json, keyed by event id): what the
 // sources above left out of editions they barely list. It fills gaps; what a source says stays.
-// Its "description" is a summary written for the timeline, kept apart from the announcement.
-type Enrichment = Partial<
-  Pick<TimelineEvent, "description" | "attendance" | "rsvps" | "venue" | "city" | "photos" | "links">
-> & { organizers?: string[]; talks?: RawTalk[]; sources: TimelineEvent["sources"] };
+type Enrichment = Partial<Pick<TimelineEvent, "attendance" | "rsvps" | "venue" | "city" | "photos" | "links">> & {
+  organizers?: string[];
+  talks?: RawTalk[];
+  sources: TimelineEvent["sources"];
+};
 const dedupeLinks = (links: TimelineEvent["sources"]) => [...new Map(links.map((link) => [link.url, link])).values()];
 const NOT_A_PHOTO =
   /\b(flyer|afiche|banner|logo|logotipo|placa|pieza gráfica|gráfica|captura|screenshot|póster|poster|portada|miniatura|thumbnail|isotipo)\b/i;
@@ -918,8 +913,6 @@ for (const file of existsSync(ENRICHMENT) ? readdirSync(ENRICHMENT).filter((name
       console.warn(`enrichment/${file}: no event ${id}`);
       continue;
     }
-    // Written from the sources, so it's the event's summary, not its announcement
-    event.summary ??= clean(extra.description);
     if (!event.talks?.length && extra.talks?.length) event.talks = extra.talks;
     // Researched attendance is in Spanish and checked; the catalog's is a note in English
     event.attendance = extra.attendance ?? event.attendance;
@@ -930,12 +923,12 @@ for (const file of existsSync(ENRICHMENT) ? readdirSync(ENRICHMENT).filter((name
     event.city = extra.city ?? event.city;
     // A researched list replaces the catalog's (joining them repeated people under two spellings)
     if (extra.organizers?.length) event.organizers = extra.organizers;
-    // The research says in each alt what a picture is: flyers, logos and captures aren't photos of the event
+    // An alt saying what a picture is marks flyers, logos and captures; the alt itself stays out (it named people)
     if (extra.photos?.length)
       event.photos = dedupePhotos([
         ...(event.photos ?? []),
-        ...extra.photos.map((photo) =>
-          NOT_A_PHOTO.test(photo.alt ?? "") ? { ...photo, banner: true as const } : photo
+        ...extra.photos.map(({ alt, ...photo }) =>
+          NOT_A_PHOTO.test(alt ?? "") ? { ...photo, banner: true as const } : photo
         ),
       ]);
     if (extra.links?.length) event.links = dedupeLinks([...(event.links ?? []), ...extra.links]);
@@ -1003,10 +996,10 @@ for (const event of events) {
  * are accounts (a member id, with a photo and a profile page); the researched and catalog lists
  * are names. Joined as one:
  * - a full name, wherever it shows up (two Meetup accounts, a researched list);
- * - a first name alone ("Alfonso"), only if one account goes by it, or if the same event lists the
- *   full name it starts ("Alfonso Frachelle");
+ * - a first name alone ("Lucía"), only if one account goes by it, or if the same event lists the
+ *   full name it starts ("Lucía Méndez");
  * - a name with a note and the same name with another note or none ("Antel (apoyo)", "Antel").
- * Sources spell names with and without accents ("Martin Loy", "Martín Loy"): the accented spelling
+ * Sources spell names with and without accents ("Tomas Ibarra", "Tomás Ibarra"): the accented spelling
  * wins. A host that is the community's own account says nothing new, so it isn't listed, and
  * neither is a deleted Meetup account ("user 95219722").
  */
@@ -1127,7 +1120,7 @@ for (const [urlname, team] of Object.entries(meetupPeople.leaders)) {
 /*
  * Speakers: the same people, by the same names. "A & B" is two people, "Name (Company)" and
  * "Name - Company" are Name. A first name alone is someone only when the same event names one
- * person it starts ("Santiago" next to "Santiago Ferreira"); a group of people ("Alumnos de…"),
+ * person it starts ("Lucía" next to "Lucía Méndez"); a group of people ("Alumnos de…"),
  * a company or a handle ("IBM", "elcuervo") stays a name without a profile.
  */
 const NOT_A_PERSON = /^(varios|alumnos|docentes|maestros|estudiantes|equipo)\b/i;
@@ -1171,7 +1164,7 @@ for (const event of events) {
 }
 
 // The name a profile goes by: without a note, the fullest, accented, the most used. Named only
-// with notes, and different ones ("Cubox (apoyo)", "Cubox (Gabriela Rodríguez…)"), it's the name alone
+// with notes, and different ones ("Cubox (apoyo)", "Cubox (sede Punta del Este)"), it's the name alone
 const nameOf = (person: Person) => {
   const variants = new Set(person.names.map(spelled));
   if (variants.size > 1 && [...variants].every((name) => name !== withoutNote(name)))
@@ -1187,12 +1180,14 @@ const nameOf = (person: Person) => {
       y - x
   )[0][0];
 };
+// The only profiles published
+const keptPeople = new Set(overrides.people?.keep);
 const hiddenPeople = new Set(overrides.people?.hide);
 const noPhoto = new Set(overrides.people?.noPhoto);
-// A takedown names a profile by its slug, its Meetup profile URL, or both: the URL still matches
+// An entry names a profile by its slug, its Meetup profile URL, or both: the URL still matches
 // after a renamed account moves the slug. The entries that matched someone, to flag the ones that didn't
 const matched = new Set<string>();
-const takenDown = (list: Set<string>, slug: string, person: Person) => {
+const listed = (list: Set<string>, slug: string, person: Person) => {
   const hits = [slug, ...person.members.map((id) => meetupPeople.members[id]?.url)].filter(
     (key): key is string => !!key && list.has(key)
   );
@@ -1213,7 +1208,7 @@ for (const person of ranked) {
   let slug = base;
   for (let n = 2; profiles.has(slug) || hiddenPeople.has(slug); n++) slug = `${base}-${n}`;
   slugOfPerson.set(person.key, slug);
-  if (takenDown(hiddenPeople, base, person)) continue;
+  if (listed(hiddenPeople, base, person) || !listed(keptPeople, slug, person)) continue;
   const account = person.members.map((id) => meetupPeople.members[id]).find((member) => member?.photo);
   // Organized or spoke at, each event once
   const own = [...new Set([...person.events, ...person.talks])].sort((a, b) => a.start.localeCompare(b.start));
@@ -1223,7 +1218,7 @@ for (const person of ranked) {
     slug,
     name,
     photo:
-      takenDown(noPhoto, slug, person) || broken.has(account?.photo ?? "") ? undefined : (account?.photo ?? undefined),
+      listed(noPhoto, slug, person) || broken.has(account?.photo ?? "") ? undefined : (account?.photo ?? undefined),
     meetup: (account ?? meetupPeople.members[person.members[0]])?.url,
     events: person.events.length,
     talks: person.talks.length || undefined,
@@ -1233,7 +1228,8 @@ for (const person of ranked) {
     roles: person.roles?.length ? person.roles : undefined,
   });
 }
-for (const entry of [...hiddenPeople, ...noPhoto])
+// A hidden entry may match no one: their data left the sources too
+for (const entry of [...keptPeople, ...noPhoto])
   if (!matched.has(entry))
     console.warn(
       `overrides.json people: "${entry}" matches no one (a typo, or a slug that moved: name their Meetup profile URL too)`
@@ -1259,8 +1255,15 @@ const published = new Map<string, string>();
 for (const file of existsSync(path.join(OUT, "events")) ? readdirSync(path.join(OUT, "events")) : [])
   for (const event of JSON.parse(readFileSync(path.join(OUT, "events", file), "utf8")) as TimelineEvent[])
     for (const id of [event.id, ...(event.mergedIds ?? [])]) published.set(id, event.slug);
+// …unless its URL named someone: then it moves to its fixed title's (overrides.fix newSlug)
+const renamed = new Set(
+  Object.entries(overrides.fix ?? {})
+    .filter(([, fix]) => fix.newSlug)
+    .map(([id]) => id)
+);
 const slugs = new Set<string>();
 for (const event of events) {
+  if ([event.id, ...(event.mergedIds ?? [])].some((id) => renamed.has(id))) continue;
   const kept = [event.id, ...(event.mergedIds ?? [])].map((id) => published.get(id)).find(Boolean);
   if (kept && !slugs.has(kept)) {
     slugs.add(kept);
@@ -1302,16 +1305,14 @@ for (const candidate of events) {
   const { origin: _origin, hosts: _hosts, organizers: _names, ...rest } = candidate;
   const event: TimelineEvent = {
     ...rest,
-    description: redact(rest.description),
-    summary: redact(rest.summary),
     highlights: rest.highlights?.map((line) => redact(line)).filter((line): line is string => !!line),
     // Replaced where they were, so each file keeps its order
     talks: rest.talks?.map((talk) => {
-      // A speaker taken down (a person without a profile) leaves the talk; the talk stays
+      // Only a speaker with a profile is named (people.keep); the talk stays without the others
       const speakers = speakersOf(talk).flatMap((name, i) => {
         const slug = slugOfPerson.get(speakerKeys.get(talk)?.[i] ?? "");
-        if ((slug && !profiles.has(slug)) || namesTakenDown(name)) return [];
-        return slug ? [{ name, person: slug }] : [{ name }];
+        if (!slug || !profiles.has(slug) || namesTakenDown(name)) return [];
+        return [{ name, person: slug }];
       });
       return { ...talk, title: redact(talk.title) ?? talk.title, speakers: speakers.length ? speakers : undefined };
     }),

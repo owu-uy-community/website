@@ -8,7 +8,8 @@
  * - a link in story.json, or a slug the code names (the home's photo mosaic, OWU's own photos),
  *   to an event that doesn't exist; a story photo index past the event's photos;
  * - an event or profile URL that was published (in the base commit) and is gone, unless
- *   overrides.json hides it on purpose;
+ *   overrides.json hides it on purpose (a profile not in people.keep is gone on purpose);
+ * - a profile people.keep lists that isn't published;
  * - a takedown not in effect: a hidden profile, photo or event that still shows, or text that still
  *   names someone taken down (people.redact).
  * Warnings are worth a look but don't break anything.
@@ -37,8 +38,9 @@ const person = new Map(people.map((p) => [p.slug, p]));
 const bySlug = new Map(events.map((event) => [event.slug, event]));
 const overrides = readJson<{
   hide?: string[];
+  fix?: Record<string, { newSlug?: true }>;
   hidePhotos?: string[];
-  people?: { hide?: string[]; noPhoto?: string[]; redact?: Redaction[] };
+  people?: { keep?: string[]; hide?: string[]; noPhoto?: string[]; redact?: Redaction[] };
 }>("overrides.json");
 
 const errors: string[] = [];
@@ -113,6 +115,12 @@ for (const file of ["src/app/(web)/(content)/timeline/page.tsx", "src/lib/timeli
 
 // Takedowns (overrides.json): each one in effect. A profile is named by slug or Meetup profile URL
 const profileOf = (key: string) => people.find((p) => p.slug === key || p.meetup === key);
+// The only profiles published (people.keep): each one is up, and no one else is
+const kept = new Set(overrides.people?.keep);
+for (const key of kept) if (!profileOf(key)) errors.push(`people.keep "${key}" matches no profile: its page is gone`);
+for (const p of people)
+  if (!kept.has(p.slug) && !(p.meetup && kept.has(p.meetup)))
+    errors.push(`/timeline/personas/${p.slug} is up, but people.keep doesn't list it`);
 for (const key of overrides.people?.noPhoto ?? []) {
   const found = profileOf(key);
   if (!found) errors.push(`people.noPhoto "${key}" matches no profile: its slug moved? Name their Meetup profile URL`);
@@ -160,13 +168,25 @@ if (!baseEvents.length) warnings.push(`No published dataset at ${BASE} to compar
 const ids = new Set(events.flatMap((event) => [event.id, ...(event.mergedIds ?? [])]));
 for (const old of baseEvents) {
   if (bySlug.has(old.slug)) continue;
-  const intended = hidden.has(old.id) || hidden.has(old.slug);
+  // Hidden, or moved because its URL named someone (overrides.fix newSlug)
+  const intended =
+    hidden.has(old.id) ||
+    hidden.has(old.slug) ||
+    [old.id, ...(old.mergedIds ?? [])].some((id) => overrides.fix?.[id]?.newSlug);
   const moved = events.find((event) => event.id === old.id || event.mergedIds?.includes(old.id));
   const message = `/timeline/${old.slug} was published and is gone${moved ? ` (now /timeline/${moved.slug})` : ids.has(old.id) ? "" : " (its event is no longer in the sources)"}`;
-  (intended ? warnings : errors).push(intended ? `${message}: hidden in overrides.json` : message);
+  (intended ? warnings : errors).push(
+    intended ? `${message}: on purpose (overrides.json hide or fix newSlug)` : message
+  );
 }
+// Profiles people.keep doesn't list are gone on purpose: counted, not listed
+let unkept = 0;
 for (const old of basePeople)
   if (!person.has(old.slug)) {
+    if (!kept.has(old.slug) && !(old.meetup && kept.has(old.meetup))) {
+      unkept++;
+      continue;
+    }
     const message = `/timeline/personas/${old.slug} (${old.name}) was published and is gone`;
     // The same Meetup account under a new name (they renamed it): the profile moved
     const moved = old.meetup ? people.find((p) => p.meetup === old.meetup) : undefined;
@@ -176,6 +196,7 @@ for (const old of basePeople)
       warnings.push(`${message}: now /timeline/personas/${moved.slug} (${moved.name}, same Meetup account)`);
     else errors.push(message);
   }
+if (unkept) warnings.push(`${unkept} profiles published at ${BASE} are gone: people.keep doesn't list them`);
 
 const baseSlugs = new Set(baseEvents.map((event) => event.slug));
 const added = events.filter((event) => !baseSlugs.has(event.slug));
